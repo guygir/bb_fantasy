@@ -1,14 +1,18 @@
 {
   "season": 74,
   "week": 3,
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-28T14:42:44.001Z",
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T14:43:28.912Z",
   "countries": [
     {
       "countryId": 75,
       "name": "Andorra",
       "pool": "Pool D",
       "players": [
+        {
+          "playerId": 55463838,
+          "name": "Carles Querol"
+        },
         {
           "playerId": 55711600,
           "name": "Francesc Piferrer"
@@ -18,12 +22,24 @@
           "name": "Martí Castell"
         },
         {
+          "playerId": 55997418,
+          "name": "Jonatan Giró"
+        },
+        {
           "playerId": 55466963,
           "name": "Ferran Angulo"
         },
         {
+          "playerId": 55997462,
+          "name": "Guillem Baixas"
+        },
+        {
           "playerId": 55713050,
           "name": "Daniel Obrador"
+        },
+        {
+          "playerId": 55718768,
+          "name": "Rafel Carles"
         },
         {
           "playerId": 55463389,
@@ -32,6 +48,14 @@
         {
           "playerId": 55715428,
           "name": "Lluís Colobran"
+        },
+        {
+          "playerId": 55713025,
+          "name": "Jordi Guillemó"
+        },
+        {
+          "playerId": 55465517,
+          "name": "Carles Companys"
         }
       ]
     },
@@ -882,20 +906,7 @@
       "countryId": 7,
       "name": "España",
       "pool": "Pool F",
-      "players": [
-        {
-          "playerId": 55562723,
-          "name": "Raúl Macías Casado"
-        },
-        {
-          "playerId": 55562622,
-          "name": "Lluís Aunes"
-        },
-        {
-          "playerId": 55257274,
-          "name": "José Vicente Cerrada"
-        }
-      ]
+      "players": []
     },
     {
       "countryId": 11,
@@ -1341,12 +1352,7 @@
       "countryId": 10,
       "name": "Italia",
       "pool": "Pool D",
-      "players": [
-        {
-          "playerId": 55574887,
-          "name": "Daniele Frosio"
-        }
-      ]
+      "players": []
     },
     {
       "countryId": 46,
@@ -1364,6 +1370,10 @@
         {
           "playerId": 55404236,
           "name": "Guntars Lipsks"
+        },
+        {
+          "playerId": 55662160,
+          "name": "Henriks Simanis"
         },
         {
           "playerId": 55403687,
@@ -1386,10 +1396,6 @@
           "name": "Intars Staris"
         },
         {
-          "playerId": 55714471,
-          "name": "Austris Šteins-Akmentinš"
-        },
-        {
           "playerId": 55662091,
           "name": "Normunds Grinvalds"
         },
@@ -1402,8 +1408,8 @@
           "name": "Tālivaldis Taukacs"
         },
         {
-          "playerId": 55662214,
-          "name": "Juris Bilmanis"
+          "playerId": 55403832,
+          "name": "Oļģerts Baltrunkis"
         },
         {
           "playerId": 55662114,
@@ -1875,6 +1881,10 @@
           "name": "George Westbroek"
         },
         {
+          "playerId": 55605489,
+          "name": "Henri Giesen"
+        },
+        {
           "playerId": 55605546,
           "name": "Mathieu Nekkers"
         },
@@ -2133,10 +2143,6 @@
           "name": "Andrei Simion"
         },
         {
-          "playerId": 56204364,
-          "name": "Dimitrie Murgu"
-        },
-        {
           "playerId": 55685941,
           "name": "Neluțu Tudorache"
         },
@@ -2151,14 +2157,6 @@
         {
           "playerId": 55436794,
           "name": "Ioan Vicol"
-        },
-        {
-          "playerId": 56204417,
-          "name": "Iulian Petre"
-        },
-        {
-          "playerId": 55685820,
-          "name": "Miticã Dobrescu"
         },
         {
           "playerId": 55685822,
@@ -2448,6 +2446,10 @@
           "name": "Ramadan Zeka"
         },
         {
+          "playerId": 55713279,
+          "name": "Bilind Bixhaj"
+        },
+        {
           "playerId": 55997488,
           "name": "Bleart Boletini"
         },
@@ -2474,10 +2476,6 @@
         {
           "playerId": 55713701,
           "name": "Dritor Zelj"
-        },
-        {
-          "playerId": 55713279,
-          "name": "Bilind Bixhaj"
         },
         {
           "playerId": 55718924,
@@ -2740,10 +2738,6 @@
           "name": "Saban Kayabasi"
         },
         {
-          "playerId": 55251751,
-          "name": "Gani Sarizambak"
-        },
-        {
           "playerId": 55251092,
           "name": "Bünyamin Özata"
         },
@@ -2795,6 +2789,10 @@
           "name": "Piotra Zian'ko"
         },
         {
+          "playerId": 55463608,
+          "name": "Klim Oshipko"
+        },
+        {
           "playerId": 55382389,
           "name": "Vladyslav Popko"
         },
@@ -2813,6 +2811,10 @@
         {
           "playerId": 55382302,
           "name": "Vladimir Shkirin"
+        },
+        {
+          "playerId": 55640784,
+          "name": "Dumitru Sutula"
         },
         {
           "playerId": 55382429,

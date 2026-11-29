@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "week": 3,
-  "updatedAt": "2026-11-28T14:42:44.001Z",
+  "updatedAt": "2026-11-29T14:43:28.912Z",
   "players": [
     {
       "playerId": 55718991,
@@ -10,7 +10,7 @@
       "countryId": 75,
       "countryName": "Andorra",
       "pool": "Pool D",
-      "dmi": 97932
+      "dmi": 49909
     },
     {
       "playerId": 55997238,
@@ -18,7 +18,7 @@
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 87437
+      "dmi": 119628
     },
     {
       "playerId": 56232891,
@@ -26,15 +26,7 @@
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 116004
-    },
-    {
-      "playerId": 55716087,
-      "name": "Moša Pantić",
-      "countryId": 24,
-      "countryName": "Hrvatska",
-      "pool": "Pool C",
-      "dmi": 115497
+      "dmi": 68668
     },
     {
       "playerId": 55719025,
@@ -42,7 +34,15 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 76296
+      "dmi": 135646
+    },
+    {
+      "playerId": 55633226,
+      "name": "David Tiefenbach",
+      "countryId": 27,
+      "countryName": "Österreich",
+      "pool": "Pool C",
+      "dmi": 73621
     },
     {
       "playerId": 55712495,
@@ -50,31 +50,15 @@
       "countryId": 27,
       "countryName": "Österreich",
       "pool": "Pool C",
-      "dmi": 30028
+      "dmi": 72736
     },
     {
-      "playerId": 55678504,
-      "name": "Jerzy Kominiak",
-      "countryId": 58,
-      "countryName": "Polska",
-      "pool": "Pool C",
-      "dmi": 84849
-    },
-    {
-      "playerId": 55462481,
-      "name": "Kieran MacNuir",
-      "countryId": 64,
-      "countryName": "Scotland",
-      "pool": "Pool E",
-      "dmi": 105149
-    },
-    {
-      "playerId": 55251092,
-      "name": "Bünyamin Özata",
-      "countryId": 6,
-      "countryName": "Türkiye",
-      "pool": "Pool B",
-      "dmi": 149378
+      "playerId": 55436592,
+      "name": "Gheorghe Selymes",
+      "countryId": 61,
+      "countryName": "România",
+      "pool": "Pool D",
+      "dmi": 110035
     }
   ]
 }

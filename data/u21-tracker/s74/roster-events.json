@@ -2917,6 +2917,198 @@
       "name": "Kerim Algim",
       "type": "returned",
       "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55463838,
+      "name": "Carles Querol",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55997418,
+      "name": "Jonatan Giró",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55997462,
+      "name": "Guillem Baixas",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55718768,
+      "name": "Rafel Carles",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55713025,
+      "name": "Jordi Guillemó",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 75,
+      "playerId": 55465517,
+      "name": "Carles Companys",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55562723,
+      "name": "Raúl Macías Casado",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55562622,
+      "name": "Lluís Aunes",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55257274,
+      "name": "José Vicente Cerrada",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55574887,
+      "name": "Daniele Frosio",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 46,
+      "playerId": 55662160,
+      "name": "Henriks Simanis",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 46,
+      "playerId": 55403832,
+      "name": "Oļģerts Baltrunkis",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 46,
+      "playerId": 55714471,
+      "name": "Austris Šteins-Akmentinš",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 46,
+      "playerId": 55662214,
+      "name": "Juris Bilmanis",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 16,
+      "playerId": 55605489,
+      "name": "Henri Giesen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 61,
+      "playerId": 56204364,
+      "name": "Dimitrie Murgu",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 61,
+      "playerId": 56204417,
+      "name": "Iulian Petre",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 61,
+      "playerId": 55685820,
+      "name": "Miticã Dobrescu",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 6,
+      "playerId": 55251751,
+      "name": "Gani Sarizambak",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 33,
+      "playerId": 55463608,
+      "name": "Klim Oshipko",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-29T14:43:28.912Z",
+      "date": "2026-11-29",
+      "week": 3,
+      "countryId": 33,
+      "playerId": 55640784,
+      "name": "Dumitru Sutula",
+      "type": "returned",
+      "weeksAway": 1
     }
   ]
 }
