@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 3,
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T14:43:28.912Z",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T17:41:56.794Z",
   "countries": [
     {
       "countryId": 75,
@@ -258,8 +258,8 @@
           "name": "Edin Vlašić"
         },
         {
-          "playerId": 56231786,
-          "name": "Sadik Mujaković"
+          "playerId": 55383248,
+          "name": "Lazar Mićić"
         },
         {
           "playerId": 55383454,
@@ -542,6 +542,10 @@
           "name": "Mickey Johnston"
         },
         {
+          "playerId": 56232235,
+          "name": "Cab Kapsalakis"
+        },
+        {
           "playerId": 56232891,
           "name": "Don Chelmsford"
         },
@@ -573,6 +577,10 @@
           "name": "Isaak Mavilis"
         },
         {
+          "playerId": 55709342,
+          "name": "Kostas Dimitropoulos"
+        },
+        {
           "playerId": 55708495,
           "name": "Erotokritos Mantarinopoulos"
         },
@@ -583,6 +591,14 @@
         {
           "playerId": 55986802,
           "name": "Eftichis Egkelados"
+        },
+        {
+          "playerId": 55708518,
+          "name": "Renos Kostantelos"
+        },
+        {
+          "playerId": 55709298,
+          "name": "Yiannis Mpriolas"
         },
         {
           "playerId": 55986790,
@@ -906,7 +922,60 @@
       "countryId": 7,
       "name": "España",
       "pool": "Pool F",
-      "players": []
+      "players": [
+        {
+          "playerId": 55562809,
+          "name": "Juan Luis Ledu"
+        },
+        {
+          "playerId": 55256923,
+          "name": "Oscar Queipo"
+        },
+        {
+          "playerId": 55258624,
+          "name": "Zuhaitz Arostegi"
+        },
+        {
+          "playerId": 55465320,
+          "name": "Xorxe Cea"
+        },
+        {
+          "playerId": 55257313,
+          "name": "Seber Elgezabal"
+        },
+        {
+          "playerId": 55560568,
+          "name": "Raúl Gironda"
+        },
+        {
+          "playerId": 55561361,
+          "name": "Ramón Montes de Oca"
+        },
+        {
+          "playerId": 55560061,
+          "name": "Enrique Caamaño"
+        },
+        {
+          "playerId": 55254956,
+          "name": "Florentino Eduegui"
+        },
+        {
+          "playerId": 55255567,
+          "name": "Juan Miguel Chávez"
+        },
+        {
+          "playerId": 55560761,
+          "name": "Vindio Guzmán Baños"
+        },
+        {
+          "playerId": 55255379,
+          "name": "Ínigo Vasco"
+        },
+        {
+          "playerId": 55255071,
+          "name": "Pablo Combis"
+        }
+      ]
     },
     {
       "countryId": 11,
@@ -1352,7 +1421,60 @@
       "countryId": 10,
       "name": "Italia",
       "pool": "Pool D",
-      "players": []
+      "players": [
+        {
+          "playerId": 55572100,
+          "name": "Gianni Arcellotti"
+        },
+        {
+          "playerId": 55279101,
+          "name": "Luigi Vivian"
+        },
+        {
+          "playerId": 55277298,
+          "name": "Alexander Raffaele"
+        },
+        {
+          "playerId": 55279395,
+          "name": "Gene Vivian"
+        },
+        {
+          "playerId": 55278599,
+          "name": "Eduardo Barlati"
+        },
+        {
+          "playerId": 55278451,
+          "name": "Catello Attazzo"
+        },
+        {
+          "playerId": 55280233,
+          "name": "Nicola Laudadio"
+        },
+        {
+          "playerId": 55277104,
+          "name": "Scipio Rullo"
+        },
+        {
+          "playerId": 55279493,
+          "name": "Guido Cirrotti"
+        },
+        {
+          "playerId": 55276681,
+          "name": "Enrico Rantolo"
+        },
+        {
+          "playerId": 55276639,
+          "name": "Pietro Varano"
+        },
+        {
+          "playerId": 55280216,
+          "name": "Ugo Fusaro"
+        },
+        {
+          "playerId": 55278779,
+          "name": "Andrea Cola"
+        }
+      ]
     },
     {
       "countryId": 46,
@@ -1918,7 +2040,56 @@
       "countryId": 26,
       "name": "Norge",
       "pool": "Pool B",
-      "players": []
+      "players": [
+        {
+          "playerId": 55712667,
+          "name": "Leif Ludvig Gustavsen"
+        },
+        {
+          "playerId": 55373930,
+          "name": "Karl Solheim"
+        },
+        {
+          "playerId": 55632259,
+          "name": "Kjell Urstad"
+        },
+        {
+          "playerId": 55712141,
+          "name": "Kåre Hauge"
+        },
+        {
+          "playerId": 55712974,
+          "name": "Gøran Sæther"
+        },
+        {
+          "playerId": 55373874,
+          "name": "Randulf Skram"
+        },
+        {
+          "playerId": 55464651,
+          "name": "Per Damgaard"
+        },
+        {
+          "playerId": 55715910,
+          "name": "Morten Trædal"
+        },
+        {
+          "playerId": 55632195,
+          "name": "Jon-Ove Ryen"
+        },
+        {
+          "playerId": 55373942,
+          "name": "Harald Martin Nordberg"
+        },
+        {
+          "playerId": 55993310,
+          "name": "Bendik Lindstad"
+        },
+        {
+          "playerId": 55715249,
+          "name": "Idar Buseth"
+        }
+      ]
     },
     {
       "countryId": 27,
@@ -2545,6 +2716,10 @@
           "name": "Emil Dolenjšak"
         },
         {
+          "playerId": 55440353,
+          "name": "Branko Bošnjak"
+        },
+        {
           "playerId": 55689458,
           "name": "Nik Neuhold"
         },
@@ -2641,13 +2816,115 @@
       "countryId": 29,
       "name": "Srbija",
       "pool": "Pool D",
-      "players": []
+      "players": [
+        {
+          "playerId": 55635389,
+          "name": "Dejan Kežman"
+        },
+        {
+          "playerId": 55636036,
+          "name": "Vuk Kravić"
+        },
+        {
+          "playerId": 55377426,
+          "name": "Goran Mrnjavčević"
+        },
+        {
+          "playerId": 55377500,
+          "name": "Vladimir Protić"
+        },
+        {
+          "playerId": 55377446,
+          "name": "Radivoje Cuković"
+        },
+        {
+          "playerId": 55635805,
+          "name": "Zoran Milatović"
+        },
+        {
+          "playerId": 55635527,
+          "name": "Dragan Perić"
+        },
+        {
+          "playerId": 55636236,
+          "name": "Vahid Pjanić"
+        },
+        {
+          "playerId": 55377239,
+          "name": "Darko Popović"
+        },
+        {
+          "playerId": 55377707,
+          "name": "Zoran Kitić"
+        },
+        {
+          "playerId": 55376992,
+          "name": "Lazar Vlastimirović"
+        },
+        {
+          "playerId": 55377432,
+          "name": "Dragan Ljubanović"
+        },
+        {
+          "playerId": 55635593,
+          "name": "Slobodan Kojadinović"
+        }
+      ]
     },
     {
       "countryId": 69,
       "name": "Suomi",
       "pool": "Pool B",
-      "players": []
+      "players": [
+        {
+          "playerId": 55694191,
+          "name": "Antti Hukkanen"
+        },
+        {
+          "playerId": 55445078,
+          "name": "Peter Carlsson"
+        },
+        {
+          "playerId": 55445451,
+          "name": "Antero Kantonen"
+        },
+        {
+          "playerId": 55714953,
+          "name": "Juhani Nortimo"
+        },
+        {
+          "playerId": 55445217,
+          "name": "Jussi Tossavainen"
+        },
+        {
+          "playerId": 55445284,
+          "name": "Andrian Khitrin"
+        },
+        {
+          "playerId": 55694084,
+          "name": "Jari Kaipio"
+        },
+        {
+          "playerId": 55444985,
+          "name": "Olli Kukkola"
+        },
+        {
+          "playerId": 55694558,
+          "name": "Tommy Ingelen"
+        },
+        {
+          "playerId": 55444881,
+          "name": "George Jokisalo"
+        },
+        {
+          "playerId": 55444981,
+          "name": "Heikki Sarahete"
+        },
+        {
+          "playerId": 55444876,
+          "name": "Mikko Rautavuori"
+        }
+      ]
     },
     {
       "countryId": 9,
@@ -2793,6 +3070,10 @@
           "name": "Klim Oshipko"
         },
         {
+          "playerId": 55640791,
+          "name": "Radomyr Kopzyuh"
+        },
+        {
           "playerId": 55382389,
           "name": "Vladyslav Popko"
         },
@@ -2815,6 +3096,10 @@
         {
           "playerId": 55640784,
           "name": "Dumitru Sutula"
+        },
+        {
+          "playerId": 55640595,
+          "name": "Andriy Bashlay"
         },
         {
           "playerId": 55382429,

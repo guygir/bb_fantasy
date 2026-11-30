@@ -3109,6 +3109,704 @@
       "name": "Dumitru Sutula",
       "type": "returned",
       "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 35,
+      "playerId": 55383248,
+      "name": "Lazar Mićić",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 35,
+      "playerId": 56231786,
+      "name": "Sadik Mujaković",
+      "type": "left"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 81,
+      "playerId": 56232235,
+      "name": "Cab Kapsalakis",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 77,
+      "playerId": 55709342,
+      "name": "Kostas Dimitropoulos",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 77,
+      "playerId": 55708518,
+      "name": "Renos Kostantelos",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 77,
+      "playerId": 55709298,
+      "name": "Yiannis Mpriolas",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55562809,
+      "name": "Juan Luis Ledu",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55256923,
+      "name": "Oscar Queipo",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55258624,
+      "name": "Zuhaitz Arostegi",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55465320,
+      "name": "Xorxe Cea",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55257313,
+      "name": "Seber Elgezabal",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55560568,
+      "name": "Raúl Gironda",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55561361,
+      "name": "Ramón Montes de Oca",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55560061,
+      "name": "Enrique Caamaño",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55254956,
+      "name": "Florentino Eduegui",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55255567,
+      "name": "Juan Miguel Chávez",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55560761,
+      "name": "Vindio Guzmán Baños",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55255379,
+      "name": "Ínigo Vasco",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 7,
+      "playerId": 55255071,
+      "name": "Pablo Combis",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55572100,
+      "name": "Gianni Arcellotti",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55279101,
+      "name": "Luigi Vivian",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55277298,
+      "name": "Alexander Raffaele",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55279395,
+      "name": "Gene Vivian",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55278599,
+      "name": "Eduardo Barlati",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55278451,
+      "name": "Catello Attazzo",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55280233,
+      "name": "Nicola Laudadio",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55277104,
+      "name": "Scipio Rullo",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55279493,
+      "name": "Guido Cirrotti",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55276681,
+      "name": "Enrico Rantolo",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55276639,
+      "name": "Pietro Varano",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55280216,
+      "name": "Ugo Fusaro",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 10,
+      "playerId": 55278779,
+      "name": "Andrea Cola",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55712667,
+      "name": "Leif Ludvig Gustavsen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55373930,
+      "name": "Karl Solheim",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55632259,
+      "name": "Kjell Urstad",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55712141,
+      "name": "Kåre Hauge",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55712974,
+      "name": "Gøran Sæther",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55373874,
+      "name": "Randulf Skram",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55464651,
+      "name": "Per Damgaard",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55715910,
+      "name": "Morten Trædal",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55632195,
+      "name": "Jon-Ove Ryen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55373942,
+      "name": "Harald Martin Nordberg",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55993310,
+      "name": "Bendik Lindstad",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 26,
+      "playerId": 55715249,
+      "name": "Idar Buseth",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 66,
+      "playerId": 55440353,
+      "name": "Branko Bošnjak",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55635389,
+      "name": "Dejan Kežman",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55636036,
+      "name": "Vuk Kravić",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377426,
+      "name": "Goran Mrnjavčević",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377500,
+      "name": "Vladimir Protić",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377446,
+      "name": "Radivoje Cuković",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55635805,
+      "name": "Zoran Milatović",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55635527,
+      "name": "Dragan Perić",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55636236,
+      "name": "Vahid Pjanić",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377239,
+      "name": "Darko Popović",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377707,
+      "name": "Zoran Kitić",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55376992,
+      "name": "Lazar Vlastimirović",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55377432,
+      "name": "Dragan Ljubanović",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 29,
+      "playerId": 55635593,
+      "name": "Slobodan Kojadinović",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55694191,
+      "name": "Antti Hukkanen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55445078,
+      "name": "Peter Carlsson",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55445451,
+      "name": "Antero Kantonen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55714953,
+      "name": "Juhani Nortimo",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55445217,
+      "name": "Jussi Tossavainen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55445284,
+      "name": "Andrian Khitrin",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55694084,
+      "name": "Jari Kaipio",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55444985,
+      "name": "Olli Kukkola",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55694558,
+      "name": "Tommy Ingelen",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55444881,
+      "name": "George Jokisalo",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55444981,
+      "name": "Heikki Sarahete",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 69,
+      "playerId": 55444876,
+      "name": "Mikko Rautavuori",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 33,
+      "playerId": 55640791,
+      "name": "Radomyr Kopzyuh",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-11-30T17:41:56.794Z",
+      "date": "2026-11-30",
+      "week": 3,
+      "countryId": 33,
+      "playerId": 55640595,
+      "name": "Andriy Bashlay",
+      "type": "returned",
+      "weeksAway": 1
     }
   ]
 }

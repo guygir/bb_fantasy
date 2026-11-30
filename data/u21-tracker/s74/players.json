@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-11-29T14:43:28.912Z",
+  "updatedAt": "2026-11-30T17:41:56.794Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -102,39 +102,70 @@
     "55254956": {
       "name": "Florentino Eduegui",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55255071": {
       "name": "Pablo Combis",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55255379": {
+      "name": "Ínigo Vasco",
+      "countryId": 7,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55255567": {
       "name": "Juan Miguel Chávez",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -167,13 +198,19 @@
     "55256923": {
       "name": "Oscar Queipo",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -193,13 +230,19 @@
     "55257313": {
       "name": "Seber Elgezabal",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -219,13 +262,19 @@
     "55258624": {
       "name": "Zuhaitz Arostegi",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -362,117 +411,184 @@
     "55276639": {
       "name": "Pietro Varano",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55276681": {
       "name": "Enrico Rantolo",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55277104": {
       "name": "Scipio Rullo",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55277298": {
       "name": "Alexander Raffaele",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55278451": {
       "name": "Catello Attazzo",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55278599": {
       "name": "Eduardo Barlati",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55278779": {
+      "name": "Andrea Cola",
+      "countryId": 10,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55279101": {
       "name": "Luigi Vivian",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55279395": {
       "name": "Gene Vivian",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55279493": {
       "name": "Guido Cirrotti",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -505,26 +621,38 @@
     "55280216": {
       "name": "Ugo Fusaro",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55280233": {
       "name": "Nicola Laudadio",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -1684,6 +1812,19 @@
         }
       ]
     },
+    "55373874": {
+      "name": "Randulf Skram",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55373895": {
       "name": "Helge Dahl",
       "countryId": 26,
@@ -1697,16 +1838,35 @@
         }
       ]
     },
+    "55373930": {
+      "name": "Karl Solheim",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55373942": {
       "name": "Harald Martin Nordberg",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -1830,52 +1990,115 @@
     "55376992": {
       "name": "Lazar Vlastimirović",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55377239": {
       "name": "Darko Popović",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55377426": {
+      "name": "Goran Mrnjavčević",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55377432": {
       "name": "Dragan Ljubanović",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55377446": {
+      "name": "Radivoje Cuković",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55377500": {
+      "name": "Vladimir Protić",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55377707": {
       "name": "Zoran Kitić",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -2044,6 +2267,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55383248": {
+      "name": "Lazar Mićić",
+      "countryId": 35,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
           "toDate": null
         }
       ]
@@ -3307,6 +3543,19 @@
         }
       ]
     },
+    "55440353": {
+      "name": "Branko Bošnjak",
+      "countryId": 66,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55443870": {
       "name": "Peter Smolárik",
       "countryId": 67,
@@ -3440,26 +3689,38 @@
     "55444876": {
       "name": "Mikko Rautavuori",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55444881": {
       "name": "George Jokisalo",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -3479,26 +3740,38 @@
     "55444981": {
       "name": "Heikki Sarahete",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55444985": {
       "name": "Olli Kukkola",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -3531,39 +3804,57 @@
     "55445078": {
       "name": "Peter Carlsson",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55445217": {
       "name": "Jussi Tossavainen",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55445284": {
       "name": "Andrian Khitrin",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -3596,13 +3887,19 @@
     "55445451": {
       "name": "Antero Kantonen",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -4122,13 +4419,19 @@
     "55464651": {
       "name": "Per Damgaard",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-25"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -4219,13 +4522,19 @@
     "55465320": {
       "name": "Xorxe Cea",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -4804,39 +5113,70 @@
     "55560061": {
       "name": "Enrique Caamaño",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55560568": {
       "name": "Raúl Gironda",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55560761": {
       "name": "Vindio Guzmán Baños",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55561361": {
+      "name": "Ramón Montes de Oca",
+      "countryId": 7,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -4869,13 +5209,19 @@
     "55562809": {
       "name": "Juan Luis Ledu",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -5129,13 +5475,19 @@
     "55572100": {
       "name": "Gianni Arcellotti",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -5739,13 +6091,32 @@
     "55632195": {
       "name": "Jon-Ove Ryen",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55632259": {
+      "name": "Kjell Urstad",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -5957,6 +6328,19 @@
         }
       ]
     },
+    "55635389": {
+      "name": "Dejan Kežman",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55635439": {
       "name": "Dragan Lambulić",
       "countryId": 29,
@@ -5973,13 +6357,19 @@
     "55635527": {
       "name": "Dragan Perić",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -5999,13 +6389,32 @@
     "55635593": {
       "name": "Slobodan Kojadinović",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
+    "55635805": {
+      "name": "Zoran Milatović",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -6025,13 +6434,19 @@
     "55636036": {
       "name": "Vuk Kravić",
       "countryId": 29,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -6045,6 +6460,19 @@
           "toWeek": 3,
           "fromDate": "2026-11-23",
           "toDate": "2026-11-28"
+        }
+      ]
+    },
+    "55636236": {
+      "name": "Vahid Pjanić",
+      "countryId": 29,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -6064,13 +6492,19 @@
     "55640595": {
       "name": "Andriy Bashlay",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -6122,13 +6556,19 @@
     "55640791": {
       "name": "Radomyr Kopzyuh",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -7105,29 +7545,54 @@
         }
       ]
     },
+    "55694084": {
+      "name": "Jari Kaipio",
+      "countryId": 69,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55694191": {
       "name": "Antti Hukkanen",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
     "55694558": {
       "name": "Tommy Ingelen",
       "countryId": 69,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -7209,6 +7674,19 @@
         }
       ]
     },
+    "55708518": {
+      "name": "Renos Kostantelos",
+      "countryId": 77,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55708519": {
       "name": "Rodis Gonidis",
       "countryId": 77,
@@ -7235,6 +7713,19 @@
         }
       ]
     },
+    "55709298": {
+      "name": "Yiannis Mpriolas",
+      "countryId": 77,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55709330": {
       "name": "Alexios Gkoumlas",
       "countryId": 77,
@@ -7244,6 +7735,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55709342": {
+      "name": "Kostas Dimitropoulos",
+      "countryId": 77,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
           "toDate": null
         }
       ]
@@ -7770,13 +8274,19 @@
     "55712141": {
       "name": "Kåre Hauge",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -7991,13 +8501,19 @@
     "55712667": {
       "name": "Leif Ludvig Gustavsen",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-25"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -8069,13 +8585,19 @@
     "55712974": {
       "name": "Gøran Sæther",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -8449,6 +8971,19 @@
         }
       ]
     },
+    "55714953": {
+      "name": "Juhani Nortimo",
+      "countryId": 69,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
+        }
+      ]
+    },
     "55714964": {
       "name": "Mojsie Koneski",
       "countryId": 49,
@@ -8582,13 +9117,19 @@
     "55715249": {
       "name": "Idar Buseth",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -8764,6 +9305,19 @@
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        }
+      ]
+    },
+    "55715910": {
+      "name": "Morten Trædal",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -9907,13 +10461,19 @@
     "55993310": {
       "name": "Bendik Lindstad",
       "countryId": 26,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-11-30",
+          "toDate": null
         }
       ]
     },
@@ -10219,12 +10779,25 @@
     "56231786": {
       "name": "Sadik Mujaković",
       "countryId": 35,
+      "active": false,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": 3,
+          "fromDate": "2026-11-28",
+          "toDate": "2026-11-30"
+        }
+      ]
+    },
+    "56232235": {
+      "name": "Cab Kapsalakis",
+      "countryId": 81,
       "active": true,
       "stints": [
         {
           "fromWeek": 3,
           "toWeek": null,
-          "fromDate": "2026-11-28",
+          "fromDate": "2026-11-30",
           "toDate": null
         }
       ]
