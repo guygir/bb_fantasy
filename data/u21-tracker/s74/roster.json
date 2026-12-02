@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 3,
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T17:41:56.794Z",
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T00:39:17.811Z",
   "countries": [
     {
       "countryId": 75,
@@ -981,7 +981,64 @@
       "countryId": 11,
       "name": "France",
       "pool": "Pool C",
-      "players": []
+      "players": [
+        {
+          "playerId": 55294693,
+          "name": "Jérémy Guillaume"
+        },
+        {
+          "playerId": 55293691,
+          "name": "Charles Fortin"
+        },
+        {
+          "playerId": 55306304,
+          "name": "Nicolas Lefeuvre"
+        },
+        {
+          "playerId": 55579557,
+          "name": "Imer Mouchtaq"
+        },
+        {
+          "playerId": 55292793,
+          "name": "Jimmy Portalier"
+        },
+        {
+          "playerId": 55293653,
+          "name": "Sébastien Sénès"
+        },
+        {
+          "playerId": 55293240,
+          "name": "Djeloul Hamou"
+        },
+        {
+          "playerId": 55293616,
+          "name": "Patrice Sautreuil"
+        },
+        {
+          "playerId": 55579223,
+          "name": "Arnaud Rémy"
+        },
+        {
+          "playerId": 55295337,
+          "name": "Hugues Graillot"
+        },
+        {
+          "playerId": 55294347,
+          "name": "Franck Reinert"
+        },
+        {
+          "playerId": 55579245,
+          "name": "Nicolas Dubos"
+        },
+        {
+          "playerId": 55294193,
+          "name": "Arnaud Pérez"
+        },
+        {
+          "playerId": 55294278,
+          "name": "Julien Vincent"
+        }
+      ]
     },
     {
       "countryId": 87,
@@ -1284,10 +1341,6 @@
         {
           "playerId": 55935467,
           "name": "Pete Gray"
-        },
-        {
-          "playerId": 55656820,
-          "name": "Alan Zammit"
         }
       ]
     },
@@ -2692,6 +2745,10 @@
       "pool": "Pool F",
       "players": [
         {
+          "playerId": 55688998,
+          "name": "Tim Zorec"
+        },
+        {
           "playerId": 55439765,
           "name": "Metod Glebov"
         },
@@ -2706,6 +2763,10 @@
         {
           "playerId": 55688935,
           "name": "Borja Rosić"
+        },
+        {
+          "playerId": 55689071,
+          "name": "Kristijan Kapl"
         },
         {
           "playerId": 55439918,

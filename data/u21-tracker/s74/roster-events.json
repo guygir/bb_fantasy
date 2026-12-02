@@ -3807,6 +3807,159 @@
       "name": "Andriy Bashlay",
       "type": "returned",
       "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55294693,
+      "name": "Jérémy Guillaume",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55293691,
+      "name": "Charles Fortin",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55306304,
+      "name": "Nicolas Lefeuvre",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55579557,
+      "name": "Imer Mouchtaq",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55292793,
+      "name": "Jimmy Portalier",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55293653,
+      "name": "Sébastien Sénès",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55293240,
+      "name": "Djeloul Hamou",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55293616,
+      "name": "Patrice Sautreuil",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55579223,
+      "name": "Arnaud Rémy",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55295337,
+      "name": "Hugues Graillot",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55294347,
+      "name": "Franck Reinert",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55579245,
+      "name": "Nicolas Dubos",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55294193,
+      "name": "Arnaud Pérez",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 11,
+      "playerId": 55294278,
+      "name": "Julien Vincent",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 44,
+      "playerId": 55656820,
+      "name": "Alan Zammit",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 66,
+      "playerId": 55688998,
+      "name": "Tim Zorec",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-02T00:39:17.811Z",
+      "date": "2026-12-02",
+      "week": 3,
+      "countryId": 66,
+      "playerId": 55689071,
+      "name": "Kristijan Kapl",
+      "type": "joined"
     }
   ]
 }
