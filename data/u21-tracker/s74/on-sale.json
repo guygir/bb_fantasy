@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "week": 3,
-  "updatedAt": "2026-12-02T00:39:17.811Z",
+  "updatedAt": "2026-12-03T05:50:20.754Z",
   "players": [
     {
       "playerId": 55370026,
@@ -10,7 +10,7 @@
       "countryId": 24,
       "countryName": "Hrvatska",
       "pool": "Pool C",
-      "dmi": 116779
+      "dmi": 49833
     },
     {
       "playerId": 55719025,
@@ -18,7 +18,7 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 25368
+      "dmi": 86619
     },
     {
       "playerId": 55373930,
@@ -26,7 +26,7 @@
       "countryId": 26,
       "countryName": "Norge",
       "pool": "Pool B",
-      "dmi": 21089
+      "dmi": 57003
     },
     {
       "playerId": 55436592,
@@ -34,7 +34,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 137063
+      "dmi": 114127
     },
     {
       "playerId": 55989647,
@@ -42,7 +42,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 106748
+      "dmi": 71873
     }
   ]
 }
