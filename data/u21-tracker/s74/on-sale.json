@@ -1,24 +1,32 @@
 {
   "season": 74,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "week": 3,
-  "updatedAt": "2026-12-03T05:50:20.754Z",
+  "updatedAt": "2026-12-04T06:32:08.949Z",
   "players": [
+    {
+      "playerId": 55383234,
+      "name": "Vahid Kuduzović",
+      "countryId": 35,
+      "countryName": "Bosna i Hercegovina",
+      "pool": "Pool C",
+      "dmi": 108140
+    },
+    {
+      "playerId": 56237668,
+      "name": "Hambartsoum Soghomonyan",
+      "countryId": 87,
+      "countryName": "Hayastan",
+      "pool": "Pool A",
+      "dmi": 102331
+    },
     {
       "playerId": 55370026,
       "name": "Miran Simeunović",
       "countryId": 24,
       "countryName": "Hrvatska",
       "pool": "Pool C",
-      "dmi": 49833
-    },
-    {
-      "playerId": 55719025,
-      "name": "Josef Lauri",
-      "countryId": 90,
-      "countryName": "Malta",
-      "pool": "Pool E",
-      "dmi": 86619
+      "dmi": 17541
     },
     {
       "playerId": 55373930,
@@ -26,7 +34,15 @@
       "countryId": 26,
       "countryName": "Norge",
       "pool": "Pool B",
-      "dmi": 57003
+      "dmi": 128340
+    },
+    {
+      "playerId": 55419555,
+      "name": "Eustachy Mołczan",
+      "countryId": 58,
+      "countryName": "Polska",
+      "pool": "Pool C",
+      "dmi": 53810
     },
     {
       "playerId": 55436592,
@@ -34,7 +50,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 114127
+      "dmi": 127644
     },
     {
       "playerId": 55989647,
@@ -42,7 +58,15 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 71873
+      "dmi": 1252
+    },
+    {
+      "playerId": 55251092,
+      "name": "Bünyamin Özata",
+      "countryId": 6,
+      "countryName": "Türkiye",
+      "pool": "Pool B",
+      "dmi": 95591
     }
   ]
 }
