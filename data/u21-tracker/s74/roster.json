@@ -2,7 +2,7 @@
   "season": 74,
   "week": 3,
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T06:32:08.949Z",
+  "updatedAt": "2026-12-04T19:27:08.818Z",
   "countries": [
     {
       "countryId": 75,
@@ -91,6 +91,10 @@
         {
           "playerId": 55466338,
           "name": "Həsən Mikayilov"
+        },
+        {
+          "playerId": 55462755,
+          "name": "Olcay Əlizadə"
         },
         {
           "playerId": 55463408,
@@ -1413,6 +1417,10 @@
       "pool": "Pool B",
       "players": [
         {
+          "playerId": 55601463,
+          "name": "Yehoshua Balili"
+        },
+        {
           "playerId": 55334517,
           "name": "Yanir Revivo"
         },
@@ -1957,10 +1965,6 @@
       "pool": "Pool D",
       "players": [
         {
-          "playerId": 55997357,
-          "name": "Stoyan Todorov"
-        },
-        {
           "playerId": 55713181,
           "name": "Vicu Dobrovolschi"
         },
@@ -1973,16 +1977,12 @@
           "name": "Filip Osadciuc"
         },
         {
-          "playerId": 55468116,
-          "name": "Haralambie Ciudin"
-        },
-        {
           "playerId": 55711270,
           "name": "Pavel Caminschi"
         },
         {
-          "playerId": 55468131,
-          "name": "Ion Caldare"
+          "playerId": 55991254,
+          "name": "Nichifor Bustiuc"
         },
         {
           "playerId": 55711176,
@@ -1993,16 +1993,8 @@
           "name": "Vicusor Ababii"
         },
         {
-          "playerId": 55718758,
-          "name": "Sergey Belovol"
-        },
-        {
           "playerId": 55997279,
           "name": "Vicusor Roata"
-        },
-        {
-          "playerId": 55468100,
-          "name": "Isac Milchevici"
         },
         {
           "playerId": 55712793,
@@ -2027,6 +2019,10 @@
         {
           "playerId": 55718832,
           "name": "Serghei Magariu"
+        },
+        {
+          "playerId": 55718940,
+          "name": "Marin Carajia"
         }
       ]
     },
@@ -2046,6 +2042,10 @@
         {
           "playerId": 55465624,
           "name": "Joseph Hering"
+        },
+        {
+          "playerId": 55994145,
+          "name": "Lambert Vierhouten"
         },
         {
           "playerId": 55338162,
@@ -2355,12 +2355,12 @@
           "name": "Mihuț Popa"
         },
         {
-          "playerId": 55711557,
-          "name": "Octavian Cruceru"
-        },
-        {
           "playerId": 55686067,
           "name": "Silvian Nedelcu"
+        },
+        {
+          "playerId": 55711557,
+          "name": "Octavian Cruceru"
         },
         {
           "playerId": 55964296,
@@ -2570,6 +2570,10 @@
         {
           "playerId": 55713847,
           "name": "Angelo Kamer"
+        },
+        {
+          "playerId": 55634483,
+          "name": "Aaron Rindisbacher"
         },
         {
           "playerId": 55715800,
@@ -3139,6 +3143,10 @@
           "name": "Vladyslav Popko"
         },
         {
+          "playerId": 55382166,
+          "name": "Stepan Kornishov"
+        },
+        {
           "playerId": 55382183,
           "name": "Olexiy Shukhovtsev"
         },
@@ -3147,8 +3155,16 @@
           "name": "Dmytro Sharov"
         },
         {
+          "playerId": 55640680,
+          "name": "Roman Bovdur"
+        },
+        {
           "playerId": 55382160,
           "name": "Shmavon Karapetyan"
+        },
+        {
+          "playerId": 55382493,
+          "name": "Vasyl Zherzh"
         },
         {
           "playerId": 55382302,

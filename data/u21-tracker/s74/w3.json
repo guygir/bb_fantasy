@@ -1,0 +1,5321 @@
+{
+  "season": 74,
+  "week": 3,
+  "scrapedAt": "2026-12-04T19:27:08.818Z",
+  "source": "https://legacy.buzzerbeater.com/world/standings?teamid=1015",
+  "countries": [
+    {
+      "countryId": 75,
+      "name": "Andorra",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55463838,
+          "name": "Carles Querol",
+          "dmi": 49456,
+          "gameShape": 5,
+          "salary": 121254
+        },
+        {
+          "playerId": 55711600,
+          "name": "Francesc Piferrer",
+          "dmi": 38724,
+          "gameShape": 3,
+          "salary": 47685
+        },
+        {
+          "playerId": 55718991,
+          "name": "Martí Castell",
+          "dmi": 40377,
+          "gameShape": 8,
+          "salary": 84912
+        },
+        {
+          "playerId": 55997418,
+          "name": "Jonatan Giró",
+          "dmi": 34551,
+          "gameShape": 6,
+          "salary": 80636
+        },
+        {
+          "playerId": 55466963,
+          "name": "Ferran Angulo",
+          "dmi": 3799,
+          "gameShape": 5,
+          "salary": 188846
+        },
+        {
+          "playerId": 55997462,
+          "name": "Guillem Baixas",
+          "dmi": 56151,
+          "gameShape": 7,
+          "salary": 87037
+        },
+        {
+          "playerId": 55713050,
+          "name": "Daniel Obrador",
+          "dmi": 124097,
+          "gameShape": 1,
+          "salary": 58061
+        },
+        {
+          "playerId": 55718768,
+          "name": "Rafel Carles",
+          "dmi": 84292,
+          "gameShape": 7,
+          "salary": 93901
+        },
+        {
+          "playerId": 55463389,
+          "name": "Pol Escribà",
+          "dmi": 141699,
+          "gameShape": 4,
+          "salary": 197287
+        },
+        {
+          "playerId": 55715428,
+          "name": "Lluís Colobran",
+          "dmi": 108487,
+          "gameShape": 6,
+          "salary": 30921
+        },
+        {
+          "playerId": 55713025,
+          "name": "Jordi Guillemó",
+          "dmi": 107559,
+          "gameShape": 1,
+          "salary": 188388
+        },
+        {
+          "playerId": 55465517,
+          "name": "Carles Companys",
+          "dmi": 99945,
+          "gameShape": 3,
+          "salary": 37725
+        }
+      ]
+    },
+    {
+      "countryId": 88,
+      "name": "Azərbaycan",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55461555,
+          "name": "Afşar Zeynalov",
+          "dmi": 57043,
+          "gameShape": 3,
+          "salary": 23622
+        },
+        {
+          "playerId": 55469389,
+          "name": "Serin Abdulla",
+          "dmi": 34220,
+          "gameShape": 4,
+          "salary": 122780
+        },
+        {
+          "playerId": 55715979,
+          "name": "Aras Qərabəyli",
+          "dmi": 3927,
+          "gameShape": 6,
+          "salary": 32789
+        },
+        {
+          "playerId": 55463232,
+          "name": "Selgüc Hasanov",
+          "dmi": 121095,
+          "gameShape": 5,
+          "salary": 64665
+        },
+        {
+          "playerId": 55991604,
+          "name": "Baysu Həşimov",
+          "dmi": 58552,
+          "gameShape": 1,
+          "salary": 100426
+        },
+        {
+          "playerId": 55465734,
+          "name": "Gelenovca Şirinov",
+          "dmi": 32020,
+          "gameShape": 8,
+          "salary": 5248
+        },
+        {
+          "playerId": 55466338,
+          "name": "Həsən Mikayilov",
+          "dmi": 140272,
+          "gameShape": 4,
+          "salary": 195472
+        },
+        {
+          "playerId": 55462755,
+          "name": "Olcay Əlizadə",
+          "dmi": 136519,
+          "gameShape": 3,
+          "salary": 34309
+        },
+        {
+          "playerId": 55463408,
+          "name": "Ayman Əjdərov",
+          "dmi": 13271,
+          "gameShape": 1,
+          "salary": 110355
+        },
+        {
+          "playerId": 55720038,
+          "name": "Qayım Bayramov",
+          "dmi": 86191,
+          "gameShape": 5,
+          "salary": 17167
+        },
+        {
+          "playerId": 55713952,
+          "name": "Ruslan Yolçuyev",
+          "dmi": 83198,
+          "gameShape": 8,
+          "salary": 73539
+        },
+        {
+          "playerId": 55715306,
+          "name": "Gennady Fil",
+          "dmi": 146853,
+          "gameShape": 3,
+          "salary": 129729
+        }
+      ]
+    },
+    {
+      "countryId": 85,
+      "name": "Belarus",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55460319,
+          "name": "Hipalit Larszyk",
+          "dmi": 65528,
+          "gameShape": 2,
+          "salary": 27576
+        },
+        {
+          "playerId": 55460356,
+          "name": "Jakub Al'hovik",
+          "dmi": 127396,
+          "gameShape": 2,
+          "salary": 106187
+        },
+        {
+          "playerId": 55460321,
+          "name": "Alexey Soloninkin",
+          "dmi": 125078,
+          "gameShape": 1,
+          "salary": 76750
+        },
+        {
+          "playerId": 55460322,
+          "name": "Makar Atrakhovich",
+          "dmi": 108206,
+          "gameShape": 2,
+          "salary": 175827
+        },
+        {
+          "playerId": 55464508,
+          "name": "Vitaut Markijanau",
+          "dmi": 27558,
+          "gameShape": 6,
+          "salary": 8941
+        },
+        {
+          "playerId": 55709510,
+          "name": "Arhip Zubkovich",
+          "dmi": 74448,
+          "gameShape": 3,
+          "salary": 132284
+        },
+        {
+          "playerId": 55709526,
+          "name": "Zbigniew Denko",
+          "dmi": 29706,
+          "gameShape": 6,
+          "salary": 68405
+        },
+        {
+          "playerId": 55460373,
+          "name": "Nestser Petrykau",
+          "dmi": 55608,
+          "gameShape": 1,
+          "salary": 144753
+        },
+        {
+          "playerId": 55460433,
+          "name": "Antsip Tsyrul'",
+          "dmi": 99792,
+          "gameShape": 6,
+          "salary": 75851
+        },
+        {
+          "playerId": 55709531,
+          "name": "Siarhey Miadouski",
+          "dmi": 88251,
+          "gameShape": 7,
+          "salary": 193544
+        },
+        {
+          "playerId": 55460439,
+          "name": "Liaksej Ratau",
+          "dmi": 24307,
+          "gameShape": 4,
+          "salary": 162579
+        },
+        {
+          "playerId": 55709569,
+          "name": "Vojtus' Bakuta",
+          "dmi": 128501,
+          "gameShape": 5,
+          "salary": 40669
+        }
+      ]
+    },
+    {
+      "countryId": 13,
+      "name": "Belgium",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55710878,
+          "name": "Olaf Perelman",
+          "dmi": 120438,
+          "gameShape": 9,
+          "salary": 2298
+        },
+        {
+          "playerId": 55325985,
+          "name": "Elias Mathieu",
+          "dmi": 67190,
+          "gameShape": 6,
+          "salary": 148289
+        },
+        {
+          "playerId": 55326010,
+          "name": "Nemo De Laere",
+          "dmi": 25153,
+          "gameShape": 9,
+          "salary": 2504
+        },
+        {
+          "playerId": 55325826,
+          "name": "Dylan Bogemans",
+          "dmi": 70154,
+          "gameShape": 7,
+          "salary": 116243
+        },
+        {
+          "playerId": 55326187,
+          "name": "Colin Blommaerts",
+          "dmi": 18323,
+          "gameShape": 9,
+          "salary": 67060
+        },
+        {
+          "playerId": 55326120,
+          "name": "Mahmoud Ali",
+          "dmi": 145223,
+          "gameShape": 1,
+          "salary": 66522
+        },
+        {
+          "playerId": 55325934,
+          "name": "Noah Robbens",
+          "dmi": 38956,
+          "gameShape": 5,
+          "salary": 10687
+        },
+        {
+          "playerId": 55325763,
+          "name": "Marijn Hennuy",
+          "dmi": 84674,
+          "gameShape": 8,
+          "salary": 35951
+        },
+        {
+          "playerId": 55714987,
+          "name": "Marnix Lefevre",
+          "dmi": 141217,
+          "gameShape": 6,
+          "salary": 119329
+        },
+        {
+          "playerId": 55326063,
+          "name": "Seth Delcart",
+          "dmi": 147615,
+          "gameShape": 7,
+          "salary": 114259
+        },
+        {
+          "playerId": 55325879,
+          "name": "Mouss N'Dao",
+          "dmi": 44774,
+          "gameShape": 9,
+          "salary": 60350
+        },
+        {
+          "playerId": 55326119,
+          "name": "Edmundo Moutinho",
+          "dmi": 140330,
+          "gameShape": 3,
+          "salary": 61263
+        },
+        {
+          "playerId": 55593685,
+          "name": "Milan Leuntjens",
+          "dmi": 142904,
+          "gameShape": 1,
+          "salary": 162954
+        },
+        {
+          "playerId": 55326188,
+          "name": "Oleg De Leyn",
+          "dmi": 54793,
+          "gameShape": 2,
+          "salary": 138599
+        }
+      ]
+    },
+    {
+      "countryId": 35,
+      "name": "Bosna i Hercegovina",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55383469,
+          "name": "Dino Zjalić",
+          "dmi": 15053,
+          "gameShape": 2,
+          "salary": 73018
+        },
+        {
+          "playerId": 55465496,
+          "name": "Igor Lučić",
+          "dmi": 131382,
+          "gameShape": 4,
+          "salary": 166341
+        },
+        {
+          "playerId": 55462810,
+          "name": "Mahir Mucinić",
+          "dmi": 35622,
+          "gameShape": 3,
+          "salary": 107971
+        },
+        {
+          "playerId": 55383234,
+          "name": "Vahid Kuduzović",
+          "dmi": 141477,
+          "gameShape": 8,
+          "salary": 52735
+        },
+        {
+          "playerId": 55383200,
+          "name": "Safet Hajduković",
+          "dmi": 52924,
+          "gameShape": 7,
+          "salary": 111546
+        },
+        {
+          "playerId": 55383344,
+          "name": "Edin Vlašić",
+          "dmi": 92736,
+          "gameShape": 3,
+          "salary": 115965
+        },
+        {
+          "playerId": 55383248,
+          "name": "Lazar Mićić",
+          "dmi": 23519,
+          "gameShape": 8,
+          "salary": 165959
+        },
+        {
+          "playerId": 55383454,
+          "name": "Nadir Balić",
+          "dmi": 78630,
+          "gameShape": 4,
+          "salary": 37622
+        },
+        {
+          "playerId": 55383211,
+          "name": "Vid Omrčen",
+          "dmi": 45253,
+          "gameShape": 7,
+          "salary": 46777
+        },
+        {
+          "playerId": 55383347,
+          "name": "Joško Ljubić",
+          "dmi": 64925,
+          "gameShape": 3,
+          "salary": 97248
+        },
+        {
+          "playerId": 55641682,
+          "name": "Muamer Smiljanić",
+          "dmi": 6815,
+          "gameShape": 7,
+          "salary": 49184
+        },
+        {
+          "playerId": 55383254,
+          "name": "Mehmedalija Lagumdžija",
+          "dmi": 108425,
+          "gameShape": 6,
+          "salary": 44438
+        },
+        {
+          "playerId": 55641589,
+          "name": "Samir Ovčina",
+          "dmi": 75018,
+          "gameShape": 6,
+          "salary": 77111
+        },
+        {
+          "playerId": 55383385,
+          "name": "Gaj Hašek",
+          "dmi": 112342,
+          "gameShape": 4,
+          "salary": 161490
+        },
+        {
+          "playerId": 55383282,
+          "name": "Nikola Pušić",
+          "dmi": 133832,
+          "gameShape": 8,
+          "salary": 179805
+        },
+        {
+          "playerId": 55641734,
+          "name": "Almir Adilović",
+          "dmi": 9935,
+          "gameShape": 7,
+          "salary": 61998
+        },
+        {
+          "playerId": 55641699,
+          "name": "Muamer Ferhatović",
+          "dmi": 93429,
+          "gameShape": 1,
+          "salary": 116951
+        },
+        {
+          "playerId": 55383475,
+          "name": "Josip Muštra",
+          "dmi": 36751,
+          "gameShape": 8,
+          "salary": 179024
+        }
+      ]
+    },
+    {
+      "countryId": 36,
+      "name": "Bulgaria",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55711059,
+          "name": "Angel Alexandrov",
+          "dmi": 45634,
+          "gameShape": 9,
+          "salary": 175604
+        },
+        {
+          "playerId": 55464891,
+          "name": "Valeri Iliev",
+          "dmi": 130322,
+          "gameShape": 6,
+          "salary": 30010
+        },
+        {
+          "playerId": 55645813,
+          "name": "Dobri Misliev",
+          "dmi": 111590,
+          "gameShape": 9,
+          "salary": 105902
+        },
+        {
+          "playerId": 55387543,
+          "name": "Krum Vasilev",
+          "dmi": 76869,
+          "gameShape": 3,
+          "salary": 34201
+        },
+        {
+          "playerId": 55387488,
+          "name": "Alexander Kerezov",
+          "dmi": 83420,
+          "gameShape": 5,
+          "salary": 181942
+        },
+        {
+          "playerId": 55466270,
+          "name": "Bolat Kurttekin",
+          "dmi": 122731,
+          "gameShape": 4,
+          "salary": 20975
+        },
+        {
+          "playerId": 55387343,
+          "name": "Kiril Iliev",
+          "dmi": 8521,
+          "gameShape": 7,
+          "salary": 44998
+        },
+        {
+          "playerId": 55387382,
+          "name": "Ivan Iliev",
+          "dmi": 94840,
+          "gameShape": 4,
+          "salary": 125676
+        },
+        {
+          "playerId": 55387316,
+          "name": "Todor Vasilev",
+          "dmi": 24113,
+          "gameShape": 4,
+          "salary": 35810
+        },
+        {
+          "playerId": 55715338,
+          "name": "Doychin Kolev",
+          "dmi": 119608,
+          "gameShape": 7,
+          "salary": 124059
+        },
+        {
+          "playerId": 55387418,
+          "name": "Rusi Kolarov",
+          "dmi": 24632,
+          "gameShape": 8,
+          "salary": 139795
+        },
+        {
+          "playerId": 55387295,
+          "name": "Petar Tzvetkov",
+          "dmi": 145617,
+          "gameShape": 8,
+          "salary": 198783
+        },
+        {
+          "playerId": 55387459,
+          "name": "Emanuel Hovhannesyan",
+          "dmi": 106680,
+          "gameShape": 2,
+          "salary": 31751
+        },
+        {
+          "playerId": 55387491,
+          "name": "Martin Zlatanov",
+          "dmi": 92525,
+          "gameShape": 2,
+          "salary": 160048
+        },
+        {
+          "playerId": 55387395,
+          "name": "Petar Stoyanov",
+          "dmi": 130108,
+          "gameShape": 9,
+          "salary": 34647
+        },
+        {
+          "playerId": 55464229,
+          "name": "Atanas Mihaylov",
+          "dmi": 29871,
+          "gameShape": 3,
+          "salary": 105633
+        },
+        {
+          "playerId": 55465849,
+          "name": "Angel Petrov",
+          "dmi": 41847,
+          "gameShape": 7,
+          "salary": 129924
+        }
+      ]
+    },
+    {
+      "countryId": 37,
+      "name": "Česká Rep.",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55388395,
+          "name": "Ivo Ujčík",
+          "dmi": 134214,
+          "gameShape": 7,
+          "salary": 183783
+        },
+        {
+          "playerId": 55646614,
+          "name": "Wiesław Tomal",
+          "dmi": 126121,
+          "gameShape": 7,
+          "salary": 198830
+        },
+        {
+          "playerId": 55925254,
+          "name": "Marcel Luža",
+          "dmi": 149609,
+          "gameShape": 1,
+          "salary": 106048
+        },
+        {
+          "playerId": 55925256,
+          "name": "Tomáš Volf",
+          "dmi": 44166,
+          "gameShape": 6,
+          "salary": 145037
+        },
+        {
+          "playerId": 55712377,
+          "name": "Ivan Lepeška",
+          "dmi": 82521,
+          "gameShape": 7,
+          "salary": 75999
+        },
+        {
+          "playerId": 55388681,
+          "name": "Jindřich Kašpar",
+          "dmi": 45379,
+          "gameShape": 4,
+          "salary": 65716
+        },
+        {
+          "playerId": 55646973,
+          "name": "Kazimír Baťánek",
+          "dmi": 66594,
+          "gameShape": 1,
+          "salary": 168815
+        },
+        {
+          "playerId": 55646646,
+          "name": "Jindřich Vichnar",
+          "dmi": 120262,
+          "gameShape": 6,
+          "salary": 153231
+        },
+        {
+          "playerId": 55925245,
+          "name": "Jakub Števko",
+          "dmi": 138151,
+          "gameShape": 3,
+          "salary": 7691
+        },
+        {
+          "playerId": 55646884,
+          "name": "Jan Vondrouš",
+          "dmi": 8257,
+          "gameShape": 5,
+          "salary": 189425
+        },
+        {
+          "playerId": 55465292,
+          "name": "Maxim Pivko",
+          "dmi": 27289,
+          "gameShape": 6,
+          "salary": 184786
+        },
+        {
+          "playerId": 55711303,
+          "name": "Vladimír Buchar",
+          "dmi": 75710,
+          "gameShape": 7,
+          "salary": 142439
+        },
+        {
+          "playerId": 55646685,
+          "name": "Miroslav Vocásek",
+          "dmi": 102745,
+          "gameShape": 7,
+          "salary": 10036
+        },
+        {
+          "playerId": 55388596,
+          "name": "Boris Serbin",
+          "dmi": 44468,
+          "gameShape": 9,
+          "salary": 147830
+        },
+        {
+          "playerId": 55388320,
+          "name": "David Hejtmánek",
+          "dmi": 107358,
+          "gameShape": 9,
+          "salary": 11691
+        },
+        {
+          "playerId": 55388396,
+          "name": "Bedřich Bukáček",
+          "dmi": 80878,
+          "gameShape": 4,
+          "salary": 93875
+        }
+      ]
+    },
+    {
+      "countryId": 76,
+      "name": "Crna Gora",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55458246,
+          "name": "Vuk Marković",
+          "dmi": 87966,
+          "gameShape": 2,
+          "salary": 100000
+        },
+        {
+          "playerId": 55710855,
+          "name": "Nikša Kaljić",
+          "dmi": 103634,
+          "gameShape": 9,
+          "salary": 12543
+        },
+        {
+          "playerId": 55708456,
+          "name": "Mihajlo Perović",
+          "dmi": 36014,
+          "gameShape": 7,
+          "salary": 131150
+        },
+        {
+          "playerId": 55708438,
+          "name": "Ljubomir Luković",
+          "dmi": 110523,
+          "gameShape": 9,
+          "salary": 104243
+        },
+        {
+          "playerId": 55989185,
+          "name": "Vojin Medenica",
+          "dmi": 2663,
+          "gameShape": 4,
+          "salary": 178089
+        },
+        {
+          "playerId": 55713747,
+          "name": "Darko Tafra",
+          "dmi": 146871,
+          "gameShape": 3,
+          "salary": 63796
+        },
+        {
+          "playerId": 55707492,
+          "name": "Vojo Luković",
+          "dmi": 102225,
+          "gameShape": 9,
+          "salary": 100598
+        },
+        {
+          "playerId": 55707902,
+          "name": "Simon Čvorović",
+          "dmi": 98011,
+          "gameShape": 1,
+          "salary": 11696
+        },
+        {
+          "playerId": 55707500,
+          "name": "Pavle Boljević",
+          "dmi": 83904,
+          "gameShape": 7,
+          "salary": 111545
+        }
+      ]
+    },
+    {
+      "countryId": 81,
+      "name": "Cymru",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55991857,
+          "name": "Greg Richardson",
+          "dmi": 69874,
+          "gameShape": 3,
+          "salary": 59096
+        },
+        {
+          "playerId": 55992141,
+          "name": "David Clarke",
+          "dmi": 145571,
+          "gameShape": 5,
+          "salary": 157163
+        },
+        {
+          "playerId": 55462419,
+          "name": "Neal Marsh",
+          "dmi": 16955,
+          "gameShape": 5,
+          "salary": 172347
+        },
+        {
+          "playerId": 55715111,
+          "name": "Steven Litherland",
+          "dmi": 72928,
+          "gameShape": 8,
+          "salary": 45711
+        },
+        {
+          "playerId": 55468163,
+          "name": "Lewis Pryce",
+          "dmi": 128568,
+          "gameShape": 2,
+          "salary": 110077
+        },
+        {
+          "playerId": 55464277,
+          "name": "Mark Maric",
+          "dmi": 117092,
+          "gameShape": 7,
+          "salary": 99349
+        },
+        {
+          "playerId": 55466340,
+          "name": "Andrew Lennie",
+          "dmi": 78444,
+          "gameShape": 5,
+          "salary": 199681
+        },
+        {
+          "playerId": 55461699,
+          "name": "Jonathan MacFergus",
+          "dmi": 44700,
+          "gameShape": 8,
+          "salary": 68226
+        },
+        {
+          "playerId": 55714073,
+          "name": "Michael Neal-Sturgess",
+          "dmi": 133815,
+          "gameShape": 3,
+          "salary": 151920
+        },
+        {
+          "playerId": 55718874,
+          "name": "Mickey Johnston",
+          "dmi": 128766,
+          "gameShape": 8,
+          "salary": 67028
+        },
+        {
+          "playerId": 56232235,
+          "name": "Cab Kapsalakis",
+          "dmi": 7151,
+          "gameShape": 4,
+          "salary": 11634
+        },
+        {
+          "playerId": 56232891,
+          "name": "Don Chelmsford",
+          "dmi": 30554,
+          "gameShape": 7,
+          "salary": 167852
+        },
+        {
+          "playerId": 55992226,
+          "name": "Brett Schroeter",
+          "dmi": 7711,
+          "gameShape": 1,
+          "salary": 77038
+        },
+        {
+          "playerId": 55997238,
+          "name": "Dick Duguid",
+          "dmi": 133297,
+          "gameShape": 3,
+          "salary": 69053
+        },
+        {
+          "playerId": 55711002,
+          "name": "Duncan Gluckman",
+          "dmi": 50880,
+          "gameShape": 6,
+          "salary": 172637
+        }
+      ]
+    },
+    {
+      "countryId": 77,
+      "name": "Cyprus",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55989939,
+          "name": "Sotiris Markopoulos",
+          "dmi": 121842,
+          "gameShape": 5,
+          "salary": 17388
+        },
+        {
+          "playerId": 55734563,
+          "name": "Isaak Mavilis",
+          "dmi": 115642,
+          "gameShape": 5,
+          "salary": 104012
+        },
+        {
+          "playerId": 55709342,
+          "name": "Kostas Dimitropoulos",
+          "dmi": 53489,
+          "gameShape": 3,
+          "salary": 174139
+        },
+        {
+          "playerId": 55708495,
+          "name": "Erotokritos Mantarinopoulos",
+          "dmi": 95518,
+          "gameShape": 7,
+          "salary": 42073
+        },
+        {
+          "playerId": 55708524,
+          "name": "Panos Griparis",
+          "dmi": 113218,
+          "gameShape": 4,
+          "salary": 91403
+        },
+        {
+          "playerId": 55986802,
+          "name": "Eftichis Egkelados",
+          "dmi": 139335,
+          "gameShape": 8,
+          "salary": 73554
+        },
+        {
+          "playerId": 55708518,
+          "name": "Renos Kostantelos",
+          "dmi": 112851,
+          "gameShape": 5,
+          "salary": 45827
+        },
+        {
+          "playerId": 55709298,
+          "name": "Yiannis Mpriolas",
+          "dmi": 35671,
+          "gameShape": 8,
+          "salary": 194094
+        },
+        {
+          "playerId": 55986790,
+          "name": "Efthimis Avdikos",
+          "dmi": 18127,
+          "gameShape": 9,
+          "salary": 113829
+        },
+        {
+          "playerId": 55464097,
+          "name": "Yiannis Dragotis",
+          "dmi": 40620,
+          "gameShape": 6,
+          "salary": 21352
+        },
+        {
+          "playerId": 55715563,
+          "name": "Lisandros Gouninos",
+          "dmi": 146562,
+          "gameShape": 8,
+          "salary": 32057
+        },
+        {
+          "playerId": 55462215,
+          "name": "Nikos Manaras",
+          "dmi": 140982,
+          "gameShape": 1,
+          "salary": 188589
+        },
+        {
+          "playerId": 55709330,
+          "name": "Alexios Gkoumlas",
+          "dmi": 92115,
+          "gameShape": 7,
+          "salary": 96084
+        },
+        {
+          "playerId": 55459313,
+          "name": "Themis Mantzourakis",
+          "dmi": 2276,
+          "gameShape": 9,
+          "salary": 28657
+        },
+        {
+          "playerId": 55708519,
+          "name": "Rodis Gonidis",
+          "dmi": 61170,
+          "gameShape": 6,
+          "salary": 190505
+        },
+        {
+          "playerId": 55466541,
+          "name": "Nikos Mpotsis",
+          "dmi": 96381,
+          "gameShape": 3,
+          "salary": 103178
+        }
+      ]
+    },
+    {
+      "countryId": 39,
+      "name": "Danmark",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55650737,
+          "name": "Ricco Bøgholm",
+          "dmi": 132630,
+          "gameShape": 9,
+          "salary": 13687
+        },
+        {
+          "playerId": 55650773,
+          "name": "Anton Lyngaa",
+          "dmi": 60799,
+          "gameShape": 5,
+          "salary": 162577
+        },
+        {
+          "playerId": 55929245,
+          "name": "Teis Askham",
+          "dmi": 111341,
+          "gameShape": 2,
+          "salary": 43308
+        },
+        {
+          "playerId": 55712563,
+          "name": "Marcus Harlind Aagaard",
+          "dmi": 124191,
+          "gameShape": 4,
+          "salary": 189760
+        },
+        {
+          "playerId": 55929334,
+          "name": "Ben Von Eyben",
+          "dmi": 117712,
+          "gameShape": 9,
+          "salary": 180902
+        },
+        {
+          "playerId": 55992534,
+          "name": "Tobias Trøjborg",
+          "dmi": 141796,
+          "gameShape": 5,
+          "salary": 179695
+        },
+        {
+          "playerId": 55650721,
+          "name": "Jens Peter Krüger",
+          "dmi": 62324,
+          "gameShape": 5,
+          "salary": 115415
+        },
+        {
+          "playerId": 55650839,
+          "name": "Torkild Foged",
+          "dmi": 52587,
+          "gameShape": 6,
+          "salary": 158968
+        },
+        {
+          "playerId": 55929222,
+          "name": "Lau Mortensen",
+          "dmi": 84100,
+          "gameShape": 7,
+          "salary": 118805
+        },
+        {
+          "playerId": 55650874,
+          "name": "Mattias Eskerod",
+          "dmi": 54837,
+          "gameShape": 1,
+          "salary": 131380
+        },
+        {
+          "playerId": 55650872,
+          "name": "Gunner Tomshøj",
+          "dmi": 80512,
+          "gameShape": 8,
+          "salary": 146072
+        },
+        {
+          "playerId": 55392431,
+          "name": "Mogens Kramer",
+          "dmi": 125015,
+          "gameShape": 3,
+          "salary": 182087
+        },
+        {
+          "playerId": 55715824,
+          "name": "Laurids Grosser Jensen",
+          "dmi": 32839,
+          "gameShape": 8,
+          "salary": 145078
+        },
+        {
+          "playerId": 55712487,
+          "name": "Kenn Becker",
+          "dmi": 95847,
+          "gameShape": 8,
+          "salary": 198010
+        },
+        {
+          "playerId": 55711210,
+          "name": "Leo Boelt",
+          "dmi": 34016,
+          "gameShape": 6,
+          "salary": 102612
+        }
+      ]
+    },
+    {
+      "countryId": 8,
+      "name": "Deutschland",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55566265,
+          "name": "Jannick Hesler",
+          "dmi": 55392,
+          "gameShape": 3,
+          "salary": 119904
+        },
+        {
+          "playerId": 55566478,
+          "name": "Ludwig Bystram",
+          "dmi": 134968,
+          "gameShape": 9,
+          "salary": 95241
+        },
+        {
+          "playerId": 55567194,
+          "name": "Jakob Johannes van der Linden",
+          "dmi": 119962,
+          "gameShape": 8,
+          "salary": 156406
+        },
+        {
+          "playerId": 55271948,
+          "name": "Fritz Rackel",
+          "dmi": 137575,
+          "gameShape": 6,
+          "salary": 123560
+        },
+        {
+          "playerId": 55567097,
+          "name": "Thorsten Satzenhofen",
+          "dmi": 31255,
+          "gameShape": 9,
+          "salary": 46155
+        },
+        {
+          "playerId": 55566756,
+          "name": "Sebastian Schirra",
+          "dmi": 47682,
+          "gameShape": 2,
+          "salary": 193937
+        },
+        {
+          "playerId": 55271801,
+          "name": "Marco Stussig",
+          "dmi": 44104,
+          "gameShape": 1,
+          "salary": 175945
+        },
+        {
+          "playerId": 55271839,
+          "name": "Hanning Lauenburg",
+          "dmi": 93909,
+          "gameShape": 1,
+          "salary": 27223
+        },
+        {
+          "playerId": 55272166,
+          "name": "Pavel Chukalin",
+          "dmi": 129157,
+          "gameShape": 7,
+          "salary": 75402
+        },
+        {
+          "playerId": 55566743,
+          "name": "Paul Reick",
+          "dmi": 80454,
+          "gameShape": 9,
+          "salary": 150280
+        },
+        {
+          "playerId": 55271358,
+          "name": "Sascha Wiblishauser",
+          "dmi": 41895,
+          "gameShape": 5,
+          "salary": 87594
+        },
+        {
+          "playerId": 55271546,
+          "name": "Mirko Vuković",
+          "dmi": 12664,
+          "gameShape": 8,
+          "salary": 24777
+        },
+        {
+          "playerId": 55566727,
+          "name": "Marvin Wechmar",
+          "dmi": 84160,
+          "gameShape": 2,
+          "salary": 124621
+        },
+        {
+          "playerId": 55272284,
+          "name": "Constantin Kleinhenz",
+          "dmi": 3599,
+          "gameShape": 3,
+          "salary": 109041
+        },
+        {
+          "playerId": 55566991,
+          "name": "Torsten Schumacher",
+          "dmi": 92430,
+          "gameShape": 2,
+          "salary": 54676
+        },
+        {
+          "playerId": 55461889,
+          "name": "Quintin Wengersky",
+          "dmi": 76306,
+          "gameShape": 3,
+          "salary": 184746
+        },
+        {
+          "playerId": 55566759,
+          "name": "Magnus Daumen",
+          "dmi": 91754,
+          "gameShape": 7,
+          "salary": 77791
+        },
+        {
+          "playerId": 55271506,
+          "name": "Lukas Scharnwebber",
+          "dmi": 19854,
+          "gameShape": 7,
+          "salary": 171520
+        }
+      ]
+    },
+    {
+      "countryId": 41,
+      "name": "Eesti",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55393610,
+          "name": "Osip Loshchilov",
+          "dmi": 17435,
+          "gameShape": 7,
+          "salary": 176942
+        },
+        {
+          "playerId": 55393489,
+          "name": "Leonty Markin",
+          "dmi": 39480,
+          "gameShape": 8,
+          "salary": 40017
+        },
+        {
+          "playerId": 55393548,
+          "name": "Andreas Kivimäe",
+          "dmi": 17455,
+          "gameShape": 2,
+          "salary": 193545
+        },
+        {
+          "playerId": 55393757,
+          "name": "Gunnar Ambros",
+          "dmi": 58810,
+          "gameShape": 6,
+          "salary": 140958
+        },
+        {
+          "playerId": 55393472,
+          "name": "Frank Rebane",
+          "dmi": 47462,
+          "gameShape": 8,
+          "salary": 3028
+        },
+        {
+          "playerId": 55394410,
+          "name": "Einar Kaasik",
+          "dmi": 54540,
+          "gameShape": 2,
+          "salary": 59819
+        },
+        {
+          "playerId": 55394016,
+          "name": "Arne Lill",
+          "dmi": 51381,
+          "gameShape": 2,
+          "salary": 18141
+        },
+        {
+          "playerId": 55393863,
+          "name": "Sven Kolde",
+          "dmi": 105756,
+          "gameShape": 9,
+          "salary": 2978
+        },
+        {
+          "playerId": 55393488,
+          "name": "Tambet Raidmets",
+          "dmi": 138160,
+          "gameShape": 3,
+          "salary": 17239
+        },
+        {
+          "playerId": 55394122,
+          "name": "Ude Kastl",
+          "dmi": 23789,
+          "gameShape": 7,
+          "salary": 59729
+        },
+        {
+          "playerId": 55393981,
+          "name": "Peter Hõbe",
+          "dmi": 27453,
+          "gameShape": 6,
+          "salary": 54475
+        },
+        {
+          "playerId": 55652615,
+          "name": "Kristo Kalda",
+          "dmi": 30131,
+          "gameShape": 9,
+          "salary": 110475
+        },
+        {
+          "playerId": 55394095,
+          "name": "Indrek Ploom",
+          "dmi": 146175,
+          "gameShape": 8,
+          "salary": 144541
+        }
+      ]
+    },
+    {
+      "countryId": 14,
+      "name": "England",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55329838,
+          "name": "Emile Hunt",
+          "dmi": 119873,
+          "gameShape": 6,
+          "salary": 93259
+        },
+        {
+          "playerId": 55329865,
+          "name": "Johnny Royston",
+          "dmi": 23314,
+          "gameShape": 1,
+          "salary": 23092
+        },
+        {
+          "playerId": 55329781,
+          "name": "Barker Koutrakos",
+          "dmi": 45557,
+          "gameShape": 8,
+          "salary": 12144
+        },
+        {
+          "playerId": 55329997,
+          "name": "Stephen Ham",
+          "dmi": 54228,
+          "gameShape": 1,
+          "salary": 98909
+        },
+        {
+          "playerId": 55330167,
+          "name": "Brian Lynch",
+          "dmi": 126615,
+          "gameShape": 1,
+          "salary": 138567
+        },
+        {
+          "playerId": 55330015,
+          "name": "Stephen Lockhart",
+          "dmi": 127525,
+          "gameShape": 3,
+          "salary": 78744
+        },
+        {
+          "playerId": 55463783,
+          "name": "Hamilton Ansell",
+          "dmi": 68621,
+          "gameShape": 5,
+          "salary": 32292
+        },
+        {
+          "playerId": 55329722,
+          "name": "John MacCause",
+          "dmi": 50973,
+          "gameShape": 1,
+          "salary": 92630
+        },
+        {
+          "playerId": 55330029,
+          "name": "Brady Malin",
+          "dmi": 134055,
+          "gameShape": 2,
+          "salary": 181542
+        },
+        {
+          "playerId": 55329741,
+          "name": "Carl McAdam",
+          "dmi": 142816,
+          "gameShape": 2,
+          "salary": 99053
+        },
+        {
+          "playerId": 55462293,
+          "name": "Connor Hicks",
+          "dmi": 24762,
+          "gameShape": 5,
+          "salary": 116600
+        },
+        {
+          "playerId": 55597475,
+          "name": "Brent Campbell",
+          "dmi": 15300,
+          "gameShape": 2,
+          "salary": 82176
+        },
+        {
+          "playerId": 55597598,
+          "name": "Christopher Chiara",
+          "dmi": 34570,
+          "gameShape": 2,
+          "salary": 73001
+        },
+        {
+          "playerId": 55329979,
+          "name": "Mark Turnbull",
+          "dmi": 118505,
+          "gameShape": 8,
+          "salary": 110899
+        },
+        {
+          "playerId": 55597380,
+          "name": "Hayden Dean",
+          "dmi": 1404,
+          "gameShape": 7,
+          "salary": 97099
+        },
+        {
+          "playerId": 55329988,
+          "name": "Stu Lavender",
+          "dmi": 144741,
+          "gameShape": 6,
+          "salary": 23532
+        },
+        {
+          "playerId": 55329802,
+          "name": "Jason Furlong",
+          "dmi": 87548,
+          "gameShape": 3,
+          "salary": 98870
+        },
+        {
+          "playerId": 55711430,
+          "name": "Kendrick Loftus",
+          "dmi": 62433,
+          "gameShape": 7,
+          "salary": 136156
+        }
+      ]
+    },
+    {
+      "countryId": 7,
+      "name": "España",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55562809,
+          "name": "Juan Luis Ledu",
+          "dmi": 84757,
+          "gameShape": 8,
+          "salary": 60952
+        },
+        {
+          "playerId": 55256923,
+          "name": "Oscar Queipo",
+          "dmi": 107285,
+          "gameShape": 8,
+          "salary": 46320
+        },
+        {
+          "playerId": 55258624,
+          "name": "Zuhaitz Arostegi",
+          "dmi": 114265,
+          "gameShape": 3,
+          "salary": 15158
+        },
+        {
+          "playerId": 55465320,
+          "name": "Xorxe Cea",
+          "dmi": 149636,
+          "gameShape": 9,
+          "salary": 149366
+        },
+        {
+          "playerId": 55257313,
+          "name": "Seber Elgezabal",
+          "dmi": 81714,
+          "gameShape": 1,
+          "salary": 142015
+        },
+        {
+          "playerId": 55560568,
+          "name": "Raúl Gironda",
+          "dmi": 108384,
+          "gameShape": 4,
+          "salary": 153331
+        },
+        {
+          "playerId": 55561361,
+          "name": "Ramón Montes de Oca",
+          "dmi": 113676,
+          "gameShape": 4,
+          "salary": 119751
+        },
+        {
+          "playerId": 55560061,
+          "name": "Enrique Caamaño",
+          "dmi": 47570,
+          "gameShape": 1,
+          "salary": 126202
+        },
+        {
+          "playerId": 55254956,
+          "name": "Florentino Eduegui",
+          "dmi": 77805,
+          "gameShape": 7,
+          "salary": 178443
+        },
+        {
+          "playerId": 55255567,
+          "name": "Juan Miguel Chávez",
+          "dmi": 58114,
+          "gameShape": 5,
+          "salary": 67307
+        },
+        {
+          "playerId": 55560761,
+          "name": "Vindio Guzmán Baños",
+          "dmi": 72356,
+          "gameShape": 3,
+          "salary": 34669
+        },
+        {
+          "playerId": 55255379,
+          "name": "Ínigo Vasco",
+          "dmi": 140738,
+          "gameShape": 3,
+          "salary": 163153
+        },
+        {
+          "playerId": 55255071,
+          "name": "Pablo Combis",
+          "dmi": 135101,
+          "gameShape": 9,
+          "salary": 82568
+        }
+      ]
+    },
+    {
+      "countryId": 11,
+      "name": "France",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55294693,
+          "name": "Jérémy Guillaume",
+          "dmi": 93550,
+          "gameShape": 8,
+          "salary": 101569
+        },
+        {
+          "playerId": 55293691,
+          "name": "Charles Fortin",
+          "dmi": 100477,
+          "gameShape": 7,
+          "salary": 158098
+        },
+        {
+          "playerId": 55306304,
+          "name": "Nicolas Lefeuvre",
+          "dmi": 142099,
+          "gameShape": 3,
+          "salary": 161892
+        },
+        {
+          "playerId": 55579557,
+          "name": "Imer Mouchtaq",
+          "dmi": 87191,
+          "gameShape": 9,
+          "salary": 51972
+        },
+        {
+          "playerId": 55292793,
+          "name": "Jimmy Portalier",
+          "dmi": 147426,
+          "gameShape": 6,
+          "salary": 47310
+        },
+        {
+          "playerId": 55293653,
+          "name": "Sébastien Sénès",
+          "dmi": 6837,
+          "gameShape": 2,
+          "salary": 171181
+        },
+        {
+          "playerId": 55293240,
+          "name": "Djeloul Hamou",
+          "dmi": 134653,
+          "gameShape": 7,
+          "salary": 19599
+        },
+        {
+          "playerId": 55293616,
+          "name": "Patrice Sautreuil",
+          "dmi": 22740,
+          "gameShape": 6,
+          "salary": 118184
+        },
+        {
+          "playerId": 55579223,
+          "name": "Arnaud Rémy",
+          "dmi": 94985,
+          "gameShape": 3,
+          "salary": 101001
+        },
+        {
+          "playerId": 55295337,
+          "name": "Hugues Graillot",
+          "dmi": 40284,
+          "gameShape": 1,
+          "salary": 10808
+        },
+        {
+          "playerId": 55294347,
+          "name": "Franck Reinert",
+          "dmi": 3411,
+          "gameShape": 3,
+          "salary": 67071
+        },
+        {
+          "playerId": 55579245,
+          "name": "Nicolas Dubos",
+          "dmi": 5488,
+          "gameShape": 6,
+          "salary": 134891
+        },
+        {
+          "playerId": 55294193,
+          "name": "Arnaud Pérez",
+          "dmi": 131813,
+          "gameShape": 2,
+          "salary": 82994
+        },
+        {
+          "playerId": 55294278,
+          "name": "Julien Vincent",
+          "dmi": 80165,
+          "gameShape": 5,
+          "salary": 36730
+        }
+      ]
+    },
+    {
+      "countryId": 87,
+      "name": "Hayastan",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55711198,
+          "name": "Nahapet Manucharyan",
+          "dmi": 112112,
+          "gameShape": 7,
+          "salary": 78926
+        },
+        {
+          "playerId": 55990226,
+          "name": "Artour Komitasyan",
+          "dmi": 66845,
+          "gameShape": 1,
+          "salary": 184603
+        },
+        {
+          "playerId": 55468324,
+          "name": "Khacho Asdvadzaduryan",
+          "dmi": 19042,
+          "gameShape": 9,
+          "salary": 141916
+        },
+        {
+          "playerId": 55715066,
+          "name": "Gagik Vartanyan",
+          "dmi": 1758,
+          "gameShape": 5,
+          "salary": 80894
+        },
+        {
+          "playerId": 56232323,
+          "name": "Naim Belen",
+          "dmi": 50304,
+          "gameShape": 7,
+          "salary": 130526
+        },
+        {
+          "playerId": 56237668,
+          "name": "Hambartsoum Soghomonyan",
+          "dmi": 9340,
+          "gameShape": 7,
+          "salary": 12129
+        },
+        {
+          "playerId": 55466813,
+          "name": "Haik Garbisyan",
+          "dmi": 114485,
+          "gameShape": 2,
+          "salary": 58364
+        },
+        {
+          "playerId": 55997275,
+          "name": "Hairabed Samuelyan",
+          "dmi": 21824,
+          "gameShape": 3,
+          "salary": 197272
+        },
+        {
+          "playerId": 55464887,
+          "name": "Vache Mihranyan",
+          "dmi": 100877,
+          "gameShape": 5,
+          "salary": 18164
+        },
+        {
+          "playerId": 55712461,
+          "name": "Smbat Badrigyan",
+          "dmi": 102456,
+          "gameShape": 6,
+          "salary": 181552
+        },
+        {
+          "playerId": 55718750,
+          "name": "Babken Ovagimyan",
+          "dmi": 111048,
+          "gameShape": 6,
+          "salary": 82097
+        },
+        {
+          "playerId": 56233235,
+          "name": "Artour Yezikyan",
+          "dmi": 101125,
+          "gameShape": 1,
+          "salary": 60648
+        },
+        {
+          "playerId": 55712234,
+          "name": "Movses Ardashyan",
+          "dmi": 4678,
+          "gameShape": 4,
+          "salary": 175230
+        },
+        {
+          "playerId": 55714025,
+          "name": "Arsham Grigoryan",
+          "dmi": 69074,
+          "gameShape": 6,
+          "salary": 152432
+        },
+        {
+          "playerId": 55718921,
+          "name": "Robert Askanazyan",
+          "dmi": 53721,
+          "gameShape": 3,
+          "salary": 75485
+        },
+        {
+          "playerId": 55466456,
+          "name": "Benjamin Pedrosyan",
+          "dmi": 144012,
+          "gameShape": 6,
+          "salary": 168338
+        },
+        {
+          "playerId": 55715967,
+          "name": "Arsen Tatevosyan",
+          "dmi": 32026,
+          "gameShape": 8,
+          "salary": 48814
+        }
+      ]
+    },
+    {
+      "countryId": 12,
+      "name": "Hellas",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55309493,
+          "name": "Kostas Panagoulias",
+          "dmi": 89400,
+          "gameShape": 9,
+          "salary": 66377
+        },
+        {
+          "playerId": 55524248,
+          "name": "Nikos Zervos",
+          "dmi": 135266,
+          "gameShape": 5,
+          "salary": 71710
+        },
+        {
+          "playerId": 55310432,
+          "name": "Ermis Remoundos",
+          "dmi": 65320,
+          "gameShape": 7,
+          "salary": 191218
+        },
+        {
+          "playerId": 55309305,
+          "name": "Spiros Andreopoulos",
+          "dmi": 126432,
+          "gameShape": 6,
+          "salary": 100826
+        },
+        {
+          "playerId": 55587305,
+          "name": "Fanis Manoukarakis",
+          "dmi": 55108,
+          "gameShape": 3,
+          "salary": 25313
+        },
+        {
+          "playerId": 55310219,
+          "name": "Avraam Theoklitou",
+          "dmi": 51947,
+          "gameShape": 1,
+          "salary": 34092
+        },
+        {
+          "playerId": 55587716,
+          "name": "Marios Mpalamoutis",
+          "dmi": 82423,
+          "gameShape": 1,
+          "salary": 94700
+        },
+        {
+          "playerId": 55309656,
+          "name": "Kostas Gagalakos",
+          "dmi": 90769,
+          "gameShape": 3,
+          "salary": 94575
+        },
+        {
+          "playerId": 55309465,
+          "name": "Manolakis Kiriakou",
+          "dmi": 56850,
+          "gameShape": 5,
+          "salary": 43429
+        },
+        {
+          "playerId": 55309678,
+          "name": "Antonios Papadoyiorgakis",
+          "dmi": 91174,
+          "gameShape": 1,
+          "salary": 15954
+        },
+        {
+          "playerId": 55726736,
+          "name": "Argirios Mourlas",
+          "dmi": 124929,
+          "gameShape": 4,
+          "salary": 178587
+        },
+        {
+          "playerId": 55309716,
+          "name": "Markos Zavoliarakis",
+          "dmi": 89876,
+          "gameShape": 2,
+          "salary": 182635
+        },
+        {
+          "playerId": 55588200,
+          "name": "Michalis Gkinias",
+          "dmi": 13204,
+          "gameShape": 3,
+          "salary": 61036
+        },
+        {
+          "playerId": 55311403,
+          "name": "Manolis Siagris",
+          "dmi": 36132,
+          "gameShape": 4,
+          "salary": 45586
+        },
+        {
+          "playerId": 55586509,
+          "name": "Eftichios Spourdoulas",
+          "dmi": 69795,
+          "gameShape": 4,
+          "salary": 72825
+        },
+        {
+          "playerId": 55587359,
+          "name": "Paraskevas Pentaras",
+          "dmi": 148524,
+          "gameShape": 8,
+          "salary": 98195
+        },
+        {
+          "playerId": 55587176,
+          "name": "Garifallos Lavakis",
+          "dmi": 128119,
+          "gameShape": 5,
+          "salary": 114125
+        }
+      ]
+    },
+    {
+      "countryId": 24,
+      "name": "Hrvatska",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55716087,
+          "name": "Moša Pantić",
+          "dmi": 6933,
+          "gameShape": 6,
+          "salary": 120102
+        },
+        {
+          "playerId": 55628104,
+          "name": "Ivan Datković",
+          "dmi": 127447,
+          "gameShape": 8,
+          "salary": 138162
+        },
+        {
+          "playerId": 55906613,
+          "name": "Albert Šmidt",
+          "dmi": 72161,
+          "gameShape": 4,
+          "salary": 105275
+        },
+        {
+          "playerId": 55628592,
+          "name": "Vice Skorić",
+          "dmi": 102701,
+          "gameShape": 5,
+          "salary": 127747
+        },
+        {
+          "playerId": 55369945,
+          "name": "Pier Cesare Morbelli",
+          "dmi": 69545,
+          "gameShape": 8,
+          "salary": 37516
+        },
+        {
+          "playerId": 55370015,
+          "name": "Tomislav Strašek",
+          "dmi": 35064,
+          "gameShape": 3,
+          "salary": 45909
+        },
+        {
+          "playerId": 55628099,
+          "name": "Tvrtko Tepavac",
+          "dmi": 70163,
+          "gameShape": 6,
+          "salary": 81297
+        },
+        {
+          "playerId": 55628299,
+          "name": "Adam Rasol",
+          "dmi": 119385,
+          "gameShape": 1,
+          "salary": 184918
+        },
+        {
+          "playerId": 55710741,
+          "name": "Kristo Saraga",
+          "dmi": 116659,
+          "gameShape": 2,
+          "salary": 182086
+        },
+        {
+          "playerId": 55369730,
+          "name": "Marko Španjić",
+          "dmi": 95784,
+          "gameShape": 4,
+          "salary": 106008
+        },
+        {
+          "playerId": 55370079,
+          "name": "Valentin Gršković",
+          "dmi": 124399,
+          "gameShape": 3,
+          "salary": 5769
+        },
+        {
+          "playerId": 55369951,
+          "name": "Miroslav Fižuleto",
+          "dmi": 23416,
+          "gameShape": 1,
+          "salary": 155368
+        },
+        {
+          "playerId": 55370026,
+          "name": "Miran Simeunović",
+          "dmi": 56127,
+          "gameShape": 5,
+          "salary": 124435
+        },
+        {
+          "playerId": 55369649,
+          "name": "Živko Mikuličić",
+          "dmi": 33166,
+          "gameShape": 4,
+          "salary": 130604
+        },
+        {
+          "playerId": 55628226,
+          "name": "Hrvoje Munivrana",
+          "dmi": 41059,
+          "gameShape": 7,
+          "salary": 34004
+        },
+        {
+          "playerId": 55628436,
+          "name": "Marin Turčinov",
+          "dmi": 64764,
+          "gameShape": 9,
+          "salary": 91861
+        },
+        {
+          "playerId": 55628221,
+          "name": "Mihael Matelić",
+          "dmi": 136143,
+          "gameShape": 4,
+          "salary": 5863
+        },
+        {
+          "playerId": 55466031,
+          "name": "Branko Meštrić",
+          "dmi": 148304,
+          "gameShape": 2,
+          "salary": 71987
+        }
+      ]
+    },
+    {
+      "countryId": 44,
+      "name": "Ireland",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55713805,
+          "name": "Sol Flynn",
+          "dmi": 101634,
+          "gameShape": 9,
+          "salary": 193825
+        },
+        {
+          "playerId": 55398600,
+          "name": "Terry Heighway",
+          "dmi": 148693,
+          "gameShape": 1,
+          "salary": 163633
+        },
+        {
+          "playerId": 55712807,
+          "name": "Gary Kelly",
+          "dmi": 12977,
+          "gameShape": 4,
+          "salary": 75232
+        },
+        {
+          "playerId": 55398574,
+          "name": "Scott Sullivan",
+          "dmi": 81225,
+          "gameShape": 1,
+          "salary": 180165
+        },
+        {
+          "playerId": 55398674,
+          "name": "Humphrey Dineen",
+          "dmi": 146483,
+          "gameShape": 5,
+          "salary": 198805
+        },
+        {
+          "playerId": 55398603,
+          "name": "Henry Kilmartin",
+          "dmi": 103286,
+          "gameShape": 6,
+          "salary": 82945
+        },
+        {
+          "playerId": 55398676,
+          "name": "Austin MacBride",
+          "dmi": 96022,
+          "gameShape": 3,
+          "salary": 61358
+        },
+        {
+          "playerId": 55462447,
+          "name": "Gearóid Walsh",
+          "dmi": 30634,
+          "gameShape": 3,
+          "salary": 10371
+        },
+        {
+          "playerId": 55989171,
+          "name": "Kyle Wogan",
+          "dmi": 127487,
+          "gameShape": 8,
+          "salary": 118624
+        },
+        {
+          "playerId": 55462407,
+          "name": "Alex Donovan",
+          "dmi": 71476,
+          "gameShape": 3,
+          "salary": 190709
+        },
+        {
+          "playerId": 55711904,
+          "name": "Ernie Murray",
+          "dmi": 80004,
+          "gameShape": 3,
+          "salary": 166792
+        },
+        {
+          "playerId": 55656906,
+          "name": "Nick O'Malley",
+          "dmi": 83466,
+          "gameShape": 1,
+          "salary": 96930
+        },
+        {
+          "playerId": 55656842,
+          "name": "Jimmy Phelan",
+          "dmi": 21033,
+          "gameShape": 4,
+          "salary": 7713
+        },
+        {
+          "playerId": 55989623,
+          "name": "Graham Griffiths",
+          "dmi": 138192,
+          "gameShape": 7,
+          "salary": 193629
+        },
+        {
+          "playerId": 55712485,
+          "name": "Naumantas Motulas",
+          "dmi": 93647,
+          "gameShape": 8,
+          "salary": 180582
+        },
+        {
+          "playerId": 55712781,
+          "name": "Ricky Brunt",
+          "dmi": 24187,
+          "gameShape": 9,
+          "salary": 189392
+        },
+        {
+          "playerId": 55935467,
+          "name": "Pete Gray",
+          "dmi": 73162,
+          "gameShape": 6,
+          "salary": 145073
+        }
+      ]
+    },
+    {
+      "countryId": 78,
+      "name": "Ísland",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55992426,
+          "name": "Bjartur Hólmgrímsson",
+          "dmi": 120427,
+          "gameShape": 3,
+          "salary": 106171
+        },
+        {
+          "playerId": 55718714,
+          "name": "Óliver Mánason",
+          "dmi": 18853,
+          "gameShape": 4,
+          "salary": 163569
+        },
+        {
+          "playerId": 55715513,
+          "name": "Ísólfur Óðinsson",
+          "dmi": 143529,
+          "gameShape": 6,
+          "salary": 86225
+        },
+        {
+          "playerId": 55468295,
+          "name": "Júlíus Karlsson",
+          "dmi": 49765,
+          "gameShape": 9,
+          "salary": 113725
+        },
+        {
+          "playerId": 55715064,
+          "name": "Konráð Hólmarsson",
+          "dmi": 99882,
+          "gameShape": 6,
+          "salary": 98045
+        },
+        {
+          "playerId": 55718906,
+          "name": "Kjartan Antonsson",
+          "dmi": 103463,
+          "gameShape": 2,
+          "salary": 74691
+        },
+        {
+          "playerId": 55997446,
+          "name": "Hlynur Snorrason",
+          "dmi": 22130,
+          "gameShape": 7,
+          "salary": 133079
+        },
+        {
+          "playerId": 55468308,
+          "name": "Flóki Geirfinnsson",
+          "dmi": 37115,
+          "gameShape": 9,
+          "salary": 104569
+        },
+        {
+          "playerId": 55468207,
+          "name": "Kristinn Gíslason",
+          "dmi": 137778,
+          "gameShape": 5,
+          "salary": 109652
+        },
+        {
+          "playerId": 55718914,
+          "name": "Unnþór Broddason",
+          "dmi": 73891,
+          "gameShape": 5,
+          "salary": 97243
+        },
+        {
+          "playerId": 55992404,
+          "name": "Hinrik Pétursson",
+          "dmi": 5894,
+          "gameShape": 1,
+          "salary": 39960
+        },
+        {
+          "playerId": 55718872,
+          "name": "Þormar Víkingsson",
+          "dmi": 132975,
+          "gameShape": 3,
+          "salary": 119671
+        },
+        {
+          "playerId": 55711357,
+          "name": "Guðmann Marvinsson",
+          "dmi": 16976,
+          "gameShape": 5,
+          "salary": 167452
+        },
+        {
+          "playerId": 55718869,
+          "name": "Sverrir Guðmundsson",
+          "dmi": 115096,
+          "gameShape": 2,
+          "salary": 162684
+        }
+      ]
+    },
+    {
+      "countryId": 15,
+      "name": "Israel",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55601463,
+          "name": "Yehoshua Balili",
+          "dmi": 90806,
+          "gameShape": 2,
+          "salary": 65446
+        },
+        {
+          "playerId": 55334517,
+          "name": "Yanir Revivo",
+          "dmi": 120640,
+          "gameShape": 9,
+          "salary": 195856
+        },
+        {
+          "playerId": 55333883,
+          "name": "Semen Kosov",
+          "dmi": 41673,
+          "gameShape": 3,
+          "salary": 48623
+        },
+        {
+          "playerId": 55334269,
+          "name": "Ziauddin Sulaiman",
+          "dmi": 26551,
+          "gameShape": 7,
+          "salary": 159669
+        },
+        {
+          "playerId": 55334268,
+          "name": "Eilon Kalderon",
+          "dmi": 97341,
+          "gameShape": 2,
+          "salary": 40411
+        },
+        {
+          "playerId": 55333915,
+          "name": "Moshe Milo",
+          "dmi": 116566,
+          "gameShape": 9,
+          "salary": 100765
+        },
+        {
+          "playerId": 55334224,
+          "name": "Yechezkel Avramov",
+          "dmi": 18838,
+          "gameShape": 7,
+          "salary": 141745
+        },
+        {
+          "playerId": 55334365,
+          "name": "Oran Zelinger",
+          "dmi": 106098,
+          "gameShape": 9,
+          "salary": 189668
+        },
+        {
+          "playerId": 55333813,
+          "name": "Dan Asraf",
+          "dmi": 29501,
+          "gameShape": 9,
+          "salary": 96865
+        },
+        {
+          "playerId": 55334424,
+          "name": "Naser Rais",
+          "dmi": 139200,
+          "gameShape": 4,
+          "salary": 185792
+        },
+        {
+          "playerId": 55601883,
+          "name": "Igor Pe'er",
+          "dmi": 140421,
+          "gameShape": 9,
+          "salary": 157518
+        },
+        {
+          "playerId": 55333824,
+          "name": "Malik Abbas",
+          "dmi": 91904,
+          "gameShape": 5,
+          "salary": 9273
+        },
+        {
+          "playerId": 55334348,
+          "name": "Eden Tsuriel",
+          "dmi": 101049,
+          "gameShape": 7,
+          "salary": 83339
+        },
+        {
+          "playerId": 55334017,
+          "name": "Elishav Oved",
+          "dmi": 55160,
+          "gameShape": 7,
+          "salary": 121568
+        },
+        {
+          "playerId": 55334164,
+          "name": "Avni Barzilay",
+          "dmi": 100049,
+          "gameShape": 8,
+          "salary": 172980
+        }
+      ]
+    },
+    {
+      "countryId": 10,
+      "name": "Italia",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55572100,
+          "name": "Gianni Arcellotti",
+          "dmi": 124149,
+          "gameShape": 4,
+          "salary": 195782
+        },
+        {
+          "playerId": 55279101,
+          "name": "Luigi Vivian",
+          "dmi": 1427,
+          "gameShape": 6,
+          "salary": 96000
+        },
+        {
+          "playerId": 55277298,
+          "name": "Alexander Raffaele",
+          "dmi": 113027,
+          "gameShape": 6,
+          "salary": 183580
+        },
+        {
+          "playerId": 55279395,
+          "name": "Gene Vivian",
+          "dmi": 137784,
+          "gameShape": 6,
+          "salary": 111716
+        },
+        {
+          "playerId": 55278599,
+          "name": "Eduardo Barlati",
+          "dmi": 52722,
+          "gameShape": 1,
+          "salary": 99656
+        },
+        {
+          "playerId": 55278451,
+          "name": "Catello Attazzo",
+          "dmi": 81449,
+          "gameShape": 2,
+          "salary": 97613
+        },
+        {
+          "playerId": 55280233,
+          "name": "Nicola Laudadio",
+          "dmi": 32233,
+          "gameShape": 8,
+          "salary": 18048
+        },
+        {
+          "playerId": 55277104,
+          "name": "Scipio Rullo",
+          "dmi": 18720,
+          "gameShape": 6,
+          "salary": 143744
+        },
+        {
+          "playerId": 55279493,
+          "name": "Guido Cirrotti",
+          "dmi": 101294,
+          "gameShape": 9,
+          "salary": 39186
+        },
+        {
+          "playerId": 55276681,
+          "name": "Enrico Rantolo",
+          "dmi": 143934,
+          "gameShape": 3,
+          "salary": 105363
+        },
+        {
+          "playerId": 55276639,
+          "name": "Pietro Varano",
+          "dmi": 82362,
+          "gameShape": 8,
+          "salary": 148311
+        },
+        {
+          "playerId": 55280216,
+          "name": "Ugo Fusaro",
+          "dmi": 20603,
+          "gameShape": 8,
+          "salary": 187087
+        },
+        {
+          "playerId": 55278779,
+          "name": "Andrea Cola",
+          "dmi": 54488,
+          "gameShape": 4,
+          "salary": 186255
+        }
+      ]
+    },
+    {
+      "countryId": 46,
+      "name": "Latvija",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55662470,
+          "name": "Vidmants Treinis",
+          "dmi": 25500,
+          "gameShape": 5,
+          "salary": 130787
+        },
+        {
+          "playerId": 55661992,
+          "name": "Benedikts Ikstitis",
+          "dmi": 77953,
+          "gameShape": 2,
+          "salary": 124051
+        },
+        {
+          "playerId": 55404236,
+          "name": "Guntars Lipsks",
+          "dmi": 127258,
+          "gameShape": 6,
+          "salary": 84447
+        },
+        {
+          "playerId": 55662160,
+          "name": "Henriks Simanis",
+          "dmi": 46684,
+          "gameShape": 3,
+          "salary": 14716
+        },
+        {
+          "playerId": 55403687,
+          "name": "Ziedonis Ennitis",
+          "dmi": 3606,
+          "gameShape": 5,
+          "salary": 132097
+        },
+        {
+          "playerId": 55662042,
+          "name": "Ivo Ostinš",
+          "dmi": 54720,
+          "gameShape": 5,
+          "salary": 184710
+        },
+        {
+          "playerId": 55662425,
+          "name": "Tore Davidsson",
+          "dmi": 140551,
+          "gameShape": 6,
+          "salary": 195125
+        },
+        {
+          "playerId": 55661978,
+          "name": "Robbert-Jan Köhler",
+          "dmi": 84250,
+          "gameShape": 1,
+          "salary": 181242
+        },
+        {
+          "playerId": 55662170,
+          "name": "Intars Staris",
+          "dmi": 101627,
+          "gameShape": 3,
+          "salary": 98663
+        },
+        {
+          "playerId": 55662091,
+          "name": "Normunds Grinvalds",
+          "dmi": 142982,
+          "gameShape": 1,
+          "salary": 128968
+        },
+        {
+          "playerId": 55404225,
+          "name": "Tālivaldis Feldmanis",
+          "dmi": 110377,
+          "gameShape": 5,
+          "salary": 149517
+        },
+        {
+          "playerId": 55403984,
+          "name": "Tālivaldis Taukacs",
+          "dmi": 83639,
+          "gameShape": 9,
+          "salary": 82958
+        },
+        {
+          "playerId": 55403832,
+          "name": "Oļģerts Baltrunkis",
+          "dmi": 42878,
+          "gameShape": 3,
+          "salary": 47161
+        },
+        {
+          "playerId": 55662114,
+          "name": "Peteris Rungis",
+          "dmi": 53438,
+          "gameShape": 2,
+          "salary": 52833
+        },
+        {
+          "playerId": 55662161,
+          "name": "Guntars Versitis",
+          "dmi": 30109,
+          "gameShape": 6,
+          "salary": 121240
+        },
+        {
+          "playerId": 55713205,
+          "name": "Kristaps Miezitis",
+          "dmi": 73381,
+          "gameShape": 7,
+          "salary": 89495
+        },
+        {
+          "playerId": 55989266,
+          "name": "Arturs Eidinš",
+          "dmi": 60994,
+          "gameShape": 8,
+          "salary": 161594
+        }
+      ]
+    },
+    {
+      "countryId": 20,
+      "name": "Lietuva",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55352653,
+          "name": "Andriejus Doroševicius",
+          "dmi": 143833,
+          "gameShape": 7,
+          "salary": 188568
+        },
+        {
+          "playerId": 55351839,
+          "name": "Merkys Ernius",
+          "dmi": 43761,
+          "gameShape": 2,
+          "salary": 138060
+        },
+        {
+          "playerId": 55620954,
+          "name": "Antanas Nagibinas",
+          "dmi": 129255,
+          "gameShape": 5,
+          "salary": 93082
+        },
+        {
+          "playerId": 55619495,
+          "name": "Dorotėjas Pikcilingis",
+          "dmi": 123363,
+          "gameShape": 6,
+          "salary": 164047
+        },
+        {
+          "playerId": 55351474,
+          "name": "Eugenijus Mašanauskas",
+          "dmi": 102825,
+          "gameShape": 3,
+          "salary": 32796
+        },
+        {
+          "playerId": 55351393,
+          "name": "Lucjan Kunkel",
+          "dmi": 37133,
+          "gameShape": 7,
+          "salary": 68615
+        },
+        {
+          "playerId": 55351902,
+          "name": "Varūnas Jermalis",
+          "dmi": 41301,
+          "gameShape": 6,
+          "salary": 70444
+        },
+        {
+          "playerId": 55352808,
+          "name": "Mark Borzenko",
+          "dmi": 134457,
+          "gameShape": 5,
+          "salary": 18238
+        },
+        {
+          "playerId": 55619676,
+          "name": "Augantas Iršėnas",
+          "dmi": 135245,
+          "gameShape": 5,
+          "salary": 165795
+        },
+        {
+          "playerId": 55352459,
+          "name": "Nomedas Siatkovskis",
+          "dmi": 57673,
+          "gameShape": 3,
+          "salary": 178515
+        },
+        {
+          "playerId": 55353247,
+          "name": "Naumantas Kriveliovas",
+          "dmi": 37504,
+          "gameShape": 4,
+          "salary": 2700
+        },
+        {
+          "playerId": 55619107,
+          "name": "Vaidas Naikauskas",
+          "dmi": 85969,
+          "gameShape": 5,
+          "salary": 70137
+        }
+      ]
+    },
+    {
+      "countryId": 91,
+      "name": "Luxembourg",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55463809,
+          "name": "Rodrigo Arrepia",
+          "dmi": 1567,
+          "gameShape": 2,
+          "salary": 89098
+        },
+        {
+          "playerId": 55718950,
+          "name": "Mortimer Roose",
+          "dmi": 23676,
+          "gameShape": 2,
+          "salary": 12964
+        },
+        {
+          "playerId": 55714345,
+          "name": "Stéphane Guillou",
+          "dmi": 128286,
+          "gameShape": 3,
+          "salary": 85861
+        },
+        {
+          "playerId": 55991407,
+          "name": "Éric Dumoulin",
+          "dmi": 74164,
+          "gameShape": 4,
+          "salary": 41700
+        },
+        {
+          "playerId": 55990109,
+          "name": "Christian Saat",
+          "dmi": 4100,
+          "gameShape": 7,
+          "salary": 1691
+        },
+        {
+          "playerId": 55711265,
+          "name": "Carlo Maria Cometa",
+          "dmi": 26014,
+          "gameShape": 8,
+          "salary": 79701
+        },
+        {
+          "playerId": 55993733,
+          "name": "Reimund Sproll",
+          "dmi": 138256,
+          "gameShape": 7,
+          "salary": 84805
+        },
+        {
+          "playerId": 55714281,
+          "name": "Lorentz Dechilly",
+          "dmi": 60407,
+          "gameShape": 6,
+          "salary": 136125
+        },
+        {
+          "playerId": 55464251,
+          "name": "Laurent Bazoge",
+          "dmi": 12783,
+          "gameShape": 1,
+          "salary": 102174
+        },
+        {
+          "playerId": 55714597,
+          "name": "Tobias Andreas Buchwieser",
+          "dmi": 149476,
+          "gameShape": 6,
+          "salary": 188026
+        },
+        {
+          "playerId": 55990834,
+          "name": "Kristof Vannieuwenkerke",
+          "dmi": 32277,
+          "gameShape": 2,
+          "salary": 2252
+        },
+        {
+          "playerId": 55463217,
+          "name": "Mikael Marcoux",
+          "dmi": 113836,
+          "gameShape": 6,
+          "salary": 8594
+        },
+        {
+          "playerId": 55714989,
+          "name": "Hanns Lederhuber",
+          "dmi": 129326,
+          "gameShape": 1,
+          "salary": 112684
+        },
+        {
+          "playerId": 55527251,
+          "name": "Armand Le Boulch",
+          "dmi": 146899,
+          "gameShape": 6,
+          "salary": 36251
+        },
+        {
+          "playerId": 55465572,
+          "name": "Ruedi Legnick",
+          "dmi": 87080,
+          "gameShape": 4,
+          "salary": 3148
+        },
+        {
+          "playerId": 55711866,
+          "name": "Bruno Alves",
+          "dmi": 26569,
+          "gameShape": 9,
+          "salary": 84105
+        },
+        {
+          "playerId": 55715748,
+          "name": "Steffen Preiss",
+          "dmi": 111654,
+          "gameShape": 7,
+          "salary": 175926
+        }
+      ]
+    },
+    {
+      "countryId": 48,
+      "name": "Magyarország",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55408186,
+          "name": "Vilmos Fischl",
+          "dmi": 28056,
+          "gameShape": 6,
+          "salary": 70103
+        },
+        {
+          "playerId": 55407935,
+          "name": "László Fábry",
+          "dmi": 64499,
+          "gameShape": 3,
+          "salary": 196351
+        },
+        {
+          "playerId": 55408459,
+          "name": "Győző Koltai",
+          "dmi": 5591,
+          "gameShape": 7,
+          "salary": 10105
+        },
+        {
+          "playerId": 55408285,
+          "name": "Tihamér Filep",
+          "dmi": 55581,
+          "gameShape": 1,
+          "salary": 111211
+        },
+        {
+          "playerId": 55407968,
+          "name": "János Gujdár",
+          "dmi": 12782,
+          "gameShape": 9,
+          "salary": 103621
+        },
+        {
+          "playerId": 55410398,
+          "name": "Erik Takáts",
+          "dmi": 67518,
+          "gameShape": 6,
+          "salary": 186718
+        },
+        {
+          "playerId": 55407953,
+          "name": "Gergely Orth",
+          "dmi": 12107,
+          "gameShape": 7,
+          "salary": 1762
+        },
+        {
+          "playerId": 55408121,
+          "name": "András Gróf",
+          "dmi": 8422,
+          "gameShape": 4,
+          "salary": 31599
+        },
+        {
+          "playerId": 55407939,
+          "name": "Gedeon Kapuvári",
+          "dmi": 146209,
+          "gameShape": 7,
+          "salary": 88829
+        },
+        {
+          "playerId": 55408428,
+          "name": "Tamás Szentmihályi",
+          "dmi": 117635,
+          "gameShape": 4,
+          "salary": 5199
+        },
+        {
+          "playerId": 55408282,
+          "name": "István Hannich",
+          "dmi": 144171,
+          "gameShape": 6,
+          "salary": 7201
+        },
+        {
+          "playerId": 55410389,
+          "name": "Karl Hinterleitner",
+          "dmi": 115327,
+          "gameShape": 6,
+          "salary": 191018
+        },
+        {
+          "playerId": 55407925,
+          "name": "Konstantin Jusztin",
+          "dmi": 78383,
+          "gameShape": 1,
+          "salary": 84525
+        },
+        {
+          "playerId": 55407954,
+          "name": "Albin Aggod",
+          "dmi": 10979,
+          "gameShape": 8,
+          "salary": 126706
+        },
+        {
+          "playerId": 55408145,
+          "name": "Csaba Nacsa",
+          "dmi": 144530,
+          "gameShape": 8,
+          "salary": 50213
+        }
+      ]
+    },
+    {
+      "countryId": 49,
+      "name": "Makedonija",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55711813,
+          "name": "Milorad Dozet",
+          "dmi": 27909,
+          "gameShape": 3,
+          "salary": 124236
+        },
+        {
+          "playerId": 55411868,
+          "name": "Ismail Schaut",
+          "dmi": 20359,
+          "gameShape": 7,
+          "salary": 19148
+        },
+        {
+          "playerId": 55711470,
+          "name": "Stojan Mijalkov",
+          "dmi": 100082,
+          "gameShape": 9,
+          "salary": 28538
+        },
+        {
+          "playerId": 55714082,
+          "name": "Arbian Nepravishta",
+          "dmi": 81253,
+          "gameShape": 1,
+          "salary": 108115
+        },
+        {
+          "playerId": 55670350,
+          "name": "Anastas Nikushev",
+          "dmi": 86155,
+          "gameShape": 1,
+          "salary": 96293
+        },
+        {
+          "playerId": 55670367,
+          "name": "Zare Sokolov",
+          "dmi": 104053,
+          "gameShape": 4,
+          "salary": 152849
+        },
+        {
+          "playerId": 55670364,
+          "name": "Gligorij Shumkovski",
+          "dmi": 55822,
+          "gameShape": 1,
+          "salary": 84926
+        },
+        {
+          "playerId": 55992017,
+          "name": "Tosho Olajdzajkovski",
+          "dmi": 67908,
+          "gameShape": 3,
+          "salary": 66875
+        },
+        {
+          "playerId": 55670458,
+          "name": "Tihi Evroski",
+          "dmi": 143341,
+          "gameShape": 6,
+          "salary": 178184
+        },
+        {
+          "playerId": 55670330,
+          "name": "Boro Gerchakovski",
+          "dmi": 118903,
+          "gameShape": 8,
+          "salary": 84839
+        },
+        {
+          "playerId": 55411877,
+          "name": "Koce Ignjatov",
+          "dmi": 106238,
+          "gameShape": 3,
+          "salary": 39561
+        },
+        {
+          "playerId": 55411889,
+          "name": "Utka Piskachev",
+          "dmi": 10351,
+          "gameShape": 7,
+          "salary": 109169
+        },
+        {
+          "playerId": 55411851,
+          "name": "Anton Dzuvalekovski",
+          "dmi": 139419,
+          "gameShape": 3,
+          "salary": 167210
+        },
+        {
+          "playerId": 55463468,
+          "name": "Tase Dreshic",
+          "dmi": 123097,
+          "gameShape": 7,
+          "salary": 55677
+        },
+        {
+          "playerId": 55466146,
+          "name": "Lazar Cuculovski",
+          "dmi": 119597,
+          "gameShape": 1,
+          "salary": 142684
+        },
+        {
+          "playerId": 55714964,
+          "name": "Mojsie Koneski",
+          "dmi": 108876,
+          "gameShape": 4,
+          "salary": 166402
+        }
+      ]
+    },
+    {
+      "countryId": 90,
+      "name": "Malta",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55711459,
+          "name": "Ian Parisi",
+          "dmi": 52657,
+          "gameShape": 1,
+          "salary": 145513
+        },
+        {
+          "playerId": 55711408,
+          "name": "Erin Sant",
+          "dmi": 147865,
+          "gameShape": 4,
+          "salary": 98154
+        },
+        {
+          "playerId": 55715813,
+          "name": "Malcolm Cacciottolo",
+          "dmi": 35126,
+          "gameShape": 5,
+          "salary": 154194
+        },
+        {
+          "playerId": 55997232,
+          "name": "Warren Cardona",
+          "dmi": 58442,
+          "gameShape": 1,
+          "salary": 118807
+        },
+        {
+          "playerId": 55719025,
+          "name": "Josef Lauri",
+          "dmi": 15572,
+          "gameShape": 2,
+          "salary": 81324
+        },
+        {
+          "playerId": 55713877,
+          "name": "Bjorn Fitzpatrick",
+          "dmi": 132978,
+          "gameShape": 6,
+          "salary": 62133
+        },
+        {
+          "playerId": 55712555,
+          "name": "Clint Grimaldi",
+          "dmi": 69990,
+          "gameShape": 5,
+          "salary": 179958
+        },
+        {
+          "playerId": 55463498,
+          "name": "Stephen Briffa",
+          "dmi": 94951,
+          "gameShape": 8,
+          "salary": 119450
+        },
+        {
+          "playerId": 55993361,
+          "name": "Jordan Briffa",
+          "dmi": 13854,
+          "gameShape": 6,
+          "salary": 194403
+        },
+        {
+          "playerId": 55719045,
+          "name": "Michael Boffa",
+          "dmi": 146332,
+          "gameShape": 4,
+          "salary": 65097
+        },
+        {
+          "playerId": 55715917,
+          "name": "Donald Farrugia",
+          "dmi": 105004,
+          "gameShape": 7,
+          "salary": 35926
+        },
+        {
+          "playerId": 55713178,
+          "name": "Jean-Marc Schembri",
+          "dmi": 72561,
+          "gameShape": 9,
+          "salary": 42338
+        },
+        {
+          "playerId": 55466829,
+          "name": "Lino Meli",
+          "dmi": 116615,
+          "gameShape": 8,
+          "salary": 149351
+        },
+        {
+          "playerId": 55712557,
+          "name": "Jonathan Bonnici",
+          "dmi": 41779,
+          "gameShape": 1,
+          "salary": 47365
+        },
+        {
+          "playerId": 55712299,
+          "name": "Arnold Cutajar",
+          "dmi": 54052,
+          "gameShape": 1,
+          "salary": 187228
+        },
+        {
+          "playerId": 55715107,
+          "name": "Vincent Fabri",
+          "dmi": 97321,
+          "gameShape": 4,
+          "salary": 21564
+        },
+        {
+          "playerId": 55714412,
+          "name": "Shaun Borg",
+          "dmi": 52791,
+          "gameShape": 6,
+          "salary": 55930
+        },
+        {
+          "playerId": 55712949,
+          "name": "Julian Briffa",
+          "dmi": 148404,
+          "gameShape": 1,
+          "salary": 172712
+        }
+      ]
+    },
+    {
+      "countryId": 86,
+      "name": "Moldova",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55713181,
+          "name": "Vicu Dobrovolschi",
+          "dmi": 61710,
+          "gameShape": 2,
+          "salary": 184245
+        },
+        {
+          "playerId": 55463282,
+          "name": "Aurel Filimon",
+          "dmi": 33553,
+          "gameShape": 6,
+          "salary": 7874
+        },
+        {
+          "playerId": 55716130,
+          "name": "Filip Osadciuc",
+          "dmi": 118448,
+          "gameShape": 6,
+          "salary": 24446
+        },
+        {
+          "playerId": 55711270,
+          "name": "Pavel Caminschi",
+          "dmi": 126577,
+          "gameShape": 6,
+          "salary": 10712
+        },
+        {
+          "playerId": 55991254,
+          "name": "Nichifor Bustiuc",
+          "dmi": 31266,
+          "gameShape": 2,
+          "salary": 105658
+        },
+        {
+          "playerId": 55711176,
+          "name": "Ristea Nistor",
+          "dmi": 25244,
+          "gameShape": 4,
+          "salary": 78423
+        },
+        {
+          "playerId": 55715389,
+          "name": "Vicusor Ababii",
+          "dmi": 60301,
+          "gameShape": 8,
+          "salary": 129250
+        },
+        {
+          "playerId": 55997279,
+          "name": "Vicusor Roata",
+          "dmi": 55905,
+          "gameShape": 6,
+          "salary": 33633
+        },
+        {
+          "playerId": 55712793,
+          "name": "Eduard Tripac",
+          "dmi": 149962,
+          "gameShape": 2,
+          "salary": 5349
+        },
+        {
+          "playerId": 55715186,
+          "name": "Roman Cernei",
+          "dmi": 11019,
+          "gameShape": 4,
+          "salary": 65904
+        },
+        {
+          "playerId": 55714435,
+          "name": "Eugen Prisăcaru",
+          "dmi": 110486,
+          "gameShape": 4,
+          "salary": 53225
+        },
+        {
+          "playerId": 55711401,
+          "name": "Victoras Mirza",
+          "dmi": 26287,
+          "gameShape": 8,
+          "salary": 61393
+        },
+        {
+          "playerId": 55989181,
+          "name": "Vsevolod Lamonov",
+          "dmi": 87674,
+          "gameShape": 9,
+          "salary": 48962
+        },
+        {
+          "playerId": 55718832,
+          "name": "Serghei Magariu",
+          "dmi": 10956,
+          "gameShape": 8,
+          "salary": 103060
+        },
+        {
+          "playerId": 55718940,
+          "name": "Marin Carajia",
+          "dmi": 83943,
+          "gameShape": 9,
+          "salary": 140114
+        }
+      ]
+    },
+    {
+      "countryId": 16,
+      "name": "Nederland",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55338039,
+          "name": "Klaas-Jan Bessems",
+          "dmi": 75991,
+          "gameShape": 1,
+          "salary": 196274
+        },
+        {
+          "playerId": 55884033,
+          "name": "Jobias Graas",
+          "dmi": 100971,
+          "gameShape": 8,
+          "salary": 44780
+        },
+        {
+          "playerId": 55465624,
+          "name": "Joseph Hering",
+          "dmi": 49732,
+          "gameShape": 6,
+          "salary": 21883
+        },
+        {
+          "playerId": 55994145,
+          "name": "Lambert Vierhouten",
+          "dmi": 127923,
+          "gameShape": 5,
+          "salary": 98055
+        },
+        {
+          "playerId": 55338162,
+          "name": "Timo Panhuis",
+          "dmi": 7407,
+          "gameShape": 3,
+          "salary": 68263
+        },
+        {
+          "playerId": 55337971,
+          "name": "George Westbroek",
+          "dmi": 69188,
+          "gameShape": 5,
+          "salary": 93407
+        },
+        {
+          "playerId": 55605489,
+          "name": "Henri Giesen",
+          "dmi": 16511,
+          "gameShape": 2,
+          "salary": 72049
+        },
+        {
+          "playerId": 55605546,
+          "name": "Mathieu Nekkers",
+          "dmi": 14243,
+          "gameShape": 7,
+          "salary": 18236
+        },
+        {
+          "playerId": 55338072,
+          "name": "George Stuurman",
+          "dmi": 36455,
+          "gameShape": 1,
+          "salary": 77198
+        },
+        {
+          "playerId": 55466897,
+          "name": "Eppo Schreiner",
+          "dmi": 10014,
+          "gameShape": 2,
+          "salary": 18019
+        },
+        {
+          "playerId": 55605561,
+          "name": "Niels Glastra",
+          "dmi": 44843,
+          "gameShape": 6,
+          "salary": 144861
+        },
+        {
+          "playerId": 55884004,
+          "name": "Sacco Oldenburger",
+          "dmi": 58211,
+          "gameShape": 6,
+          "salary": 28721
+        },
+        {
+          "playerId": 55464826,
+          "name": "Alfonso de Zwart",
+          "dmi": 8392,
+          "gameShape": 4,
+          "salary": 141950
+        },
+        {
+          "playerId": 55605584,
+          "name": "Ernesto Bles",
+          "dmi": 13860,
+          "gameShape": 3,
+          "salary": 100648
+        }
+      ]
+    },
+    {
+      "countryId": 26,
+      "name": "Norge",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55712667,
+          "name": "Leif Ludvig Gustavsen",
+          "dmi": 50174,
+          "gameShape": 2,
+          "salary": 51786
+        },
+        {
+          "playerId": 55373930,
+          "name": "Karl Solheim",
+          "dmi": 84716,
+          "gameShape": 5,
+          "salary": 112449
+        },
+        {
+          "playerId": 55632259,
+          "name": "Kjell Urstad",
+          "dmi": 144582,
+          "gameShape": 3,
+          "salary": 27588
+        },
+        {
+          "playerId": 55712141,
+          "name": "Kåre Hauge",
+          "dmi": 40434,
+          "gameShape": 9,
+          "salary": 122518
+        },
+        {
+          "playerId": 55712974,
+          "name": "Gøran Sæther",
+          "dmi": 7939,
+          "gameShape": 8,
+          "salary": 85208
+        },
+        {
+          "playerId": 55373874,
+          "name": "Randulf Skram",
+          "dmi": 137808,
+          "gameShape": 8,
+          "salary": 33359
+        },
+        {
+          "playerId": 55464651,
+          "name": "Per Damgaard",
+          "dmi": 37666,
+          "gameShape": 1,
+          "salary": 84099
+        },
+        {
+          "playerId": 55715910,
+          "name": "Morten Trædal",
+          "dmi": 99256,
+          "gameShape": 8,
+          "salary": 133617
+        },
+        {
+          "playerId": 55632195,
+          "name": "Jon-Ove Ryen",
+          "dmi": 54287,
+          "gameShape": 6,
+          "salary": 16437
+        },
+        {
+          "playerId": 55373942,
+          "name": "Harald Martin Nordberg",
+          "dmi": 65383,
+          "gameShape": 1,
+          "salary": 75886
+        },
+        {
+          "playerId": 55993310,
+          "name": "Bendik Lindstad",
+          "dmi": 77884,
+          "gameShape": 8,
+          "salary": 103470
+        },
+        {
+          "playerId": 55715249,
+          "name": "Idar Buseth",
+          "dmi": 48114,
+          "gameShape": 6,
+          "salary": 22429
+        }
+      ]
+    },
+    {
+      "countryId": 27,
+      "name": "Österreich",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55374977,
+          "name": "Christoph Mitterer",
+          "dmi": 19563,
+          "gameShape": 4,
+          "salary": 13442
+        },
+        {
+          "playerId": 55374898,
+          "name": "Alexander Grill",
+          "dmi": 145654,
+          "gameShape": 2,
+          "salary": 103170
+        },
+        {
+          "playerId": 55911682,
+          "name": "Simon Ranzenmayr",
+          "dmi": 146694,
+          "gameShape": 6,
+          "salary": 190080
+        },
+        {
+          "playerId": 55633226,
+          "name": "David Tiefenbach",
+          "dmi": 123227,
+          "gameShape": 8,
+          "salary": 112466
+        },
+        {
+          "playerId": 55712495,
+          "name": "Hartwig Özdemir",
+          "dmi": 128504,
+          "gameShape": 3,
+          "salary": 164842
+        },
+        {
+          "playerId": 55911660,
+          "name": "Peter Vorauer",
+          "dmi": 16262,
+          "gameShape": 5,
+          "salary": 69437
+        },
+        {
+          "playerId": 55633398,
+          "name": "Patrick Jung",
+          "dmi": 127283,
+          "gameShape": 7,
+          "salary": 65908
+        },
+        {
+          "playerId": 55633245,
+          "name": "Axel Trattner",
+          "dmi": 38975,
+          "gameShape": 2,
+          "salary": 186070
+        },
+        {
+          "playerId": 55633215,
+          "name": "Christian Bultmann",
+          "dmi": 8000,
+          "gameShape": 3,
+          "salary": 135139
+        },
+        {
+          "playerId": 55374827,
+          "name": "Bohuslav Miška",
+          "dmi": 12187,
+          "gameShape": 7,
+          "salary": 69955
+        },
+        {
+          "playerId": 55994616,
+          "name": "Georg Malik",
+          "dmi": 101274,
+          "gameShape": 5,
+          "salary": 65715
+        },
+        {
+          "playerId": 55374832,
+          "name": "Johann Haberlandner",
+          "dmi": 28638,
+          "gameShape": 7,
+          "salary": 3128
+        },
+        {
+          "playerId": 55633336,
+          "name": "Çetin Sen",
+          "dmi": 37815,
+          "gameShape": 8,
+          "salary": 140989
+        },
+        {
+          "playerId": 55633325,
+          "name": "Richard Hofmann",
+          "dmi": 62217,
+          "gameShape": 8,
+          "salary": 55252
+        },
+        {
+          "playerId": 55716151,
+          "name": "Jakob Kammerlander",
+          "dmi": 135745,
+          "gameShape": 3,
+          "salary": 118577
+        },
+        {
+          "playerId": 55714997,
+          "name": "Klaus Angerer",
+          "dmi": 95141,
+          "gameShape": 1,
+          "salary": 127822
+        }
+      ]
+    },
+    {
+      "countryId": 58,
+      "name": "Polska",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55419646,
+          "name": "Felix Tobias Kozmer",
+          "dmi": 65113,
+          "gameShape": 9,
+          "salary": 164652
+        },
+        {
+          "playerId": 55419857,
+          "name": "Jacek Kosiorek",
+          "dmi": 109488,
+          "gameShape": 7,
+          "salary": 71879
+        },
+        {
+          "playerId": 55420511,
+          "name": "Sylwester Leonczuk",
+          "dmi": 149029,
+          "gameShape": 7,
+          "salary": 158160
+        },
+        {
+          "playerId": 55421160,
+          "name": "Dominik Bartoszewicz",
+          "dmi": 115076,
+          "gameShape": 7,
+          "salary": 100155
+        },
+        {
+          "playerId": 55679877,
+          "name": "Włodzimierz Tylka",
+          "dmi": 82899,
+          "gameShape": 7,
+          "salary": 177009
+        },
+        {
+          "playerId": 55419752,
+          "name": "Albert Kwiatkowski",
+          "dmi": 56429,
+          "gameShape": 6,
+          "salary": 126931
+        },
+        {
+          "playerId": 55421476,
+          "name": "Błażej Łysakowski",
+          "dmi": 137666,
+          "gameShape": 6,
+          "salary": 80980
+        },
+        {
+          "playerId": 55677599,
+          "name": "Konrad Karpiel",
+          "dmi": 91360,
+          "gameShape": 1,
+          "salary": 193274
+        },
+        {
+          "playerId": 55678714,
+          "name": "Mirosław Żółtański",
+          "dmi": 147545,
+          "gameShape": 2,
+          "salary": 18018
+        },
+        {
+          "playerId": 55679662,
+          "name": "Stanisław Antończyk",
+          "dmi": 102980,
+          "gameShape": 1,
+          "salary": 95364
+        },
+        {
+          "playerId": 55678504,
+          "name": "Jerzy Kominiak",
+          "dmi": 47392,
+          "gameShape": 2,
+          "salary": 70069
+        },
+        {
+          "playerId": 55420768,
+          "name": "Filip Kopaczynski",
+          "dmi": 94506,
+          "gameShape": 8,
+          "salary": 58986
+        },
+        {
+          "playerId": 55677723,
+          "name": "Wojciech Goździewski",
+          "dmi": 19774,
+          "gameShape": 5,
+          "salary": 118949
+        },
+        {
+          "playerId": 55419673,
+          "name": "Damian Korulczyk",
+          "dmi": 82494,
+          "gameShape": 9,
+          "salary": 134824
+        },
+        {
+          "playerId": 55419555,
+          "name": "Eustachy Mołczan",
+          "dmi": 22275,
+          "gameShape": 7,
+          "salary": 85914
+        }
+      ]
+    },
+    {
+      "countryId": 18,
+      "name": "Portugal",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55343502,
+          "name": "Maximino Chaves",
+          "dmi": 100387,
+          "gameShape": 5,
+          "salary": 119539
+        },
+        {
+          "playerId": 55343761,
+          "name": "Edgar Sabrosa",
+          "dmi": 43457,
+          "gameShape": 8,
+          "salary": 180187
+        },
+        {
+          "playerId": 55343485,
+          "name": "Flávio Boaventura",
+          "dmi": 56996,
+          "gameShape": 9,
+          "salary": 175108
+        },
+        {
+          "playerId": 55343180,
+          "name": "Elias Dourado",
+          "dmi": 15760,
+          "gameShape": 4,
+          "salary": 39730
+        },
+        {
+          "playerId": 55343366,
+          "name": "Tiago Souto",
+          "dmi": 88416,
+          "gameShape": 7,
+          "salary": 52455
+        },
+        {
+          "playerId": 55343200,
+          "name": "Amadeu Cunha",
+          "dmi": 65816,
+          "gameShape": 9,
+          "salary": 162318
+        },
+        {
+          "playerId": 55461855,
+          "name": "Gabriel Horta",
+          "dmi": 7815,
+          "gameShape": 7,
+          "salary": 72313
+        },
+        {
+          "playerId": 55343153,
+          "name": "Miguel Vital",
+          "dmi": 49771,
+          "gameShape": 9,
+          "salary": 20241
+        },
+        {
+          "playerId": 55343855,
+          "name": "Artur Borges",
+          "dmi": 102572,
+          "gameShape": 1,
+          "salary": 49563
+        },
+        {
+          "playerId": 55343678,
+          "name": "Dino Idanha",
+          "dmi": 92252,
+          "gameShape": 1,
+          "salary": 57663
+        },
+        {
+          "playerId": 55343310,
+          "name": "Manuel Maria Silva",
+          "dmi": 13644,
+          "gameShape": 8,
+          "salary": 156271
+        },
+        {
+          "playerId": 55465861,
+          "name": "Júlio Boas",
+          "dmi": 133751,
+          "gameShape": 2,
+          "salary": 1338
+        },
+        {
+          "playerId": 55520631,
+          "name": "António Fino",
+          "dmi": 146978,
+          "gameShape": 7,
+          "salary": 113296
+        },
+        {
+          "playerId": 55343807,
+          "name": "Dário Silvestre",
+          "dmi": 35694,
+          "gameShape": 7,
+          "salary": 131294
+        }
+      ]
+    },
+    {
+      "countryId": 61,
+      "name": "România",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55436651,
+          "name": "Mihuț Popa",
+          "dmi": 107304,
+          "gameShape": 9,
+          "salary": 146380
+        },
+        {
+          "playerId": 55686067,
+          "name": "Silvian Nedelcu",
+          "dmi": 114759,
+          "gameShape": 4,
+          "salary": 52980
+        },
+        {
+          "playerId": 55711557,
+          "name": "Octavian Cruceru",
+          "dmi": 61866,
+          "gameShape": 9,
+          "salary": 91604
+        },
+        {
+          "playerId": 55964296,
+          "name": "Andrei Simion",
+          "dmi": 126163,
+          "gameShape": 4,
+          "salary": 11359
+        },
+        {
+          "playerId": 55685941,
+          "name": "Neluțu Tudorache",
+          "dmi": 64545,
+          "gameShape": 9,
+          "salary": 139622
+        },
+        {
+          "playerId": 55436617,
+          "name": "Ionel Vasile",
+          "dmi": 61813,
+          "gameShape": 2,
+          "salary": 38169
+        },
+        {
+          "playerId": 55436790,
+          "name": "Ovidiu Drãgoi",
+          "dmi": 104196,
+          "gameShape": 8,
+          "salary": 82499
+        },
+        {
+          "playerId": 55436794,
+          "name": "Ioan Vicol",
+          "dmi": 32049,
+          "gameShape": 9,
+          "salary": 99455
+        },
+        {
+          "playerId": 55685822,
+          "name": "Radu-Mihai Marin",
+          "dmi": 73974,
+          "gameShape": 3,
+          "salary": 17037
+        },
+        {
+          "playerId": 55964260,
+          "name": "Horațiu Radu",
+          "dmi": 45271,
+          "gameShape": 1,
+          "salary": 177592
+        },
+        {
+          "playerId": 55436592,
+          "name": "Gheorghe Selymes",
+          "dmi": 67611,
+          "gameShape": 7,
+          "salary": 145049
+        },
+        {
+          "playerId": 55685999,
+          "name": "Vlãduț Marian",
+          "dmi": 7457,
+          "gameShape": 7,
+          "salary": 197428
+        }
+      ]
+    },
+    {
+      "countryId": 19,
+      "name": "Rossiya",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55347720,
+          "name": "Evgeny Nechkin",
+          "dmi": 141943,
+          "gameShape": 5,
+          "salary": 164709
+        },
+        {
+          "playerId": 55614724,
+          "name": "Moisey Tychino",
+          "dmi": 76174,
+          "gameShape": 2,
+          "salary": 4428
+        },
+        {
+          "playerId": 55347670,
+          "name": "Maxim Raskin",
+          "dmi": 111493,
+          "gameShape": 1,
+          "salary": 93111
+        },
+        {
+          "playerId": 55347590,
+          "name": "Vitaly Saburin",
+          "dmi": 46022,
+          "gameShape": 5,
+          "salary": 174936
+        },
+        {
+          "playerId": 55615182,
+          "name": "Boris Gazarov",
+          "dmi": 10427,
+          "gameShape": 8,
+          "salary": 164962
+        },
+        {
+          "playerId": 55615309,
+          "name": "Rinat Lipin",
+          "dmi": 108109,
+          "gameShape": 2,
+          "salary": 67821
+        },
+        {
+          "playerId": 55347270,
+          "name": "Gleb Egorov",
+          "dmi": 116285,
+          "gameShape": 5,
+          "salary": 114831
+        },
+        {
+          "playerId": 55614871,
+          "name": "Marat Misyurev",
+          "dmi": 116584,
+          "gameShape": 7,
+          "salary": 130969
+        },
+        {
+          "playerId": 55614990,
+          "name": "Naum Proskurin",
+          "dmi": 84867,
+          "gameShape": 5,
+          "salary": 188906
+        },
+        {
+          "playerId": 55347319,
+          "name": "Robert Segal",
+          "dmi": 36205,
+          "gameShape": 8,
+          "salary": 149815
+        },
+        {
+          "playerId": 55614799,
+          "name": "Kirill Krasnykh",
+          "dmi": 29695,
+          "gameShape": 8,
+          "salary": 109568
+        },
+        {
+          "playerId": 55347136,
+          "name": "Denis Merenkov",
+          "dmi": 84378,
+          "gameShape": 7,
+          "salary": 129121
+        },
+        {
+          "playerId": 55347244,
+          "name": "Gennady Khodorovskiy",
+          "dmi": 61289,
+          "gameShape": 2,
+          "salary": 97300
+        },
+        {
+          "playerId": 55347453,
+          "name": "Andrey Rudak",
+          "dmi": 67225,
+          "gameShape": 6,
+          "salary": 16413
+        },
+        {
+          "playerId": 55347514,
+          "name": "Stanislav Erokhov",
+          "dmi": 100708,
+          "gameShape": 1,
+          "salary": 171386
+        },
+        {
+          "playerId": 55614922,
+          "name": "Marat Krestin",
+          "dmi": 10791,
+          "gameShape": 2,
+          "salary": 71318
+        },
+        {
+          "playerId": 55347223,
+          "name": "Andrey Poskrebyshev",
+          "dmi": 75151,
+          "gameShape": 4,
+          "salary": 20786
+        }
+      ]
+    },
+    {
+      "countryId": 62,
+      "name": "Sakartvelo",
+      "pool": "Pool C",
+      "players": [
+        {
+          "playerId": 55437719,
+          "name": "Dudu Shurghaia",
+          "dmi": 85825,
+          "gameShape": 9,
+          "salary": 195827
+        },
+        {
+          "playerId": 55437658,
+          "name": "Gaga Khubulava",
+          "dmi": 10205,
+          "gameShape": 2,
+          "salary": 45170
+        },
+        {
+          "playerId": 55686993,
+          "name": "Dato Rekhviashvili",
+          "dmi": 138804,
+          "gameShape": 4,
+          "salary": 174976
+        },
+        {
+          "playerId": 55686961,
+          "name": "Vefik Acahan",
+          "dmi": 114313,
+          "gameShape": 3,
+          "salary": 65616
+        },
+        {
+          "playerId": 55686960,
+          "name": "Kartlos Akhalaia",
+          "dmi": 144389,
+          "gameShape": 6,
+          "salary": 106575
+        },
+        {
+          "playerId": 55713171,
+          "name": "Illarion Ermolenko",
+          "dmi": 141667,
+          "gameShape": 9,
+          "salary": 183906
+        },
+        {
+          "playerId": 55686964,
+          "name": "Kakha Chedia",
+          "dmi": 135342,
+          "gameShape": 5,
+          "salary": 192266
+        },
+        {
+          "playerId": 55686834,
+          "name": "Vaso Jokhadze",
+          "dmi": 22536,
+          "gameShape": 1,
+          "salary": 37995
+        },
+        {
+          "playerId": 55726145,
+          "name": "Buba Norakidze",
+          "dmi": 118576,
+          "gameShape": 5,
+          "salary": 109419
+        },
+        {
+          "playerId": 55437799,
+          "name": "Lado Kalichava",
+          "dmi": 18095,
+          "gameShape": 5,
+          "salary": 92021
+        },
+        {
+          "playerId": 55686831,
+          "name": "Gigi Devdariani",
+          "dmi": 84632,
+          "gameShape": 3,
+          "salary": 86809
+        },
+        {
+          "playerId": 55710814,
+          "name": "Renat Badelin",
+          "dmi": 44189,
+          "gameShape": 1,
+          "salary": 182879
+        },
+        {
+          "playerId": 55713499,
+          "name": "Zura Lekiashvili",
+          "dmi": 81619,
+          "gameShape": 7,
+          "salary": 64810
+        },
+        {
+          "playerId": 55437648,
+          "name": "Valery Sologub",
+          "dmi": 44373,
+          "gameShape": 6,
+          "salary": 6293
+        },
+        {
+          "playerId": 55711317,
+          "name": "Valeri Aleksidze",
+          "dmi": 70453,
+          "gameShape": 4,
+          "salary": 83775
+        }
+      ]
+    },
+    {
+      "countryId": 28,
+      "name": "Schweiz",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55716798,
+          "name": "Luc Morrel",
+          "dmi": 5700,
+          "gameShape": 4,
+          "salary": 153419
+        },
+        {
+          "playerId": 55634399,
+          "name": "Rolf Kist",
+          "dmi": 127180,
+          "gameShape": 5,
+          "salary": 188757
+        },
+        {
+          "playerId": 55634475,
+          "name": "Jakob Sauthier",
+          "dmi": 22977,
+          "gameShape": 3,
+          "salary": 9732
+        },
+        {
+          "playerId": 55375871,
+          "name": "Bertrand von Ow",
+          "dmi": 46782,
+          "gameShape": 6,
+          "salary": 168764
+        },
+        {
+          "playerId": 55376053,
+          "name": "Julien Verdet",
+          "dmi": 94168,
+          "gameShape": 4,
+          "salary": 19153
+        },
+        {
+          "playerId": 55713847,
+          "name": "Angelo Kamer",
+          "dmi": 14233,
+          "gameShape": 7,
+          "salary": 70824
+        },
+        {
+          "playerId": 55634483,
+          "name": "Aaron Rindisbacher",
+          "dmi": 108499,
+          "gameShape": 7,
+          "salary": 34944
+        },
+        {
+          "playerId": 55715800,
+          "name": "Tom Kissel",
+          "dmi": 53400,
+          "gameShape": 6,
+          "salary": 152259
+        },
+        {
+          "playerId": 55634541,
+          "name": "Ortlieb Zipperlen",
+          "dmi": 32197,
+          "gameShape": 1,
+          "salary": 168007
+        },
+        {
+          "playerId": 55375979,
+          "name": "Jasper Trolese",
+          "dmi": 118272,
+          "gameShape": 8,
+          "salary": 129726
+        },
+        {
+          "playerId": 55634342,
+          "name": "Denis Rauschenberger",
+          "dmi": 37420,
+          "gameShape": 7,
+          "salary": 136493
+        },
+        {
+          "playerId": 55634402,
+          "name": "Alois Rindlisbacher",
+          "dmi": 125845,
+          "gameShape": 9,
+          "salary": 173528
+        },
+        {
+          "playerId": 55376058,
+          "name": "Philippe Lanz",
+          "dmi": 4650,
+          "gameShape": 1,
+          "salary": 122708
+        }
+      ]
+    },
+    {
+      "countryId": 64,
+      "name": "Scotland",
+      "pool": "Pool E",
+      "players": [
+        {
+          "playerId": 55465985,
+          "name": "Ian Skinner",
+          "dmi": 70376,
+          "gameShape": 5,
+          "salary": 161267
+        },
+        {
+          "playerId": 55711449,
+          "name": "Andrew Skinner",
+          "dmi": 82329,
+          "gameShape": 7,
+          "salary": 90172
+        },
+        {
+          "playerId": 55718877,
+          "name": "Dougal Reid",
+          "dmi": 101077,
+          "gameShape": 7,
+          "salary": 192371
+        },
+        {
+          "playerId": 55713476,
+          "name": "Joseph Withers",
+          "dmi": 116109,
+          "gameShape": 7,
+          "salary": 185224
+        },
+        {
+          "playerId": 56230654,
+          "name": "Alfred MacHarold",
+          "dmi": 75963,
+          "gameShape": 1,
+          "salary": 187185
+        },
+        {
+          "playerId": 55989647,
+          "name": "Blair MacCraken",
+          "dmi": 95650,
+          "gameShape": 4,
+          "salary": 143971
+        },
+        {
+          "playerId": 55997282,
+          "name": "Dickie Robison",
+          "dmi": 29239,
+          "gameShape": 5,
+          "salary": 71337
+        },
+        {
+          "playerId": 55462481,
+          "name": "Kieran MacNuir",
+          "dmi": 78930,
+          "gameShape": 4,
+          "salary": 109925
+        },
+        {
+          "playerId": 55711193,
+          "name": "Jon Joyce",
+          "dmi": 148688,
+          "gameShape": 1,
+          "salary": 79757
+        },
+        {
+          "playerId": 56237615,
+          "name": "Rory Cameron",
+          "dmi": 75540,
+          "gameShape": 6,
+          "salary": 95607
+        },
+        {
+          "playerId": 55718888,
+          "name": "Ariel Zegarek",
+          "dmi": 36359,
+          "gameShape": 9,
+          "salary": 78706
+        },
+        {
+          "playerId": 55712209,
+          "name": "Christopher Christie",
+          "dmi": 75495,
+          "gameShape": 5,
+          "salary": 193153
+        },
+        {
+          "playerId": 55712363,
+          "name": "Ronnie FitzGerald",
+          "dmi": 55845,
+          "gameShape": 4,
+          "salary": 117428
+        },
+        {
+          "playerId": 55718904,
+          "name": "Gregor Lindsay",
+          "dmi": 136128,
+          "gameShape": 2,
+          "salary": 103153
+        }
+      ]
+    },
+    {
+      "countryId": 79,
+      "name": "Shqipëria",
+      "pool": "Pool A",
+      "players": [
+        {
+          "playerId": 55465972,
+          "name": "Ramadan Zeka",
+          "dmi": 32487,
+          "gameShape": 9,
+          "salary": 156720
+        },
+        {
+          "playerId": 55713279,
+          "name": "Bilind Bixhaj",
+          "dmi": 38756,
+          "gameShape": 7,
+          "salary": 37000
+        },
+        {
+          "playerId": 55997488,
+          "name": "Bleart Boletini",
+          "dmi": 97156,
+          "gameShape": 7,
+          "salary": 147074
+        },
+        {
+          "playerId": 55713937,
+          "name": "Pashk Mujedini",
+          "dmi": 127722,
+          "gameShape": 5,
+          "salary": 98463
+        },
+        {
+          "playerId": 55714026,
+          "name": "Besnik Shllaki",
+          "dmi": 144098,
+          "gameShape": 9,
+          "salary": 117609
+        },
+        {
+          "playerId": 55710901,
+          "name": "Edi Abdurrahmani",
+          "dmi": 84436,
+          "gameShape": 3,
+          "salary": 169469
+        },
+        {
+          "playerId": 55715503,
+          "name": "Drin Beka",
+          "dmi": 120748,
+          "gameShape": 7,
+          "salary": 160602
+        },
+        {
+          "playerId": 56234047,
+          "name": "Valmir Ligoreci",
+          "dmi": 25113,
+          "gameShape": 1,
+          "salary": 123408
+        },
+        {
+          "playerId": 55713701,
+          "name": "Dritor Zelj",
+          "dmi": 79511,
+          "gameShape": 7,
+          "salary": 46689
+        },
+        {
+          "playerId": 55718924,
+          "name": "Devoll Zeka",
+          "dmi": 99613,
+          "gameShape": 8,
+          "salary": 154359
+        },
+        {
+          "playerId": 55711227,
+          "name": "Besart Lezha",
+          "dmi": 3887,
+          "gameShape": 1,
+          "salary": 164211
+        },
+        {
+          "playerId": 55997393,
+          "name": "Arsim Krashi",
+          "dmi": 64751,
+          "gameShape": 7,
+          "salary": 52737
+        },
+        {
+          "playerId": 55464848,
+          "name": "Marnesh Dushku",
+          "dmi": 92846,
+          "gameShape": 6,
+          "salary": 73627
+        },
+        {
+          "playerId": 55715175,
+          "name": "Ulkan Kolgeci",
+          "dmi": 87972,
+          "gameShape": 6,
+          "salary": 64931
+        },
+        {
+          "playerId": 56232532,
+          "name": "Teutan Galica",
+          "dmi": 48550,
+          "gameShape": 2,
+          "salary": 22313
+        },
+        {
+          "playerId": 55710800,
+          "name": "Perinjak Hila",
+          "dmi": 14449,
+          "gameShape": 4,
+          "salary": 119348
+        },
+        {
+          "playerId": 55464867,
+          "name": "Gazmadh Bregu",
+          "dmi": 135431,
+          "gameShape": 7,
+          "salary": 98264
+        },
+        {
+          "playerId": 55990179,
+          "name": "Trimor Kolonja",
+          "dmi": 146171,
+          "gameShape": 4,
+          "salary": 125398
+        }
+      ]
+    },
+    {
+      "countryId": 66,
+      "name": "Slovenija",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55688998,
+          "name": "Tim Zorec",
+          "dmi": 25798,
+          "gameShape": 1,
+          "salary": 185281
+        },
+        {
+          "playerId": 55439765,
+          "name": "Metod Glebov",
+          "dmi": 2240,
+          "gameShape": 8,
+          "salary": 63833
+        },
+        {
+          "playerId": 55689060,
+          "name": "Dore Lovreković",
+          "dmi": 21332,
+          "gameShape": 6,
+          "salary": 171460
+        },
+        {
+          "playerId": 55440194,
+          "name": "Hasim Vidovič",
+          "dmi": 11322,
+          "gameShape": 7,
+          "salary": 27951
+        },
+        {
+          "playerId": 55688935,
+          "name": "Borja Rosić",
+          "dmi": 76469,
+          "gameShape": 5,
+          "salary": 129039
+        },
+        {
+          "playerId": 55689071,
+          "name": "Kristijan Kapl",
+          "dmi": 136078,
+          "gameShape": 9,
+          "salary": 198181
+        },
+        {
+          "playerId": 55439918,
+          "name": "Bor Grilanc",
+          "dmi": 108963,
+          "gameShape": 3,
+          "salary": 133321
+        },
+        {
+          "playerId": 55439744,
+          "name": "Emil Dolenjšak",
+          "dmi": 84326,
+          "gameShape": 7,
+          "salary": 185446
+        },
+        {
+          "playerId": 55440353,
+          "name": "Branko Bošnjak",
+          "dmi": 122229,
+          "gameShape": 1,
+          "salary": 111984
+        },
+        {
+          "playerId": 55689458,
+          "name": "Nik Neuhold",
+          "dmi": 61114,
+          "gameShape": 4,
+          "salary": 51135
+        },
+        {
+          "playerId": 55439747,
+          "name": "Nikolaj Gorinšek",
+          "dmi": 76199,
+          "gameShape": 7,
+          "salary": 131172
+        },
+        {
+          "playerId": 55688921,
+          "name": "Mark Košmrl",
+          "dmi": 99560,
+          "gameShape": 7,
+          "salary": 156787
+        },
+        {
+          "playerId": 55439925,
+          "name": "Darjan Aljančič",
+          "dmi": 57098,
+          "gameShape": 7,
+          "salary": 32287
+        },
+        {
+          "playerId": 55688943,
+          "name": "Tezej Tomaš",
+          "dmi": 84506,
+          "gameShape": 2,
+          "salary": 48195
+        },
+        {
+          "playerId": 55689184,
+          "name": "Brane Vinkšelj",
+          "dmi": 92972,
+          "gameShape": 8,
+          "salary": 133588
+        }
+      ]
+    },
+    {
+      "countryId": 67,
+      "name": "Slovensko",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55443954,
+          "name": "Jaroslav Hatvaník",
+          "dmi": 140340,
+          "gameShape": 7,
+          "salary": 44002
+        },
+        {
+          "playerId": 55693285,
+          "name": "Šimon Borbeľ",
+          "dmi": 8161,
+          "gameShape": 5,
+          "salary": 126604
+        },
+        {
+          "playerId": 55463203,
+          "name": "Viktor Volanský",
+          "dmi": 147030,
+          "gameShape": 2,
+          "salary": 173730
+        },
+        {
+          "playerId": 55443995,
+          "name": "Julián Maják",
+          "dmi": 80287,
+          "gameShape": 5,
+          "salary": 107793
+        },
+        {
+          "playerId": 55692994,
+          "name": "Amos Voznák",
+          "dmi": 135535,
+          "gameShape": 8,
+          "salary": 141008
+        },
+        {
+          "playerId": 55464121,
+          "name": "Kamil Zaťko",
+          "dmi": 91674,
+          "gameShape": 3,
+          "salary": 188734
+        },
+        {
+          "playerId": 55444129,
+          "name": "Kamil Krajčír",
+          "dmi": 129904,
+          "gameShape": 6,
+          "salary": 77898
+        },
+        {
+          "playerId": 55443908,
+          "name": "Marián Kalinák",
+          "dmi": 115157,
+          "gameShape": 9,
+          "salary": 51320
+        },
+        {
+          "playerId": 55443870,
+          "name": "Peter Smolárik",
+          "dmi": 41046,
+          "gameShape": 8,
+          "salary": 123663
+        },
+        {
+          "playerId": 55693089,
+          "name": "Vladimír Iskra",
+          "dmi": 83917,
+          "gameShape": 1,
+          "salary": 138787
+        },
+        {
+          "playerId": 55443882,
+          "name": "Martin Sklenák",
+          "dmi": 98340,
+          "gameShape": 8,
+          "salary": 94670
+        },
+        {
+          "playerId": 55692987,
+          "name": "Lukáš Vohnút",
+          "dmi": 41872,
+          "gameShape": 9,
+          "salary": 85908
+        },
+        {
+          "playerId": 55443914,
+          "name": "Radoslav Tokár",
+          "dmi": 145555,
+          "gameShape": 6,
+          "salary": 187564
+        },
+        {
+          "playerId": 55444076,
+          "name": "Andrej Cekan",
+          "dmi": 81899,
+          "gameShape": 8,
+          "salary": 162586
+        },
+        {
+          "playerId": 55444020,
+          "name": "Barnabáš Mičovský",
+          "dmi": 64482,
+          "gameShape": 2,
+          "salary": 77722
+        }
+      ]
+    },
+    {
+      "countryId": 29,
+      "name": "Srbija",
+      "pool": "Pool D",
+      "players": [
+        {
+          "playerId": 55635389,
+          "name": "Dejan Kežman",
+          "dmi": 90428,
+          "gameShape": 8,
+          "salary": 62411
+        },
+        {
+          "playerId": 55636036,
+          "name": "Vuk Kravić",
+          "dmi": 61016,
+          "gameShape": 8,
+          "salary": 78420
+        },
+        {
+          "playerId": 55377426,
+          "name": "Goran Mrnjavčević",
+          "dmi": 131858,
+          "gameShape": 7,
+          "salary": 89921
+        },
+        {
+          "playerId": 55377500,
+          "name": "Vladimir Protić",
+          "dmi": 136865,
+          "gameShape": 1,
+          "salary": 27170
+        },
+        {
+          "playerId": 55377446,
+          "name": "Radivoje Cuković",
+          "dmi": 134622,
+          "gameShape": 1,
+          "salary": 17741
+        },
+        {
+          "playerId": 55635805,
+          "name": "Zoran Milatović",
+          "dmi": 115302,
+          "gameShape": 8,
+          "salary": 28989
+        },
+        {
+          "playerId": 55635527,
+          "name": "Dragan Perić",
+          "dmi": 130412,
+          "gameShape": 6,
+          "salary": 95751
+        },
+        {
+          "playerId": 55636236,
+          "name": "Vahid Pjanić",
+          "dmi": 58481,
+          "gameShape": 6,
+          "salary": 93938
+        },
+        {
+          "playerId": 55377239,
+          "name": "Darko Popović",
+          "dmi": 142974,
+          "gameShape": 4,
+          "salary": 5947
+        },
+        {
+          "playerId": 55377707,
+          "name": "Zoran Kitić",
+          "dmi": 7049,
+          "gameShape": 9,
+          "salary": 89428
+        },
+        {
+          "playerId": 55376992,
+          "name": "Lazar Vlastimirović",
+          "dmi": 40837,
+          "gameShape": 4,
+          "salary": 6052
+        },
+        {
+          "playerId": 55377432,
+          "name": "Dragan Ljubanović",
+          "dmi": 43563,
+          "gameShape": 6,
+          "salary": 77637
+        },
+        {
+          "playerId": 55635593,
+          "name": "Slobodan Kojadinović",
+          "dmi": 146949,
+          "gameShape": 5,
+          "salary": 101569
+        }
+      ]
+    },
+    {
+      "countryId": 69,
+      "name": "Suomi",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55694191,
+          "name": "Antti Hukkanen",
+          "dmi": 103395,
+          "gameShape": 5,
+          "salary": 145736
+        },
+        {
+          "playerId": 55445078,
+          "name": "Peter Carlsson",
+          "dmi": 13233,
+          "gameShape": 5,
+          "salary": 184957
+        },
+        {
+          "playerId": 55445451,
+          "name": "Antero Kantonen",
+          "dmi": 43055,
+          "gameShape": 7,
+          "salary": 79695
+        },
+        {
+          "playerId": 55714953,
+          "name": "Juhani Nortimo",
+          "dmi": 118631,
+          "gameShape": 2,
+          "salary": 22359
+        },
+        {
+          "playerId": 55445217,
+          "name": "Jussi Tossavainen",
+          "dmi": 43786,
+          "gameShape": 5,
+          "salary": 8802
+        },
+        {
+          "playerId": 55445284,
+          "name": "Andrian Khitrin",
+          "dmi": 59488,
+          "gameShape": 9,
+          "salary": 135284
+        },
+        {
+          "playerId": 55694084,
+          "name": "Jari Kaipio",
+          "dmi": 52152,
+          "gameShape": 7,
+          "salary": 125836
+        },
+        {
+          "playerId": 55444985,
+          "name": "Olli Kukkola",
+          "dmi": 138588,
+          "gameShape": 3,
+          "salary": 28239
+        },
+        {
+          "playerId": 55694558,
+          "name": "Tommy Ingelen",
+          "dmi": 89107,
+          "gameShape": 6,
+          "salary": 76299
+        },
+        {
+          "playerId": 55444881,
+          "name": "George Jokisalo",
+          "dmi": 102504,
+          "gameShape": 4,
+          "salary": 12929
+        },
+        {
+          "playerId": 55444981,
+          "name": "Heikki Sarahete",
+          "dmi": 49104,
+          "gameShape": 6,
+          "salary": 86616
+        },
+        {
+          "playerId": 55444876,
+          "name": "Mikko Rautavuori",
+          "dmi": 99780,
+          "gameShape": 6,
+          "salary": 158336
+        }
+      ]
+    },
+    {
+      "countryId": 9,
+      "name": "Sverige",
+      "pool": "Pool F",
+      "players": [
+        {
+          "playerId": 55714400,
+          "name": "Mats Hammarerberg",
+          "dmi": 81072,
+          "gameShape": 8,
+          "salary": 153441
+        },
+        {
+          "playerId": 55712371,
+          "name": "Thomas Skogwald",
+          "dmi": 31760,
+          "gameShape": 9,
+          "salary": 115194
+        },
+        {
+          "playerId": 55713463,
+          "name": "Patrik Molén",
+          "dmi": 27269,
+          "gameShape": 8,
+          "salary": 171777
+        },
+        {
+          "playerId": 55570581,
+          "name": "Jonas Beckblad",
+          "dmi": 47524,
+          "gameShape": 3,
+          "salary": 25160
+        },
+        {
+          "playerId": 55570328,
+          "name": "Klas Alexandersson",
+          "dmi": 16393,
+          "gameShape": 3,
+          "salary": 83085
+        },
+        {
+          "playerId": 55570400,
+          "name": "Patrick Åkermo",
+          "dmi": 16722,
+          "gameShape": 4,
+          "salary": 28068
+        },
+        {
+          "playerId": 55757618,
+          "name": "Joakim Nissell",
+          "dmi": 108545,
+          "gameShape": 1,
+          "salary": 105729
+        },
+        {
+          "playerId": 55570395,
+          "name": "Olov Månsson",
+          "dmi": 34816,
+          "gameShape": 5,
+          "salary": 143516
+        },
+        {
+          "playerId": 55710957,
+          "name": "Bertil Olsson",
+          "dmi": 59720,
+          "gameShape": 2,
+          "salary": 165248
+        },
+        {
+          "playerId": 55275373,
+          "name": "Jaakko Jolkkonen",
+          "dmi": 65462,
+          "gameShape": 7,
+          "salary": 21977
+        },
+        {
+          "playerId": 55570512,
+          "name": "Urban Roding",
+          "dmi": 100707,
+          "gameShape": 9,
+          "salary": 24296
+        },
+        {
+          "playerId": 55570503,
+          "name": "Mikael Persson",
+          "dmi": 67937,
+          "gameShape": 3,
+          "salary": 19718
+        },
+        {
+          "playerId": 55570553,
+          "name": "Yiannis Aggelakakis",
+          "dmi": 147916,
+          "gameShape": 9,
+          "salary": 162696
+        },
+        {
+          "playerId": 55570441,
+          "name": "Ismail Abdel",
+          "dmi": 124989,
+          "gameShape": 3,
+          "salary": 173693
+        },
+        {
+          "playerId": 55570464,
+          "name": "Anders Mathiasson",
+          "dmi": 48587,
+          "gameShape": 3,
+          "salary": 32827
+        },
+        {
+          "playerId": 55711537,
+          "name": "Anton Morgansson",
+          "dmi": 70589,
+          "gameShape": 3,
+          "salary": 198057
+        },
+        {
+          "playerId": 55275464,
+          "name": "Johan Oskarsson",
+          "dmi": 144951,
+          "gameShape": 3,
+          "salary": 14695
+        }
+      ]
+    },
+    {
+      "countryId": 6,
+      "name": "Türkiye",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55250848,
+          "name": "Bayram Saglamer",
+          "dmi": 61368,
+          "gameShape": 7,
+          "salary": 183953
+        },
+        {
+          "playerId": 55251445,
+          "name": "Saban Kayabasi",
+          "dmi": 35639,
+          "gameShape": 5,
+          "salary": 181037
+        },
+        {
+          "playerId": 55251092,
+          "name": "Bünyamin Özata",
+          "dmi": 10067,
+          "gameShape": 3,
+          "salary": 181534
+        },
+        {
+          "playerId": 55251473,
+          "name": "Kerim Algim",
+          "dmi": 33199,
+          "gameShape": 1,
+          "salary": 8646
+        },
+        {
+          "playerId": 55555283,
+          "name": "Teoman Mümtaz",
+          "dmi": 22848,
+          "gameShape": 4,
+          "salary": 132243
+        },
+        {
+          "playerId": 55251315,
+          "name": "Kadim Muhtar",
+          "dmi": 45602,
+          "gameShape": 1,
+          "salary": 36288
+        },
+        {
+          "playerId": 55555806,
+          "name": "Önder Agirtas",
+          "dmi": 125377,
+          "gameShape": 5,
+          "salary": 61940
+        },
+        {
+          "playerId": 55555683,
+          "name": "Halil Ibrahim Çevik",
+          "dmi": 17256,
+          "gameShape": 7,
+          "salary": 197351
+        },
+        {
+          "playerId": 55250800,
+          "name": "Oguzhan Beder",
+          "dmi": 107280,
+          "gameShape": 7,
+          "salary": 122590
+        },
+        {
+          "playerId": 55555414,
+          "name": "Serif Kubat",
+          "dmi": 131116,
+          "gameShape": 9,
+          "salary": 23076
+        },
+        {
+          "playerId": 55555647,
+          "name": "Tunç Okergin",
+          "dmi": 113385,
+          "gameShape": 8,
+          "salary": 69324
+        }
+      ]
+    },
+    {
+      "countryId": 33,
+      "name": "Ukraina",
+      "pool": "Pool B",
+      "players": [
+        {
+          "playerId": 55382164,
+          "name": "Leonid Novoselskiy",
+          "dmi": 61405,
+          "gameShape": 3,
+          "salary": 197300
+        },
+        {
+          "playerId": 55382273,
+          "name": "Piotra Zian'ko",
+          "dmi": 97219,
+          "gameShape": 5,
+          "salary": 123242
+        },
+        {
+          "playerId": 55463608,
+          "name": "Klim Oshipko",
+          "dmi": 73897,
+          "gameShape": 6,
+          "salary": 65954
+        },
+        {
+          "playerId": 55640791,
+          "name": "Radomyr Kopzyuh",
+          "dmi": 70954,
+          "gameShape": 9,
+          "salary": 66207
+        },
+        {
+          "playerId": 55382389,
+          "name": "Vladyslav Popko",
+          "dmi": 18800,
+          "gameShape": 7,
+          "salary": 132211
+        },
+        {
+          "playerId": 55382166,
+          "name": "Stepan Kornishov",
+          "dmi": 18926,
+          "gameShape": 9,
+          "salary": 166002
+        },
+        {
+          "playerId": 55382183,
+          "name": "Olexiy Shukhovtsev",
+          "dmi": 38395,
+          "gameShape": 9,
+          "salary": 182669
+        },
+        {
+          "playerId": 55382306,
+          "name": "Dmytro Sharov",
+          "dmi": 15584,
+          "gameShape": 1,
+          "salary": 96539
+        },
+        {
+          "playerId": 55640680,
+          "name": "Roman Bovdur",
+          "dmi": 39124,
+          "gameShape": 1,
+          "salary": 100196
+        },
+        {
+          "playerId": 55382160,
+          "name": "Shmavon Karapetyan",
+          "dmi": 90262,
+          "gameShape": 2,
+          "salary": 70656
+        },
+        {
+          "playerId": 55382493,
+          "name": "Vasyl Zherzh",
+          "dmi": 37598,
+          "gameShape": 5,
+          "salary": 39660
+        },
+        {
+          "playerId": 55382302,
+          "name": "Vladimir Shkirin",
+          "dmi": 119449,
+          "gameShape": 1,
+          "salary": 3774
+        },
+        {
+          "playerId": 55640784,
+          "name": "Dumitru Sutula",
+          "dmi": 34431,
+          "gameShape": 3,
+          "salary": 43180
+        },
+        {
+          "playerId": 55640595,
+          "name": "Andriy Bashlay",
+          "dmi": 119490,
+          "gameShape": 1,
+          "salary": 83068
+        },
+        {
+          "playerId": 55382429,
+          "name": "Yan Klimov",
+          "dmi": 86991,
+          "gameShape": 7,
+          "salary": 151137
+        }
+      ]
+    }
+  ]
+}

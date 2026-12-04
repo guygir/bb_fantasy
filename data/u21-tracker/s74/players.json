@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-04T06:32:08.949Z",
+  "updatedAt": "2026-12-04T19:27:08.818Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -2274,13 +2274,19 @@
     "55382166": {
       "name": "Stepan Kornishov",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -2365,13 +2371,19 @@
     "55382493": {
       "name": "Vasyl Zherzh",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -4296,13 +4308,19 @@
     "55462755": {
       "name": "Olcay Əlizadə",
       "countryId": 88,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -4970,39 +4988,39 @@
     "55468100": {
       "name": "Isac Milchevici",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 3,
           "fromDate": "2026-11-26",
-          "toDate": null
+          "toDate": "2026-12-04"
         }
       ]
     },
     "55468116": {
       "name": "Haralambie Ciudin",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 3,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-04"
         }
       ]
     },
     "55468131": {
       "name": "Ion Caldare",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 3,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-04"
         }
       ]
     },
@@ -5871,13 +5889,19 @@
     "55601463": {
       "name": "Yehoshua Balili",
       "countryId": 15,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-24"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -6461,13 +6485,19 @@
     "55634483": {
       "name": "Aaron Rindisbacher",
       "countryId": 28,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -6706,13 +6736,19 @@
     "55640680": {
       "name": "Roman Bovdur",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
         }
       ]
     },
@@ -9662,13 +9698,13 @@
     "55718758": {
       "name": "Sergey Belovol",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 3,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-04"
         }
       ]
     },
@@ -9837,6 +9873,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55718940": {
+      "name": "Marin Carajia",
+      "countryId": 86,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
           "toDate": null
         }
       ]
@@ -10497,6 +10546,19 @@
         }
       ]
     },
+    "55991254": {
+      "name": "Nichifor Bustiuc",
+      "countryId": 86,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
+        }
+      ]
+    },
     "55991407": {
       "name": "Éric Dumoulin",
       "countryId": 91,
@@ -10711,6 +10773,19 @@
         }
       ]
     },
+    "55994145": {
+      "name": "Lambert Vierhouten",
+      "countryId": 16,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 3,
+          "toWeek": null,
+          "fromDate": "2026-12-04",
+          "toDate": null
+        }
+      ]
+    },
     "55994616": {
       "name": "Georg Malik",
       "countryId": 27,
@@ -10792,13 +10867,13 @@
     "55997357": {
       "name": "Stoyan Todorov",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 3,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-04"
         }
       ]
     },
