@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-04",
-  "week": 3,
-  "updatedAt": "2026-12-04T06:32:08.949Z",
+  "date": "2026-12-05",
+  "week": 4,
+  "updatedAt": "2026-12-05T14:52:02.216Z",
   "players": [
     {
       "playerId": 55383234,
@@ -10,7 +10,7 @@
       "countryId": 35,
       "countryName": "Bosna i Hercegovina",
       "pool": "Pool C",
-      "dmi": 108140
+      "dmi": 74250
     },
     {
       "playerId": 56237668,
@@ -18,23 +18,7 @@
       "countryId": 87,
       "countryName": "Hayastan",
       "pool": "Pool A",
-      "dmi": 102331
-    },
-    {
-      "playerId": 55370026,
-      "name": "Miran Simeunović",
-      "countryId": 24,
-      "countryName": "Hrvatska",
-      "pool": "Pool C",
-      "dmi": 17541
-    },
-    {
-      "playerId": 55373930,
-      "name": "Karl Solheim",
-      "countryId": 26,
-      "countryName": "Norge",
-      "pool": "Pool B",
-      "dmi": 128340
+      "dmi": 29818
     },
     {
       "playerId": 55419555,
@@ -42,15 +26,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 53810
-    },
-    {
-      "playerId": 55436592,
-      "name": "Gheorghe Selymes",
-      "countryId": 61,
-      "countryName": "România",
-      "pool": "Pool D",
-      "dmi": 127644
+      "dmi": 54310
     },
     {
       "playerId": 55989647,
@@ -58,7 +34,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 1252
+      "dmi": 147932
     },
     {
       "playerId": 55251092,
@@ -66,7 +42,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 95591
+      "dmi": 124617
     }
   ]
 }

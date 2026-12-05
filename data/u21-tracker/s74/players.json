@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-04T19:27:08.818Z",
+  "updatedAt": "2026-12-05T14:52:02.216Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -4988,26 +4988,38 @@
     "55468100": {
       "name": "Isac Milchevici",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-26",
           "toDate": "2026-12-04"
+        },
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-05",
+          "toDate": null
         }
       ]
     },
     "55468116": {
       "name": "Haralambie Ciudin",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-25",
           "toDate": "2026-12-04"
+        },
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-05",
+          "toDate": null
         }
       ]
     },
@@ -9698,13 +9710,19 @@
     "55718758": {
       "name": "Sergey Belovol",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-25",
           "toDate": "2026-12-04"
+        },
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-05",
+          "toDate": null
         }
       ]
     },
@@ -9880,13 +9898,13 @@
     "55718940": {
       "name": "Marin Carajia",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 3,
-          "toWeek": null,
+          "toWeek": 4,
           "fromDate": "2026-12-04",
-          "toDate": null
+          "toDate": "2026-12-05"
         }
       ]
     },
@@ -10867,13 +10885,19 @@
     "55997357": {
       "name": "Stoyan Todorov",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-25",
           "toDate": "2026-12-04"
+        },
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-05",
+          "toDate": null
         }
       ]
     },
@@ -10952,6 +10976,19 @@
           "toWeek": 2,
           "fromDate": "2026-11-26",
           "toDate": "2026-11-27"
+        }
+      ]
+    },
+    "56151844": {
+      "name": "Felix Weiss",
+      "countryId": 27,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-05",
+          "toDate": null
         }
       ]
     },

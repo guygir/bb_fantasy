@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "week": 3,
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T19:27:08.818Z",
+  "week": 4,
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T14:52:02.216Z",
   "countries": [
     {
       "countryId": 75,
@@ -1965,6 +1965,10 @@
       "pool": "Pool D",
       "players": [
         {
+          "playerId": 55997357,
+          "name": "Stoyan Todorov"
+        },
+        {
           "playerId": 55713181,
           "name": "Vicu Dobrovolschi"
         },
@@ -1975,6 +1979,10 @@
         {
           "playerId": 55716130,
           "name": "Filip Osadciuc"
+        },
+        {
+          "playerId": 55468116,
+          "name": "Haralambie Ciudin"
         },
         {
           "playerId": 55711270,
@@ -1993,8 +2001,16 @@
           "name": "Vicusor Ababii"
         },
         {
+          "playerId": 55718758,
+          "name": "Sergey Belovol"
+        },
+        {
           "playerId": 55997279,
           "name": "Vicusor Roata"
+        },
+        {
+          "playerId": 55468100,
+          "name": "Isac Milchevici"
         },
         {
           "playerId": 55712793,
@@ -2019,10 +2035,6 @@
         {
           "playerId": 55718832,
           "name": "Serghei Magariu"
-        },
-        {
-          "playerId": 55718940,
-          "name": "Marin Carajia"
         }
       ]
     },
@@ -2164,6 +2176,10 @@
         {
           "playerId": 55633226,
           "name": "David Tiefenbach"
+        },
+        {
+          "playerId": 56151844,
+          "name": "Felix Weiss"
         },
         {
           "playerId": 55712495,

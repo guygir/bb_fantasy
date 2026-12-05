@@ -3960,6 +3960,64 @@
       "playerId": 55689071,
       "name": "Kristijan Kapl",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55997357,
+      "name": "Stoyan Todorov",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55468116,
+      "name": "Haralambie Ciudin",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55718758,
+      "name": "Sergey Belovol",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55468100,
+      "name": "Isac Milchevici",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55718940,
+      "name": "Marin Carajia",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-05T14:52:02.216Z",
+      "date": "2026-12-05",
+      "week": 4,
+      "countryId": 27,
+      "playerId": 56151844,
+      "name": "Felix Weiss",
+      "type": "joined"
     }
   ]
 }
