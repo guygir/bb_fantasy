@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "week": 4,
-  "updatedAt": "2026-12-05T14:52:02.216Z",
+  "updatedAt": "2026-12-06T14:50:43.935Z",
   "players": [
     {
       "playerId": 55383234,
@@ -10,7 +10,15 @@
       "countryId": 35,
       "countryName": "Bosna i Hercegovina",
       "pool": "Pool C",
-      "dmi": 74250
+      "dmi": 46398
+    },
+    {
+      "playerId": 55709298,
+      "name": "Yiannis Mpriolas",
+      "countryId": 77,
+      "countryName": "Cyprus",
+      "pool": "Pool B",
+      "dmi": 52010
     },
     {
       "playerId": 56237668,
@@ -18,7 +26,7 @@
       "countryId": 87,
       "countryName": "Hayastan",
       "pool": "Pool A",
-      "dmi": 29818
+      "dmi": 72630
     },
     {
       "playerId": 55419555,
@@ -26,7 +34,15 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 54310
+      "dmi": 144821
+    },
+    {
+      "playerId": 55436592,
+      "name": "Gheorghe Selymes",
+      "countryId": 61,
+      "countryName": "România",
+      "pool": "Pool D",
+      "dmi": 13773
     },
     {
       "playerId": 55989647,
@@ -34,7 +50,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 147932
+      "dmi": 39834
     },
     {
       "playerId": 55251092,
@@ -42,7 +58,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 124617
+      "dmi": 45907
     }
   ]
 }
