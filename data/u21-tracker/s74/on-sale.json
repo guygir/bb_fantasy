@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "week": 4,
-  "updatedAt": "2026-12-06T14:50:43.935Z",
+  "updatedAt": "2026-12-07T17:48:32.499Z",
   "players": [
     {
       "playerId": 55383234,
@@ -10,7 +10,7 @@
       "countryId": 35,
       "countryName": "Bosna i Hercegovina",
       "pool": "Pool C",
-      "dmi": 46398
+      "dmi": 100153
     },
     {
       "playerId": 55709298,
@@ -18,15 +18,47 @@
       "countryId": 77,
       "countryName": "Cyprus",
       "pool": "Pool B",
-      "dmi": 52010
+      "dmi": 71703
     },
     {
-      "playerId": 56237668,
-      "name": "Hambartsoum Soghomonyan",
+      "playerId": 55929222,
+      "name": "Lau Mortensen",
+      "countryId": 39,
+      "countryName": "Danmark",
+      "pool": "Pool F",
+      "dmi": 50122
+    },
+    {
+      "playerId": 55597598,
+      "name": "Christopher Chiara",
+      "countryId": 14,
+      "countryName": "England",
+      "pool": "Pool A",
+      "dmi": 113410
+    },
+    {
+      "playerId": 55329988,
+      "name": "Stu Lavender",
+      "countryId": 14,
+      "countryName": "England",
+      "pool": "Pool A",
+      "dmi": 30384
+    },
+    {
+      "playerId": 55714025,
+      "name": "Arsham Grigoryan",
       "countryId": 87,
       "countryName": "Hayastan",
       "pool": "Pool A",
-      "dmi": 72630
+      "dmi": 119428
+    },
+    {
+      "playerId": 55712557,
+      "name": "Jonathan Bonnici",
+      "countryId": 90,
+      "countryName": "Malta",
+      "pool": "Pool E",
+      "dmi": 38613
     },
     {
       "playerId": 55419555,
@@ -34,7 +66,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 144821
+      "dmi": 78555
     },
     {
       "playerId": 55436592,
@@ -42,7 +74,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 13773
+      "dmi": 59926
     },
     {
       "playerId": 55989647,
@@ -50,7 +82,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 39834
+      "dmi": 60970
     },
     {
       "playerId": 55251092,
@@ -58,7 +90,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 45907
+      "dmi": 58234
     }
   ]
 }

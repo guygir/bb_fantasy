@@ -4018,6 +4018,165 @@
       "playerId": 56151844,
       "name": "Felix Weiss",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 14,
+      "playerId": 55329874,
+      "name": "Gavin Pamic",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 14,
+      "playerId": 55329979,
+      "name": "Mark Turnbull",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 7,
+      "playerId": 55559930,
+      "name": "Ignacio Sáez",
+      "type": "returned",
+      "weeksAway": 2
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 11,
+      "playerId": 55292793,
+      "name": "Jimmy Portalier",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 87,
+      "playerId": 55468324,
+      "name": "Khacho Asdvadzaduryan",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 87,
+      "playerId": 56237668,
+      "name": "Hambartsoum Soghomonyan",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 10,
+      "playerId": 55522533,
+      "name": "Benedetto Prestipino",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55468131,
+      "name": "Ion Caldare",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 86,
+      "playerId": 55468100,
+      "name": "Isac Milchevici",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 26,
+      "playerId": 55632260,
+      "name": "Arne Dyrseth",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 26,
+      "playerId": 55373752,
+      "name": "Lars Ranum",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 26,
+      "playerId": 55990198,
+      "name": "Christian Johansen",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 26,
+      "playerId": 55373895,
+      "name": "Helge Dahl",
+      "type": "returned",
+      "weeksAway": 2
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 62,
+      "playerId": 55437828,
+      "name": "Kukuri Chkonia",
+      "type": "returned",
+      "weeksAway": 2
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 28,
+      "playerId": 55634524,
+      "name": "Wisi Neugebauer",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 6,
+      "playerId": 55250872,
+      "name": "Akiner Özçevik",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-07T17:48:32.499Z",
+      "date": "2026-12-07",
+      "week": 4,
+      "countryId": 6,
+      "playerId": 55554899,
+      "name": "Çetin Zinnur",
+      "type": "joined"
     }
   ]
 }
