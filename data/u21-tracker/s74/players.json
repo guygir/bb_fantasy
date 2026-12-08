@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-07T17:48:32.499Z",
+  "updatedAt": "2026-12-08T17:23:43.580Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -782,6 +782,32 @@
           "fromWeek": 3,
           "toWeek": null,
           "fromDate": "2026-12-02",
+          "toDate": null
+        }
+      ]
+    },
+    "55294713": {
+      "name": "Paul Chrétien",
+      "countryId": 11,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-08",
+          "toDate": null
+        }
+      ]
+    },
+    "55294751": {
+      "name": "Sylvian Da Silva",
+      "countryId": 11,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-08",
           "toDate": null
         }
       ]
@@ -5811,6 +5837,19 @@
         }
       ]
     },
+    "55580972": {
+      "name": "David Germain",
+      "countryId": 11,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-08",
+          "toDate": null
+        }
+      ]
+    },
     "55586509": {
       "name": "Eftichios Spourdoulas",
       "countryId": 12,
@@ -9188,13 +9227,13 @@
     "55714025": {
       "name": "Arsham Grigoryan",
       "countryId": 87,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 4,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2026-12-08"
         }
       ]
     },
@@ -11239,13 +11278,13 @@
     "56232323": {
       "name": "Naim Belen",
       "countryId": 87,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 4,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-08"
         }
       ]
     },
@@ -11291,13 +11330,13 @@
     "56233235": {
       "name": "Artour Yezikyan",
       "countryId": 87,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 4,
           "fromDate": "2026-11-25",
-          "toDate": null
+          "toDate": "2026-12-08"
         }
       ]
     },

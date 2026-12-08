@@ -4177,6 +4177,60 @@
       "playerId": 55554899,
       "name": "Çetin Zinnur",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 11,
+      "playerId": 55294713,
+      "name": "Paul Chrétien",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 11,
+      "playerId": 55580972,
+      "name": "David Germain",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 11,
+      "playerId": 55294751,
+      "name": "Sylvian Da Silva",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 87,
+      "playerId": 56232323,
+      "name": "Naim Belen",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 87,
+      "playerId": 56233235,
+      "name": "Artour Yezikyan",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-08T17:23:43.580Z",
+      "date": "2026-12-08",
+      "week": 4,
+      "countryId": 87,
+      "playerId": 55714025,
+      "name": "Arsham Grigoryan",
+      "type": "left"
     }
   ]
 }

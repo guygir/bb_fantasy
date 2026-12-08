@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 4,
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T17:48:32.499Z",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T17:23:43.580Z",
   "countries": [
     {
       "countryId": 75,
@@ -995,6 +995,10 @@
           "name": "Jérémy Guillaume"
         },
         {
+          "playerId": 55294713,
+          "name": "Paul Chrétien"
+        },
+        {
           "playerId": 55293691,
           "name": "Charles Fortin"
         },
@@ -1017,6 +1021,14 @@
         {
           "playerId": 55293616,
           "name": "Patrice Sautreuil"
+        },
+        {
+          "playerId": 55580972,
+          "name": "David Germain"
+        },
+        {
+          "playerId": 55294751,
+          "name": "Sylvian Da Silva"
         },
         {
           "playerId": 55579223,
@@ -1062,10 +1074,6 @@
           "name": "Gagik Vartanyan"
         },
         {
-          "playerId": 56232323,
-          "name": "Naim Belen"
-        },
-        {
           "playerId": 55466813,
           "name": "Haik Garbisyan"
         },
@@ -1086,16 +1094,8 @@
           "name": "Babken Ovagimyan"
         },
         {
-          "playerId": 56233235,
-          "name": "Artour Yezikyan"
-        },
-        {
           "playerId": 55712234,
           "name": "Movses Ardashyan"
-        },
-        {
-          "playerId": 55714025,
-          "name": "Arsham Grigoryan"
         },
         {
           "playerId": 55718921,
@@ -2663,10 +2663,6 @@
           "name": "Alfred MacHarold"
         },
         {
-          "playerId": 55989647,
-          "name": "Blair MacCraken"
-        },
-        {
           "playerId": 55997282,
           "name": "Dickie Robison"
         },
@@ -2681,6 +2677,10 @@
         {
           "playerId": 56237615,
           "name": "Rory Cameron"
+        },
+        {
+          "playerId": 55989647,
+          "name": "Blair MacCraken"
         },
         {
           "playerId": 55718888,

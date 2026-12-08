@@ -1,24 +1,16 @@
 {
   "season": 74,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "week": 4,
-  "updatedAt": "2026-12-07T17:48:32.499Z",
+  "updatedAt": "2026-12-08T17:23:43.580Z",
   "players": [
     {
-      "playerId": 55383234,
-      "name": "Vahid Kuduzović",
-      "countryId": 35,
-      "countryName": "Bosna i Hercegovina",
-      "pool": "Pool C",
-      "dmi": 100153
-    },
-    {
-      "playerId": 55709298,
-      "name": "Yiannis Mpriolas",
-      "countryId": 77,
-      "countryName": "Cyprus",
-      "pool": "Pool B",
-      "dmi": 71703
+      "playerId": 55326010,
+      "name": "Nemo De Laere",
+      "countryId": 13,
+      "countryName": "Belgium",
+      "pool": "Pool E",
+      "dmi": 129550
     },
     {
       "playerId": 55929222,
@@ -26,7 +18,7 @@
       "countryId": 39,
       "countryName": "Danmark",
       "pool": "Pool F",
-      "dmi": 50122
+      "dmi": 37286
     },
     {
       "playerId": 55597598,
@@ -34,7 +26,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 113410
+      "dmi": 85437
     },
     {
       "playerId": 55329988,
@@ -42,15 +34,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 30384
-    },
-    {
-      "playerId": 55714025,
-      "name": "Arsham Grigoryan",
-      "countryId": 87,
-      "countryName": "Hayastan",
-      "pool": "Pool A",
-      "dmi": 119428
+      "dmi": 114106
     },
     {
       "playerId": 55712557,
@@ -58,7 +42,7 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 38613
+      "dmi": 83008
     },
     {
       "playerId": 55419555,
@@ -66,7 +50,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 78555
+      "dmi": 131750
     },
     {
       "playerId": 55436592,
@@ -74,15 +58,15 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 59926
+      "dmi": 131969
     },
     {
-      "playerId": 55989647,
-      "name": "Blair MacCraken",
-      "countryId": 64,
-      "countryName": "Scotland",
-      "pool": "Pool E",
-      "dmi": 60970
+      "playerId": 55635527,
+      "name": "Dragan Perić",
+      "countryId": 29,
+      "countryName": "Srbija",
+      "pool": "Pool D",
+      "dmi": 132330
     },
     {
       "playerId": 55251092,
@@ -90,7 +74,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 58234
+      "dmi": 140347
     }
   ]
 }
