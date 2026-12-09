@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "week": 4,
-  "updatedAt": "2026-12-08T17:23:43.580Z",
+  "updatedAt": "2026-12-09T19:36:41.840Z",
   "players": [
     {
       "playerId": 55326010,
@@ -10,7 +10,7 @@
       "countryId": 13,
       "countryName": "Belgium",
       "pool": "Pool E",
-      "dmi": 129550
+      "dmi": 43061
     },
     {
       "playerId": 55929222,
@@ -18,7 +18,7 @@
       "countryId": 39,
       "countryName": "Danmark",
       "pool": "Pool F",
-      "dmi": 37286
+      "dmi": 103310
     },
     {
       "playerId": 55597598,
@@ -26,7 +26,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 85437
+      "dmi": 112581
     },
     {
       "playerId": 55329988,
@@ -34,7 +34,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 114106
+      "dmi": 64667
     },
     {
       "playerId": 55712557,
@@ -42,23 +42,23 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 83008
+      "dmi": 37911
     },
     {
-      "playerId": 55419555,
-      "name": "Eustachy Mołczan",
-      "countryId": 58,
-      "countryName": "Polska",
-      "pool": "Pool C",
-      "dmi": 131750
+      "playerId": 55462481,
+      "name": "Kieran MacNuir",
+      "countryId": 64,
+      "countryName": "Scotland",
+      "pool": "Pool E",
+      "dmi": 140218
     },
     {
-      "playerId": 55436592,
-      "name": "Gheorghe Selymes",
-      "countryId": 61,
-      "countryName": "România",
-      "pool": "Pool D",
-      "dmi": 131969
+      "playerId": 56237615,
+      "name": "Rory Cameron",
+      "countryId": 64,
+      "countryName": "Scotland",
+      "pool": "Pool E",
+      "dmi": 148463
     },
     {
       "playerId": 55635527,
@@ -66,7 +66,7 @@
       "countryId": 29,
       "countryName": "Srbija",
       "pool": "Pool D",
-      "dmi": 132330
+      "dmi": 134294
     },
     {
       "playerId": 55251092,
@@ -74,7 +74,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 140347
+      "dmi": 35095
     }
   ]
 }

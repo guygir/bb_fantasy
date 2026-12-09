@@ -4231,6 +4231,15 @@
       "playerId": 55714025,
       "name": "Arsham Grigoryan",
       "type": "left"
+    },
+    {
+      "ts": "2026-12-09T19:36:41.840Z",
+      "date": "2026-12-09",
+      "week": 4,
+      "countryId": 81,
+      "playerId": 55997291,
+      "name": "Robert Paul",
+      "type": "joined"
     }
   ]
 }

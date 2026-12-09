@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 4,
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T17:23:43.580Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T19:36:41.840Z",
   "countries": [
     {
       "countryId": 75,
@@ -548,6 +548,10 @@
         {
           "playerId": 56232235,
           "name": "Cab Kapsalakis"
+        },
+        {
+          "playerId": 55997291,
+          "name": "Robert Paul"
         },
         {
           "playerId": 56232891,

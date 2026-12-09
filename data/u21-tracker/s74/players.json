@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-08T17:23:43.580Z",
+  "updatedAt": "2026-12-09T19:36:41.840Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -11031,6 +11031,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55997291": {
+      "name": "Robert Paul",
+      "countryId": 81,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-09",
           "toDate": null
         }
       ]
