@@ -4240,6 +4240,15 @@
       "playerId": 55997291,
       "name": "Robert Paul",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-10T21:35:01.718Z",
+      "date": "2026-12-10",
+      "week": 4,
+      "countryId": 18,
+      "playerId": 55343399,
+      "name": "Guilherme Veloso",
+      "type": "joined"
     }
   ]
 }

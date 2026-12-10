@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 4,
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T19:36:41.840Z",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T21:35:01.718Z",
   "countries": [
     {
       "countryId": 75,
@@ -2342,6 +2342,10 @@
         {
           "playerId": 55343200,
           "name": "Amadeu Cunha"
+        },
+        {
+          "playerId": 55343399,
+          "name": "Guilherme Veloso"
         },
         {
           "playerId": 55461855,

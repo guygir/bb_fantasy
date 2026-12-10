@@ -1,16 +1,16 @@
 {
   "season": 74,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "week": 4,
-  "updatedAt": "2026-12-09T19:36:41.840Z",
+  "updatedAt": "2026-12-10T21:35:01.718Z",
   "players": [
     {
-      "playerId": 55326010,
-      "name": "Nemo De Laere",
-      "countryId": 13,
-      "countryName": "Belgium",
-      "pool": "Pool E",
-      "dmi": 43061
+      "playerId": 55707902,
+      "name": "Simon Čvorović",
+      "countryId": 76,
+      "countryName": "Crna Gora",
+      "pool": "Pool F",
+      "dmi": 130889
     },
     {
       "playerId": 55929222,
@@ -18,7 +18,7 @@
       "countryId": 39,
       "countryName": "Danmark",
       "pool": "Pool F",
-      "dmi": 103310
+      "dmi": 110272
     },
     {
       "playerId": 55597598,
@@ -26,7 +26,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 112581
+      "dmi": 129495
     },
     {
       "playerId": 55329988,
@@ -34,7 +34,7 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 64667
+      "dmi": 11631
     },
     {
       "playerId": 55712557,
@@ -42,7 +42,7 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 37911
+      "dmi": 28783
     },
     {
       "playerId": 55462481,
@@ -50,7 +50,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 140218
+      "dmi": 33011
     },
     {
       "playerId": 56237615,
@@ -58,15 +58,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 148463
-    },
-    {
-      "playerId": 55635527,
-      "name": "Dragan Perić",
-      "countryId": 29,
-      "countryName": "Srbija",
-      "pool": "Pool D",
-      "dmi": 134294
+      "dmi": 25704
     },
     {
       "playerId": 55251092,
@@ -74,7 +66,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 35095
+      "dmi": 139163
     }
   ]
 }

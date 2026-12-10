@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-09T19:36:41.840Z",
+  "updatedAt": "2026-12-10T21:35:01.718Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -1587,6 +1587,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55343399": {
+      "name": "Guilherme Veloso",
+      "countryId": 18,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-10",
           "toDate": null
         }
       ]
