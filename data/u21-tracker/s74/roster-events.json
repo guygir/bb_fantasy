@@ -4249,6 +4249,24 @@
       "playerId": 55343399,
       "name": "Guilherme Veloso",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-11T22:37:04.699Z",
+      "date": "2026-12-12",
+      "week": 4,
+      "countryId": 39,
+      "playerId": 55392562,
+      "name": "Karsten Thorup",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-11T22:37:04.699Z",
+      "date": "2026-12-12",
+      "week": 4,
+      "countryId": 16,
+      "playerId": 55884013,
+      "name": "Hermannus Baars",
+      "type": "joined"
     }
   ]
 }

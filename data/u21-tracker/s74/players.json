@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-10T21:35:01.718Z",
+  "updatedAt": "2026-12-11T22:37:04.699Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -2831,6 +2831,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55392562": {
+      "name": "Karsten Thorup",
+      "countryId": 39,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-12",
           "toDate": null
         }
       ]
@@ -10265,6 +10278,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55884013": {
+      "name": "Hermannus Baars",
+      "countryId": 16,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 4,
+          "toWeek": null,
+          "fromDate": "2026-12-12",
           "toDate": null
         }
       ]

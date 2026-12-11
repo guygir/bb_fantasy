@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 4,
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T21:35:01.718Z",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-11T22:37:04.699Z",
   "countries": [
     {
       "countryId": 75,
@@ -420,12 +420,12 @@
           "name": "Kazimír Baťánek"
         },
         {
-          "playerId": 55646646,
-          "name": "Jindřich Vichnar"
-        },
-        {
           "playerId": 55925245,
           "name": "Jakub Števko"
+        },
+        {
+          "playerId": 55646646,
+          "name": "Jindřich Vichnar"
         },
         {
           "playerId": 55646884,
@@ -694,6 +694,10 @@
         {
           "playerId": 55392431,
           "name": "Mogens Kramer"
+        },
+        {
+          "playerId": 55392562,
+          "name": "Karsten Thorup"
         },
         {
           "playerId": 55715824,
@@ -1039,12 +1043,12 @@
           "name": "Arnaud Rémy"
         },
         {
-          "playerId": 55295337,
-          "name": "Hugues Graillot"
-        },
-        {
           "playerId": 55294347,
           "name": "Franck Reinert"
+        },
+        {
+          "playerId": 55295337,
+          "name": "Hugues Graillot"
         },
         {
           "playerId": 55579245,
@@ -2060,6 +2064,10 @@
           "name": "Lambert Vierhouten"
         },
         {
+          "playerId": 55884013,
+          "name": "Hermannus Baars"
+        },
+        {
           "playerId": 55338162,
           "name": "Timo Panhuis"
         },
@@ -2687,12 +2695,12 @@
           "name": "Rory Cameron"
         },
         {
-          "playerId": 55989647,
-          "name": "Blair MacCraken"
-        },
-        {
           "playerId": 55718888,
           "name": "Ariel Zegarek"
+        },
+        {
+          "playerId": 55989647,
+          "name": "Blair MacCraken"
         },
         {
           "playerId": 55712209,

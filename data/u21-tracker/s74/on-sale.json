@@ -1,40 +1,24 @@
 {
   "season": 74,
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "week": 4,
-  "updatedAt": "2026-12-10T21:35:01.718Z",
+  "updatedAt": "2026-12-11T22:37:04.699Z",
   "players": [
+    {
+      "playerId": 55387395,
+      "name": "Petar Stoyanov",
+      "countryId": 36,
+      "countryName": "Bulgaria",
+      "pool": "Pool D",
+      "dmi": 20271
+    },
     {
       "playerId": 55707902,
       "name": "Simon Čvorović",
       "countryId": 76,
       "countryName": "Crna Gora",
       "pool": "Pool F",
-      "dmi": 130889
-    },
-    {
-      "playerId": 55929222,
-      "name": "Lau Mortensen",
-      "countryId": 39,
-      "countryName": "Danmark",
-      "pool": "Pool F",
-      "dmi": 110272
-    },
-    {
-      "playerId": 55597598,
-      "name": "Christopher Chiara",
-      "countryId": 14,
-      "countryName": "England",
-      "pool": "Pool A",
-      "dmi": 129495
-    },
-    {
-      "playerId": 55329988,
-      "name": "Stu Lavender",
-      "countryId": 14,
-      "countryName": "England",
-      "pool": "Pool A",
-      "dmi": 11631
+      "dmi": 118058
     },
     {
       "playerId": 55712557,
@@ -42,7 +26,15 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 28783
+      "dmi": 108679
+    },
+    {
+      "playerId": 55436592,
+      "name": "Gheorghe Selymes",
+      "countryId": 61,
+      "countryName": "România",
+      "pool": "Pool D",
+      "dmi": 128890
     },
     {
       "playerId": 55462481,
@@ -50,15 +42,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 33011
-    },
-    {
-      "playerId": 56237615,
-      "name": "Rory Cameron",
-      "countryId": 64,
-      "countryName": "Scotland",
-      "pool": "Pool E",
-      "dmi": 25704
+      "dmi": 101695
     },
     {
       "playerId": 55251092,
@@ -66,7 +50,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 139163
+      "dmi": 147043
     }
   ]
 }
