@@ -2,7 +2,7 @@
   "season": 74,
   "week": 5,
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T03:43:04.927Z",
+  "updatedAt": "2026-12-12T21:13:15.260Z",
   "countries": [
     {
       "countryId": 75,
@@ -238,10 +238,6 @@
       "pool": "Pool C",
       "players": [
         {
-          "playerId": 55383469,
-          "name": "Dino Zjalić"
-        },
-        {
           "playerId": 55465496,
           "name": "Igor Lučić"
         },
@@ -274,16 +270,20 @@
           "name": "Vid Omrčen"
         },
         {
+          "playerId": 55383254,
+          "name": "Mehmedalija Lagumdžija"
+        },
+        {
           "playerId": 55383347,
           "name": "Joško Ljubić"
         },
         {
-          "playerId": 55641682,
-          "name": "Muamer Smiljanić"
+          "playerId": 55383469,
+          "name": "Dino Zjalić"
         },
         {
-          "playerId": 55383254,
-          "name": "Mehmedalija Lagumdžija"
+          "playerId": 55641682,
+          "name": "Muamer Smiljanić"
         },
         {
           "playerId": 55641589,
