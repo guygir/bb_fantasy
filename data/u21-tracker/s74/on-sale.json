@@ -1,16 +1,24 @@
 {
   "season": 74,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "week": 5,
-  "updatedAt": "2026-12-13T20:33:36.207Z",
+  "updatedAt": "2026-12-14T23:47:20.979Z",
   "players": [
     {
-      "playerId": 55387395,
-      "name": "Petar Stoyanov",
-      "countryId": 36,
-      "countryName": "Bulgaria",
-      "pool": "Pool D",
-      "dmi": 26563
+      "playerId": 55712377,
+      "name": "Ivan Lepeška",
+      "countryId": 37,
+      "countryName": "Česká Rep.",
+      "pool": "Pool B",
+      "dmi": 94671
+    },
+    {
+      "playerId": 55712557,
+      "name": "Jonathan Bonnici",
+      "countryId": 90,
+      "countryName": "Malta",
+      "pool": "Pool E",
+      "dmi": 48592
     },
     {
       "playerId": 55718758,
@@ -18,7 +26,7 @@
       "countryId": 86,
       "countryName": "Moldova",
       "pool": "Pool D",
-      "dmi": 59654
+      "dmi": 85290
     },
     {
       "playerId": 55633336,
@@ -26,7 +34,15 @@
       "countryId": 27,
       "countryName": "Österreich",
       "pool": "Pool C",
-      "dmi": 52562
+      "dmi": 142628
+    },
+    {
+      "playerId": 55419555,
+      "name": "Eustachy Mołczan",
+      "countryId": 58,
+      "countryName": "Polska",
+      "pool": "Pool C",
+      "dmi": 93696
     },
     {
       "playerId": 55436592,
@@ -34,7 +50,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 47607
+      "dmi": 56122
     },
     {
       "playerId": 55251092,
@@ -42,7 +58,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 118299
+      "dmi": 93262
     },
     {
       "playerId": 55640791,
@@ -50,7 +66,7 @@
       "countryId": 33,
       "countryName": "Ukraina",
       "pool": "Pool B",
-      "dmi": 124031
+      "dmi": 82705
     }
   ]
 }

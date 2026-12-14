@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-13T20:33:36.207Z",
+  "updatedAt": "2026-12-14T23:47:20.979Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -608,13 +608,19 @@
     "55279555": {
       "name": "Torquato Nigro",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-15",
+          "toDate": null
         }
       ]
     },
@@ -628,6 +634,19 @@
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        }
+      ]
+    },
+    "55280143": {
+      "name": "Pier Nicola Roncoroni",
+      "countryId": 10,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-15",
+          "toDate": null
         }
       ]
     },
@@ -750,13 +769,13 @@
     "55294278": {
       "name": "Julien Vincent",
       "countryId": 11,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 3,
-          "toWeek": null,
+          "toWeek": 5,
           "fromDate": "2026-12-02",
-          "toDate": null
+          "toDate": "2026-12-15"
         }
       ]
     },
@@ -1860,6 +1879,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55352450": {
+      "name": "Ignacijus Zinius",
+      "countryId": 20,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-15",
           "toDate": null
         }
       ]
@@ -4046,6 +4078,19 @@
         }
       ]
     },
+    "55444996": {
+      "name": "Urmet Haav",
+      "countryId": 69,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-15",
+          "toDate": null
+        }
+      ]
+    },
     "55445010": {
       "name": "Tuomas Käyhty",
       "countryId": 69,
@@ -4766,6 +4811,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55465057": {
+      "name": "Armintas Pasilauskas",
+      "countryId": 20,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-15",
           "toDate": null
         }
       ]

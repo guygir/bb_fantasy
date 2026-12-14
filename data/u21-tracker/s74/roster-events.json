@@ -4267,6 +4267,61 @@
       "playerId": 55884013,
       "name": "Hermannus Baars",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 11,
+      "playerId": 55294278,
+      "name": "Julien Vincent",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 10,
+      "playerId": 55279555,
+      "name": "Torquato Nigro",
+      "type": "returned",
+      "weeksAway": 2
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 10,
+      "playerId": 55280143,
+      "name": "Pier Nicola Roncoroni",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 20,
+      "playerId": 55465057,
+      "name": "Armintas Pasilauskas",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 20,
+      "playerId": 55352450,
+      "name": "Ignacijus Zinius",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-14T23:47:20.979Z",
+      "date": "2026-12-15",
+      "week": 5,
+      "countryId": 69,
+      "playerId": 55444996,
+      "name": "Urmet Haav",
+      "type": "joined"
     }
   ]
 }

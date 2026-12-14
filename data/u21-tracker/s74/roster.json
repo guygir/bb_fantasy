@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 5,
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T20:33:36.207Z",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-14T23:47:20.979Z",
   "countries": [
     {
       "countryId": 75,
@@ -1057,10 +1057,6 @@
         {
           "playerId": 55294193,
           "name": "Arnaud Pérez"
-        },
-        {
-          "playerId": 55294278,
-          "name": "Julien Vincent"
         }
       ]
     },
@@ -1504,12 +1500,20 @@
           "name": "Benedetto Prestipino"
         },
         {
+          "playerId": 55279555,
+          "name": "Torquato Nigro"
+        },
+        {
           "playerId": 55278599,
           "name": "Eduardo Barlati"
         },
         {
           "playerId": 55278451,
           "name": "Catello Attazzo"
+        },
+        {
+          "playerId": 55280143,
+          "name": "Pier Nicola Roncoroni"
         },
         {
           "playerId": 55280233,
@@ -1646,8 +1650,16 @@
           "name": "Lucjan Kunkel"
         },
         {
+          "playerId": 55465057,
+          "name": "Armintas Pasilauskas"
+        },
+        {
           "playerId": 55351902,
           "name": "Varūnas Jermalis"
+        },
+        {
+          "playerId": 55352450,
+          "name": "Ignacijus Zinius"
         },
         {
           "playerId": 55352808,
@@ -3028,6 +3040,10 @@
         {
           "playerId": 55694558,
           "name": "Tommy Ingelen"
+        },
+        {
+          "playerId": 55444996,
+          "name": "Urmet Haav"
         },
         {
           "playerId": 55444881,
