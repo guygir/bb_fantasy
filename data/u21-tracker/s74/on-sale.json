@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "week": 5,
-  "updatedAt": "2026-12-14T23:47:20.979Z",
+  "updatedAt": "2026-12-16T01:42:45.172Z",
   "players": [
     {
       "playerId": 55712377,
@@ -10,7 +10,7 @@
       "countryId": 37,
       "countryName": "Česká Rep.",
       "pool": "Pool B",
-      "dmi": 94671
+      "dmi": 125677
     },
     {
       "playerId": 55712557,
@@ -18,23 +18,7 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 48592
-    },
-    {
-      "playerId": 55718758,
-      "name": "Sergey Belovol",
-      "countryId": 86,
-      "countryName": "Moldova",
-      "pool": "Pool D",
-      "dmi": 85290
-    },
-    {
-      "playerId": 55633336,
-      "name": "Çetin Sen",
-      "countryId": 27,
-      "countryName": "Österreich",
-      "pool": "Pool C",
-      "dmi": 142628
+      "dmi": 35726
     },
     {
       "playerId": 55419555,
@@ -42,7 +26,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 93696
+      "dmi": 85233
     },
     {
       "playerId": 55436592,
@@ -50,7 +34,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 56122
+      "dmi": 118634
     },
     {
       "playerId": 55251092,
@@ -58,7 +42,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 93262
+      "dmi": 58618
     },
     {
       "playerId": 55640791,
@@ -66,7 +50,7 @@
       "countryId": 33,
       "countryName": "Ukraina",
       "pool": "Pool B",
-      "dmi": 82705
+      "dmi": 72047
     }
   ]
 }
