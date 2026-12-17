@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 5,
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T16:27:42.884Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T12:02:12.341Z",
   "countries": [
     {
       "countryId": 75,
@@ -485,6 +485,10 @@
         {
           "playerId": 55713747,
           "name": "Darko Tafra"
+        },
+        {
+          "playerId": 55708451,
+          "name": "Mileta Bjelogrlić"
         },
         {
           "playerId": 55707492,
@@ -3211,16 +3215,16 @@
           "name": "Klim Oshipko"
         },
         {
-          "playerId": 55640791,
-          "name": "Radomyr Kopzyuh"
-        },
-        {
           "playerId": 55382389,
           "name": "Vladyslav Popko"
         },
         {
           "playerId": 55382166,
           "name": "Stepan Kornishov"
+        },
+        {
+          "playerId": 55640791,
+          "name": "Radomyr Kopzyuh"
         },
         {
           "playerId": 55382183,

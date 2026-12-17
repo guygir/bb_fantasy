@@ -4322,6 +4322,15 @@
       "playerId": 55444996,
       "name": "Urmet Haav",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-17T12:02:12.341Z",
+      "date": "2026-12-17",
+      "week": 5,
+      "countryId": 76,
+      "playerId": 55708451,
+      "name": "Mileta Bjelogrlić",
+      "type": "joined"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-16T16:27:42.884Z",
+  "updatedAt": "2026-12-17T12:02:12.341Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -8124,6 +8124,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55708451": {
+      "name": "Mileta Bjelogrlić",
+      "countryId": 76,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-17",
           "toDate": null
         }
       ]

@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "week": 5,
-  "updatedAt": "2026-12-16T16:27:42.884Z",
+  "updatedAt": "2026-12-17T12:02:12.341Z",
   "players": [
     {
       "playerId": 55712377,
@@ -10,23 +10,7 @@
       "countryId": 37,
       "countryName": "Česká Rep.",
       "pool": "Pool B",
-      "dmi": 87496
-    },
-    {
-      "playerId": 55712557,
-      "name": "Jonathan Bonnici",
-      "countryId": 90,
-      "countryName": "Malta",
-      "pool": "Pool E",
-      "dmi": 82567
-    },
-    {
-      "playerId": 55419555,
-      "name": "Eustachy Mołczan",
-      "countryId": 58,
-      "countryName": "Polska",
-      "pool": "Pool C",
-      "dmi": 79868
+      "dmi": 121263
     },
     {
       "playerId": 55436592,
@@ -34,7 +18,15 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 136270
+      "dmi": 93193
+    },
+    {
+      "playerId": 55462481,
+      "name": "Kieran MacNuir",
+      "countryId": 64,
+      "countryName": "Scotland",
+      "pool": "Pool E",
+      "dmi": 110609
     },
     {
       "playerId": 55251092,
@@ -42,15 +34,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 140761
-    },
-    {
-      "playerId": 55640791,
-      "name": "Radomyr Kopzyuh",
-      "countryId": 33,
-      "countryName": "Ukraina",
-      "pool": "Pool B",
-      "dmi": 27982
+      "dmi": 19181
     }
   ]
 }
