@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-18T11:44:43.277Z",
+  "updatedAt": "2026-12-18T16:32:08.020Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -2428,6 +2428,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55382264": {
+      "name": "Vsevolod Lukkonen",
+      "countryId": 33,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-18",
           "toDate": null
         }
       ]
@@ -5365,6 +5378,19 @@
         }
       ]
     },
+    "55554858": {
+      "name": "Faik Kocaman",
+      "countryId": 6,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-18",
+          "toDate": null
+        }
+      ]
+    },
     "55554899": {
       "name": "Çetin Zinnur",
       "countryId": 6,
@@ -6158,6 +6184,19 @@
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-24"
+        }
+      ]
+    },
+    "55601590": {
+      "name": "Elran Shinfeld",
+      "countryId": 15,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-18",
+          "toDate": null
         }
       ]
     },
