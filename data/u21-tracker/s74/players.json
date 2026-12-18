@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-17T12:02:12.341Z",
+  "updatedAt": "2026-12-18T11:44:43.277Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -1541,6 +1541,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55343069": {
+      "name": "Celso dos Santos",
+      "countryId": 18,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-18",
           "toDate": null
         }
       ]
@@ -3461,6 +3474,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-26",
+          "toDate": null
+        }
+      ]
+    },
+    "55419462": {
+      "name": "Władysław Mierzyński",
+      "countryId": 58,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 5,
+          "toWeek": null,
+          "fromDate": "2026-12-18",
           "toDate": null
         }
       ]

@@ -4331,6 +4331,24 @@
       "playerId": 55708451,
       "name": "Mileta Bjelogrlić",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-18T11:44:43.277Z",
+      "date": "2026-12-18",
+      "week": 5,
+      "countryId": 58,
+      "playerId": 55419462,
+      "name": "Władysław Mierzyński",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-18T11:44:43.277Z",
+      "date": "2026-12-18",
+      "week": 5,
+      "countryId": 18,
+      "playerId": 55343069,
+      "name": "Celso dos Santos",
+      "type": "joined"
     }
   ]
 }

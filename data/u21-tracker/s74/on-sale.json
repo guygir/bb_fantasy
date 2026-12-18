@@ -1,16 +1,32 @@
 {
   "season": 74,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "week": 5,
-  "updatedAt": "2026-12-17T12:02:12.341Z",
+  "updatedAt": "2026-12-18T11:44:43.277Z",
   "players": [
     {
-      "playerId": 55712377,
-      "name": "Ivan Lepeška",
-      "countryId": 37,
-      "countryName": "Česká Rep.",
-      "pool": "Pool B",
-      "dmi": 121263
+      "playerId": 55707500,
+      "name": "Pavle Boljević",
+      "countryId": 76,
+      "countryName": "Crna Gora",
+      "pool": "Pool F",
+      "dmi": 67120
+    },
+    {
+      "playerId": 55351839,
+      "name": "Merkys Ernius",
+      "countryId": 20,
+      "countryName": "Lietuva",
+      "pool": "Pool E",
+      "dmi": 36537
+    },
+    {
+      "playerId": 55419555,
+      "name": "Eustachy Mołczan",
+      "countryId": 58,
+      "countryName": "Polska",
+      "pool": "Pool C",
+      "dmi": 66776
     },
     {
       "playerId": 55436592,
@@ -18,7 +34,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 93193
+      "dmi": 20498
     },
     {
       "playerId": 55462481,
@@ -26,15 +42,15 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 110609
+      "dmi": 25361
     },
     {
-      "playerId": 55251092,
-      "name": "Bünyamin Özata",
-      "countryId": 6,
-      "countryName": "Türkiye",
-      "pool": "Pool B",
-      "dmi": 19181
+      "playerId": 55997393,
+      "name": "Arsim Krashi",
+      "countryId": 79,
+      "countryName": "Shqipëria",
+      "pool": "Pool A",
+      "dmi": 3929
     }
   ]
 }

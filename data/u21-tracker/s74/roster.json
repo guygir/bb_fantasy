@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 5,
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T12:02:12.341Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T11:44:43.277Z",
   "countries": [
     {
       "countryId": 75,
@@ -420,12 +420,12 @@
           "name": "Kazimír Baťánek"
         },
         {
-          "playerId": 55925245,
-          "name": "Jakub Števko"
-        },
-        {
           "playerId": 55646646,
           "name": "Jindřich Vichnar"
+        },
+        {
+          "playerId": 55925245,
+          "name": "Jakub Števko"
         },
         {
           "playerId": 55646884,
@@ -2285,6 +2285,10 @@
           "name": "Jacek Kosiorek"
         },
         {
+          "playerId": 55419462,
+          "name": "Władysław Mierzyński"
+        },
+        {
           "playerId": 55420511,
           "name": "Sylwester Leonczuk"
         },
@@ -2350,6 +2354,10 @@
         {
           "playerId": 55343761,
           "name": "Edgar Sabrosa"
+        },
+        {
+          "playerId": 55343069,
+          "name": "Celso dos Santos"
         },
         {
           "playerId": 55343485,
