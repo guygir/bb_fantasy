@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-18",
-  "week": 5,
-  "updatedAt": "2026-12-18T11:44:43.277Z",
+  "date": "2026-12-19",
+  "week": 6,
+  "updatedAt": "2026-12-19T11:12:15.117Z",
   "players": [
     {
       "playerId": 55707500,
@@ -10,7 +10,7 @@
       "countryId": 76,
       "countryName": "Crna Gora",
       "pool": "Pool F",
-      "dmi": 67120
+      "dmi": 133623
     },
     {
       "playerId": 55351839,
@@ -18,7 +18,7 @@
       "countryId": 20,
       "countryName": "Lietuva",
       "pool": "Pool E",
-      "dmi": 36537
+      "dmi": 87174
     },
     {
       "playerId": 55419555,
@@ -26,7 +26,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 66776
+      "dmi": 140669
     },
     {
       "playerId": 55436592,
@@ -34,7 +34,15 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 20498
+      "dmi": 23565
+    },
+    {
+      "playerId": 55686834,
+      "name": "Vaso Jokhadze",
+      "countryId": 62,
+      "countryName": "Sakartvelo",
+      "pool": "Pool C",
+      "dmi": 70883
     },
     {
       "playerId": 55462481,
@@ -42,7 +50,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 25361
+      "dmi": 45104
     },
     {
       "playerId": 55997393,
@@ -50,7 +58,7 @@
       "countryId": 79,
       "countryName": "Shqipëria",
       "pool": "Pool A",
-      "dmi": 3929
+      "dmi": 43242
     }
   ]
 }

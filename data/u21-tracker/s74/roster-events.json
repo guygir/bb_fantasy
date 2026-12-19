@@ -4349,6 +4349,123 @@
       "playerId": 55343069,
       "name": "Celso dos Santos",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 56237712,
+      "name": "Alexandru Caseanu",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 56237705,
+      "name": "Ștefan Petre",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997386,
+      "name": "Florin Ungureanu",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55993324,
+      "name": "Denis Cumpatu",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997406,
+      "name": "Olexiy Maiboroda",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997357,
+      "name": "Stoyan Todorov",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55718758,
+      "name": "Sergey Belovol",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997279,
+      "name": "Vicusor Roata",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55712793,
+      "name": "Eduard Tripac",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55711401,
+      "name": "Victoras Mirza",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 16,
+      "playerId": 55883914,
+      "name": "Daniël Pos",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 28,
+      "playerId": 55634375,
+      "name": "Cyrill Elminger",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-19T11:12:15.117Z",
+      "date": "2026-12-19",
+      "week": 6,
+      "countryId": 28,
+      "playerId": 55634576,
+      "name": "Florian Théry",
+      "type": "joined"
     }
   ]
 }
