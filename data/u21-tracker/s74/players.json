@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-19T11:12:15.117Z",
+  "updatedAt": "2026-12-20T11:20:25.969Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -10892,6 +10892,19 @@
         }
       ]
     },
+    "55990220": {
+      "name": "Aleksandar Martać",
+      "countryId": 76,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-20",
+          "toDate": null
+        }
+      ]
+    },
     "55990226": {
       "name": "Artour Komitasyan",
       "countryId": 87,
@@ -11239,13 +11252,19 @@
     "55997279": {
       "name": "Vicusor Roata",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 6,
           "fromDate": "2026-11-26",
           "toDate": "2026-12-19"
+        },
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-20",
+          "toDate": null
         }
       ]
     },
@@ -11278,7 +11297,7 @@
     "55997357": {
       "name": "Stoyan Todorov",
       "countryId": 86,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
@@ -11291,19 +11310,25 @@
           "toWeek": 6,
           "fromDate": "2026-12-05",
           "toDate": "2026-12-19"
+        },
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-20",
+          "toDate": null
         }
       ]
     },
     "55997386": {
       "name": "Florin Ungureanu",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 6,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-19",
-          "toDate": null
+          "toDate": "2026-12-20"
         }
       ]
     },
@@ -11323,13 +11348,13 @@
     "55997406": {
       "name": "Olexiy Maiboroda",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 6,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-19",
-          "toDate": null
+          "toDate": "2026-12-20"
         }
       ]
     },

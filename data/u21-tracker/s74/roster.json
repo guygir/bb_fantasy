@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 6,
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T11:12:15.117Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T11:20:25.969Z",
   "countries": [
     {
       "countryId": 75,
@@ -473,6 +473,10 @@
         {
           "playerId": 55708456,
           "name": "Mihajlo Perović"
+        },
+        {
+          "playerId": 55990220,
+          "name": "Aleksandar Martać"
         },
         {
           "playerId": 55708438,
@@ -1989,6 +1993,10 @@
       "pool": "Pool D",
       "players": [
         {
+          "playerId": 55997357,
+          "name": "Stoyan Todorov"
+        },
+        {
           "playerId": 55713181,
           "name": "Vicu Dobrovolschi"
         },
@@ -2033,8 +2041,8 @@
           "name": "Ștefan Petre"
         },
         {
-          "playerId": 55997386,
-          "name": "Florin Ungureanu"
+          "playerId": 55997279,
+          "name": "Vicusor Roata"
         },
         {
           "playerId": 55993324,
@@ -2055,10 +2063,6 @@
         {
           "playerId": 55718832,
           "name": "Serghei Magariu"
-        },
-        {
-          "playerId": 55997406,
-          "name": "Olexiy Maiboroda"
         }
       ]
     },

@@ -4466,6 +4466,53 @@
       "playerId": 55634576,
       "name": "Florian Théry",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-20T11:20:25.969Z",
+      "date": "2026-12-20",
+      "week": 6,
+      "countryId": 76,
+      "playerId": 55990220,
+      "name": "Aleksandar Martać",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-20T11:20:25.969Z",
+      "date": "2026-12-20",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997357,
+      "name": "Stoyan Todorov",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-20T11:20:25.969Z",
+      "date": "2026-12-20",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997279,
+      "name": "Vicusor Roata",
+      "type": "returned",
+      "weeksAway": 1
+    },
+    {
+      "ts": "2026-12-20T11:20:25.969Z",
+      "date": "2026-12-20",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997386,
+      "name": "Florin Ungureanu",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-20T11:20:25.969Z",
+      "date": "2026-12-20",
+      "week": 6,
+      "countryId": 86,
+      "playerId": 55997406,
+      "name": "Olexiy Maiboroda",
+      "type": "left"
     }
   ]
 }
