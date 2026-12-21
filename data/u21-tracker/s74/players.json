@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-20T11:20:25.969Z",
+  "updatedAt": "2026-12-21T13:45:37.432Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -5924,13 +5924,19 @@
     "55574910": {
       "name": "Yuri Dimartino",
       "countryId": 10,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        },
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-21",
+          "toDate": null
         }
       ]
     },

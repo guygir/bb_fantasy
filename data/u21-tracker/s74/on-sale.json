@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "week": 6,
-  "updatedAt": "2026-12-20T11:20:25.969Z",
+  "updatedAt": "2026-12-21T13:45:37.432Z",
   "players": [
     {
       "playerId": 55707500,
@@ -10,7 +10,7 @@
       "countryId": 76,
       "countryName": "Crna Gora",
       "pool": "Pool F",
-      "dmi": 130674
+      "dmi": 76034
     },
     {
       "playerId": 55463783,
@@ -18,15 +18,15 @@
       "countryId": 14,
       "countryName": "England",
       "pool": "Pool A",
-      "dmi": 126934
+      "dmi": 99712
     },
     {
-      "playerId": 55351839,
-      "name": "Merkys Ernius",
-      "countryId": 20,
-      "countryName": "Lietuva",
+      "playerId": 55712555,
+      "name": "Clint Grimaldi",
+      "countryId": 90,
+      "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 128240
+      "dmi": 88978
     },
     {
       "playerId": 55419555,
@@ -34,7 +34,15 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 35238
+      "dmi": 3220
+    },
+    {
+      "playerId": 55436592,
+      "name": "Gheorghe Selymes",
+      "countryId": 61,
+      "countryName": "România",
+      "pool": "Pool D",
+      "dmi": 93199
     },
     {
       "playerId": 55686834,
@@ -42,7 +50,7 @@
       "countryId": 62,
       "countryName": "Sakartvelo",
       "pool": "Pool C",
-      "dmi": 57598
+      "dmi": 62560
     },
     {
       "playerId": 55997393,
@@ -50,7 +58,7 @@
       "countryId": 79,
       "countryName": "Shqipëria",
       "pool": "Pool A",
-      "dmi": 19910
+      "dmi": 93258
     }
   ]
 }
