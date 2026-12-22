@@ -4523,6 +4523,52 @@
       "name": "Yuri Dimartino",
       "type": "returned",
       "weeksAway": 3
+    },
+    {
+      "ts": "2026-12-22T13:08:12.529Z",
+      "date": "2026-12-22",
+      "week": 6,
+      "countryId": 7,
+      "playerId": 55559785,
+      "name": "Gervasi Cerqueda",
+      "type": "returned",
+      "weeksAway": 4
+    },
+    {
+      "ts": "2026-12-22T13:08:12.529Z",
+      "date": "2026-12-22",
+      "week": 6,
+      "countryId": 11,
+      "playerId": 55293606,
+      "name": "David Hue",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-22T13:08:12.529Z",
+      "date": "2026-12-22",
+      "week": 6,
+      "countryId": 11,
+      "playerId": 55294347,
+      "name": "Franck Reinert",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-22T13:08:12.529Z",
+      "date": "2026-12-22",
+      "week": 6,
+      "countryId": 12,
+      "playerId": 55586124,
+      "name": "Nikos Kapelis",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-22T13:08:12.529Z",
+      "date": "2026-12-22",
+      "week": 6,
+      "countryId": 62,
+      "playerId": 55437626,
+      "name": "Andria Tusishvili",
+      "type": "joined"
     }
   ]
 }

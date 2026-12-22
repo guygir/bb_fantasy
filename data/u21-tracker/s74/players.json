@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-21T13:45:37.432Z",
+  "updatedAt": "2026-12-22T13:08:12.529Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -714,6 +714,19 @@
         }
       ]
     },
+    "55293606": {
+      "name": "David Hue",
+      "countryId": 11,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-22",
+          "toDate": null
+        }
+      ]
+    },
     "55293616": {
       "name": "Patrice Sautreuil",
       "countryId": 11,
@@ -782,13 +795,13 @@
     "55294347": {
       "name": "Franck Reinert",
       "countryId": 11,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 3,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-02",
-          "toDate": null
+          "toDate": "2026-12-22"
         }
       ]
     },
@@ -3723,6 +3736,19 @@
         }
       ]
     },
+    "55437626": {
+      "name": "Andria Tusishvili",
+      "countryId": 62,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-22",
+          "toDate": null
+        }
+      ]
+    },
     "55437648": {
       "name": "Valery Sologub",
       "countryId": 62,
@@ -5498,13 +5524,19 @@
     "55559785": {
       "name": "Gervasi Cerqueda",
       "countryId": 7,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-26"
+        },
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-22",
+          "toDate": null
         }
       ]
     },
@@ -5988,6 +6020,19 @@
           "fromWeek": 4,
           "toWeek": null,
           "fromDate": "2026-12-08",
+          "toDate": null
+        }
+      ]
+    },
+    "55586124": {
+      "name": "Nikos Kapelis",
+      "countryId": 12,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-22",
           "toDate": null
         }
       ]

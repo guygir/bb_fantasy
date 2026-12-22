@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 6,
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T13:45:37.432Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T13:08:12.529Z",
   "countries": [
     {
       "countryId": 75,
@@ -998,6 +998,10 @@
         {
           "playerId": 55255071,
           "name": "Pablo Combis"
+        },
+        {
+          "playerId": 55559785,
+          "name": "Gervasi Cerqueda"
         }
       ]
     },
@@ -1039,6 +1043,10 @@
           "name": "Patrice Sautreuil"
         },
         {
+          "playerId": 55293606,
+          "name": "David Hue"
+        },
+        {
           "playerId": 55580972,
           "name": "David Germain"
         },
@@ -1049,10 +1057,6 @@
         {
           "playerId": 55579223,
           "name": "Arnaud Rémy"
-        },
-        {
-          "playerId": 55294347,
-          "name": "Franck Reinert"
         },
         {
           "playerId": 55295337,
@@ -1163,6 +1167,10 @@
         {
           "playerId": 55309465,
           "name": "Manolakis Kiriakou"
+        },
+        {
+          "playerId": 55586124,
+          "name": "Nikos Kapelis"
         },
         {
           "playerId": 55309678,
@@ -2627,6 +2635,10 @@
         {
           "playerId": 55711317,
           "name": "Valeri Aleksidze"
+        },
+        {
+          "playerId": 55437626,
+          "name": "Andria Tusishvili"
         }
       ]
     },
