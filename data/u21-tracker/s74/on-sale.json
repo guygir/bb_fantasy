@@ -1,32 +1,24 @@
 {
   "season": 74,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "week": 6,
-  "updatedAt": "2026-12-22T13:08:12.529Z",
+  "updatedAt": "2026-12-23T12:51:33.238Z",
   "players": [
-    {
-      "playerId": 55707500,
-      "name": "Pavle Boljević",
-      "countryId": 76,
-      "countryName": "Crna Gora",
-      "pool": "Pool F",
-      "dmi": 29480
-    },
-    {
-      "playerId": 55463783,
-      "name": "Hamilton Ansell",
-      "countryId": 14,
-      "countryName": "England",
-      "pool": "Pool A",
-      "dmi": 97369
-    },
     {
       "playerId": 55712555,
       "name": "Clint Grimaldi",
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 65172
+      "dmi": 133536
+    },
+    {
+      "playerId": 55715186,
+      "name": "Roman Cernei",
+      "countryId": 86,
+      "countryName": "Moldova",
+      "pool": "Pool D",
+      "dmi": 68648
     },
     {
       "playerId": 55419555,
@@ -34,7 +26,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 30938
+      "dmi": 144858
     },
     {
       "playerId": 55436592,
@@ -42,7 +34,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 133723
+      "dmi": 121628
     },
     {
       "playerId": 55251092,
@@ -50,7 +42,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 124757
+      "dmi": 75094
     }
   ]
 }
