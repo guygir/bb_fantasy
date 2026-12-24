@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "week": 6,
-  "updatedAt": "2026-12-23T12:51:33.238Z",
+  "updatedAt": "2026-12-24T12:55:56.631Z",
   "players": [
     {
       "playerId": 55712555,
@@ -10,7 +10,7 @@
       "countryId": 90,
       "countryName": "Malta",
       "pool": "Pool E",
-      "dmi": 133536
+      "dmi": 15742
     },
     {
       "playerId": 55715186,
@@ -18,7 +18,15 @@
       "countryId": 86,
       "countryName": "Moldova",
       "pool": "Pool D",
-      "dmi": 68648
+      "dmi": 5186
+    },
+    {
+      "playerId": 55373930,
+      "name": "Karl Solheim",
+      "countryId": 26,
+      "countryName": "Norge",
+      "pool": "Pool B",
+      "dmi": 51264
     },
     {
       "playerId": 55419555,
@@ -26,7 +34,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 144858
+      "dmi": 25321
     },
     {
       "playerId": 55436592,
@@ -34,7 +42,15 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 121628
+      "dmi": 25621
+    },
+    {
+      "playerId": 55275464,
+      "name": "Johan Oskarsson",
+      "countryId": 9,
+      "countryName": "Sverige",
+      "pool": "Pool F",
+      "dmi": 143948
     },
     {
       "playerId": 55251092,
@@ -42,7 +58,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 75094
+      "dmi": 2038
     }
   ]
 }
