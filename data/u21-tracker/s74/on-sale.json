@@ -1,16 +1,32 @@
 {
   "season": 74,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "week": 6,
-  "updatedAt": "2026-12-24T12:55:56.631Z",
+  "updatedAt": "2026-12-25T12:47:56.869Z",
   "players": [
     {
-      "playerId": 55712555,
-      "name": "Clint Grimaldi",
-      "countryId": 90,
-      "countryName": "Malta",
-      "pool": "Pool E",
-      "dmi": 15742
+      "playerId": 55991857,
+      "name": "Greg Richardson",
+      "countryId": 81,
+      "countryName": "Cymru",
+      "pool": "Pool B",
+      "dmi": 58915
+    },
+    {
+      "playerId": 56237712,
+      "name": "Alexandru Caseanu",
+      "countryId": 86,
+      "countryName": "Moldova",
+      "pool": "Pool D",
+      "dmi": 38943
+    },
+    {
+      "playerId": 55993324,
+      "name": "Denis Cumpatu",
+      "countryId": 86,
+      "countryName": "Moldova",
+      "pool": "Pool D",
+      "dmi": 51087
     },
     {
       "playerId": 55715186,
@@ -18,7 +34,15 @@
       "countryId": 86,
       "countryName": "Moldova",
       "pool": "Pool D",
-      "dmi": 5186
+      "dmi": 127459
+    },
+    {
+      "playerId": 56237705,
+      "name": "Ștefan Petre",
+      "countryId": 86,
+      "countryName": "Moldova",
+      "pool": "Pool D",
+      "dmi": 41545
     },
     {
       "playerId": 55373930,
@@ -26,7 +50,7 @@
       "countryId": 26,
       "countryName": "Norge",
       "pool": "Pool B",
-      "dmi": 51264
+      "dmi": 144907
     },
     {
       "playerId": 55419555,
@@ -34,7 +58,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 25321
+      "dmi": 102169
     },
     {
       "playerId": 55436592,
@@ -42,7 +66,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 25621
+      "dmi": 87653
     },
     {
       "playerId": 55275464,
@@ -50,7 +74,7 @@
       "countryId": 9,
       "countryName": "Sverige",
       "pool": "Pool F",
-      "dmi": 143948
+      "dmi": 89303
     },
     {
       "playerId": 55251092,
@@ -58,7 +82,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 2038
+      "dmi": 74585
     }
   ]
 }

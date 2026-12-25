@@ -4569,6 +4569,15 @@
       "playerId": 55437626,
       "name": "Andria Tusishvili",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-25T12:47:56.869Z",
+      "date": "2026-12-25",
+      "week": 6,
+      "countryId": 90,
+      "playerId": 55712555,
+      "name": "Clint Grimaldi",
+      "type": "left"
     }
   ]
 }

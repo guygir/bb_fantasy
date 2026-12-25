@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 6,
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T12:55:56.631Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T12:47:56.869Z",
   "countries": [
     {
       "countryId": 75,
@@ -1504,12 +1504,12 @@
           "name": "Gianni Arcellotti"
         },
         {
-          "playerId": 55279101,
-          "name": "Luigi Vivian"
-        },
-        {
           "playerId": 55277298,
           "name": "Alexander Raffaele"
+        },
+        {
+          "playerId": 55279101,
+          "name": "Luigi Vivian"
         },
         {
           "playerId": 55279395,
@@ -1948,10 +1948,6 @@
         {
           "playerId": 55713877,
           "name": "Bjorn Fitzpatrick"
-        },
-        {
-          "playerId": 55712555,
-          "name": "Clint Grimaldi"
         },
         {
           "playerId": 55463498,

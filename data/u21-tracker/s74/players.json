@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-24T12:55:56.631Z",
+  "updatedAt": "2026-12-25T12:47:56.869Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -9084,13 +9084,13 @@
     "55712555": {
       "name": "Clint Grimaldi",
       "countryId": 90,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2026-12-25"
         }
       ]
     },
