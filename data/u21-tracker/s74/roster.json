@@ -2,7 +2,7 @@
   "season": 74,
   "week": 6,
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T12:47:56.869Z",
+  "updatedAt": "2026-12-25T17:25:06.816Z",
   "countries": [
     {
       "countryId": 75,
@@ -1704,6 +1704,10 @@
         {
           "playerId": 55619107,
           "name": "Vaidas Naikauskas"
+        },
+        {
+          "playerId": 55352485,
+          "name": "Arnas Naugžemis"
         }
       ]
     },
@@ -2029,8 +2033,8 @@
           "name": "Nichifor Bustiuc"
         },
         {
-          "playerId": 56237712,
-          "name": "Alexandru Caseanu"
+          "playerId": 55991153,
+          "name": "Stefan Cravcenco"
         },
         {
           "playerId": 55468131,
@@ -2045,16 +2049,12 @@
           "name": "Vicusor Ababii"
         },
         {
-          "playerId": 56237705,
-          "name": "Ștefan Petre"
-        },
-        {
           "playerId": 55997279,
           "name": "Vicusor Roata"
         },
         {
-          "playerId": 55993324,
-          "name": "Denis Cumpatu"
+          "playerId": 55718820,
+          "name": "Misulica Belea"
         },
         {
           "playerId": 55715186,

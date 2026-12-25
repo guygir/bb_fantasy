@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-25T12:47:56.869Z",
+  "updatedAt": "2026-12-25T17:25:06.816Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -1938,13 +1938,19 @@
     "55352485": {
       "name": "Arnas Naugžemis",
       "countryId": 20,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-25",
+          "toDate": null
         }
       ]
     },
@@ -10118,6 +10124,19 @@
         }
       ]
     },
+    "55718820": {
+      "name": "Misulica Belea",
+      "countryId": 86,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-25",
+          "toDate": null
+        }
+      ]
+    },
     "55718832": {
       "name": "Serghei Magariu",
       "countryId": 86,
@@ -10982,6 +11001,19 @@
         }
       ]
     },
+    "55991153": {
+      "name": "Stefan Cravcenco",
+      "countryId": 86,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 6,
+          "toWeek": null,
+          "fromDate": "2026-12-25",
+          "toDate": null
+        }
+      ]
+    },
     "55991161": {
       "name": "Sofus Pries",
       "countryId": 39,
@@ -11199,13 +11231,13 @@
     "55993324": {
       "name": "Denis Cumpatu",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 6,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-19",
-          "toDate": null
+          "toDate": "2026-12-25"
         }
       ]
     },
@@ -11743,26 +11775,26 @@
     "56237705": {
       "name": "Ștefan Petre",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 6,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-19",
-          "toDate": null
+          "toDate": "2026-12-25"
         }
       ]
     },
     "56237712": {
       "name": "Alexandru Caseanu",
       "countryId": 86,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 6,
-          "toWeek": null,
+          "toWeek": 6,
           "fromDate": "2026-12-19",
-          "toDate": null
+          "toDate": "2026-12-25"
         }
       ]
     },
