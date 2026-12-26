@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-25T17:25:06.816Z",
+  "updatedAt": "2026-12-26T12:04:26.053Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -6163,13 +6163,13 @@
     "55593685": {
       "name": "Milan Leuntjens",
       "countryId": 13,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2026-12-26"
         }
       ]
     },

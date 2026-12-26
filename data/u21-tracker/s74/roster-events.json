@@ -4578,6 +4578,15 @@
       "playerId": 55712555,
       "name": "Clint Grimaldi",
       "type": "left"
+    },
+    {
+      "ts": "2026-12-26T12:04:26.053Z",
+      "date": "2026-12-26",
+      "week": 7,
+      "countryId": 13,
+      "playerId": 55593685,
+      "name": "Milan Leuntjens",
+      "type": "left"
     }
   ]
 }

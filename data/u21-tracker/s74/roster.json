@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "week": 6,
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T17:25:06.816Z",
+  "week": 7,
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T12:04:26.053Z",
   "countries": [
     {
       "countryId": 75,
@@ -221,10 +221,6 @@
         {
           "playerId": 55326119,
           "name": "Edmundo Moutinho"
-        },
-        {
-          "playerId": 55593685,
-          "name": "Milan Leuntjens"
         },
         {
           "playerId": 55326188,
@@ -2057,12 +2053,12 @@
           "name": "Misulica Belea"
         },
         {
-          "playerId": 55715186,
-          "name": "Roman Cernei"
-        },
-        {
           "playerId": 55714435,
           "name": "Eugen Prisăcaru"
+        },
+        {
+          "playerId": 55715186,
+          "name": "Roman Cernei"
         },
         {
           "playerId": 55989181,
