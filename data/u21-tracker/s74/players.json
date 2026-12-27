@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-26T12:04:26.053Z",
+  "updatedAt": "2026-12-27T12:18:51.755Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -710,6 +710,19 @@
           "fromWeek": 3,
           "toWeek": null,
           "fromDate": "2026-12-02",
+          "toDate": null
+        }
+      ]
+    },
+    "55293367": {
+      "name": "Abdelkader Mouchtaq",
+      "countryId": 11,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-27",
           "toDate": null
         }
       ]
@@ -7814,7 +7827,7 @@
     "55685820": {
       "name": "Miticã Dobrescu",
       "countryId": 61,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
@@ -7827,6 +7840,12 @@
           "toWeek": 3,
           "fromDate": "2026-11-26",
           "toDate": "2026-11-29"
+        },
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-27",
+          "toDate": null
         }
       ]
     },
@@ -9472,13 +9491,19 @@
     "55714025": {
       "name": "Arsham Grigoryan",
       "countryId": 87,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 4,
           "fromDate": "2026-11-22",
           "toDate": "2026-12-08"
+        },
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-27",
+          "toDate": null
         }
       ]
     },
@@ -9978,13 +10003,13 @@
     "55715967": {
       "name": "Arsen Tatevosyan",
       "countryId": 87,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2026-12-27"
         }
       ]
     },
@@ -11036,6 +11061,19 @@
           "fromWeek": 3,
           "toWeek": null,
           "fromDate": "2026-12-04",
+          "toDate": null
+        }
+      ]
+    },
+    "55991322": {
+      "name": "Mark Rafferty",
+      "countryId": 44,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-27",
           "toDate": null
         }
       ]

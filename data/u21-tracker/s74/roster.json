@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 7,
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T12:04:26.053Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T12:18:51.755Z",
   "countries": [
     {
       "countryId": 75,
@@ -1011,6 +1011,10 @@
           "name": "Jérémy Guillaume"
         },
         {
+          "playerId": 55293367,
+          "name": "Abdelkader Mouchtaq"
+        },
+        {
           "playerId": 55294713,
           "name": "Paul Chrétien"
         },
@@ -1082,6 +1086,10 @@
           "name": "Artour Komitasyan"
         },
         {
+          "playerId": 55714025,
+          "name": "Arsham Grigoryan"
+        },
+        {
           "playerId": 55715066,
           "name": "Gagik Vartanyan"
         },
@@ -1116,10 +1124,6 @@
         {
           "playerId": 55466456,
           "name": "Benjamin Pedrosyan"
-        },
-        {
-          "playerId": 55715967,
-          "name": "Arsen Tatevosyan"
         }
       ]
     },
@@ -1325,6 +1329,10 @@
         {
           "playerId": 55462407,
           "name": "Alex Donovan"
+        },
+        {
+          "playerId": 55991322,
+          "name": "Mark Rafferty"
         },
         {
           "playerId": 55711904,
@@ -2465,6 +2473,10 @@
         {
           "playerId": 55436794,
           "name": "Ioan Vicol"
+        },
+        {
+          "playerId": 55685820,
+          "name": "Miticã Dobrescu"
         },
         {
           "playerId": 55685822,

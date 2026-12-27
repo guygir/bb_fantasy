@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "week": 7,
-  "updatedAt": "2026-12-26T12:04:26.053Z",
+  "updatedAt": "2026-12-27T12:18:51.755Z",
   "players": [
     {
       "playerId": 55991857,
@@ -10,15 +10,15 @@
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 139657
+      "dmi": 136165
     },
     {
-      "playerId": 55373930,
-      "name": "Karl Solheim",
-      "countryId": 26,
-      "countryName": "Norge",
-      "pool": "Pool B",
-      "dmi": 76713
+      "playerId": 55718914,
+      "name": "Unnþór Broddason",
+      "countryId": 78,
+      "countryName": "Ísland",
+      "pool": "Pool F",
+      "dmi": 99981
     },
     {
       "playerId": 55419555,
@@ -26,7 +26,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 106406
+      "dmi": 61106
     },
     {
       "playerId": 55436592,
@@ -34,23 +34,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 53958
-    },
-    {
-      "playerId": 55275464,
-      "name": "Johan Oskarsson",
-      "countryId": 9,
-      "countryName": "Sverige",
-      "pool": "Pool F",
-      "dmi": 117647
-    },
-    {
-      "playerId": 55251092,
-      "name": "Bünyamin Özata",
-      "countryId": 6,
-      "countryName": "Türkiye",
-      "pool": "Pool B",
-      "dmi": 142832
+      "dmi": 14879
     }
   ]
 }

@@ -4587,6 +4587,53 @@
       "playerId": 55593685,
       "name": "Milan Leuntjens",
       "type": "left"
+    },
+    {
+      "ts": "2026-12-27T12:18:51.755Z",
+      "date": "2026-12-27",
+      "week": 7,
+      "countryId": 11,
+      "playerId": 55293367,
+      "name": "Abdelkader Mouchtaq",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-27T12:18:51.755Z",
+      "date": "2026-12-27",
+      "week": 7,
+      "countryId": 87,
+      "playerId": 55714025,
+      "name": "Arsham Grigoryan",
+      "type": "returned",
+      "weeksAway": 3
+    },
+    {
+      "ts": "2026-12-27T12:18:51.755Z",
+      "date": "2026-12-27",
+      "week": 7,
+      "countryId": 87,
+      "playerId": 55715967,
+      "name": "Arsen Tatevosyan",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-27T12:18:51.755Z",
+      "date": "2026-12-27",
+      "week": 7,
+      "countryId": 44,
+      "playerId": 55991322,
+      "name": "Mark Rafferty",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-27T12:18:51.755Z",
+      "date": "2026-12-27",
+      "week": 7,
+      "countryId": 61,
+      "playerId": 55685820,
+      "name": "Miticã Dobrescu",
+      "type": "returned",
+      "weeksAway": 4
     }
   ]
 }
