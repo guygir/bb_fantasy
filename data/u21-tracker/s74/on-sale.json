@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "week": 7,
-  "updatedAt": "2026-12-27T12:18:51.755Z",
+  "updatedAt": "2026-12-28T15:01:17.808Z",
   "players": [
     {
       "playerId": 55991857,
@@ -10,7 +10,23 @@
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 136165
+      "dmi": 122303
+    },
+    {
+      "playerId": 55712461,
+      "name": "Smbat Badrigyan",
+      "countryId": 87,
+      "countryName": "Hayastan",
+      "pool": "Pool A",
+      "dmi": 87127
+    },
+    {
+      "playerId": 55713371,
+      "name": "Lloyd Deacy",
+      "countryId": 44,
+      "countryName": "Ireland",
+      "pool": "Pool A",
+      "dmi": 92199
     },
     {
       "playerId": 55718914,
@@ -18,7 +34,7 @@
       "countryId": 78,
       "countryName": "Ísland",
       "pool": "Pool F",
-      "dmi": 99981
+      "dmi": 138520
     },
     {
       "playerId": 55419555,
@@ -26,7 +42,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 61106
+      "dmi": 45779
     },
     {
       "playerId": 55436592,
@@ -34,7 +50,23 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 14879
+      "dmi": 11231
+    },
+    {
+      "playerId": 55614990,
+      "name": "Naum Proskurin",
+      "countryId": 19,
+      "countryName": "Rossiya",
+      "pool": "Pool A",
+      "dmi": 94527
+    },
+    {
+      "playerId": 55251092,
+      "name": "Bünyamin Özata",
+      "countryId": 6,
+      "countryName": "Türkiye",
+      "pool": "Pool B",
+      "dmi": 100302
     }
   ]
 }

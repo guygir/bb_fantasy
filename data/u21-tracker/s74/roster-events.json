@@ -4634,6 +4634,69 @@
       "name": "Miticã Dobrescu",
       "type": "returned",
       "weeksAway": 4
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 11,
+      "playerId": 55579245,
+      "name": "Nicolas Dubos",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 44,
+      "playerId": 55713371,
+      "name": "Lloyd Deacy",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 44,
+      "playerId": 55711904,
+      "name": "Ernie Murray",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 26,
+      "playerId": 55711937,
+      "name": "Trond Erik Solvang",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 26,
+      "playerId": 55715426,
+      "name": "Ben Nissen",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 66,
+      "playerId": 55462658,
+      "name": "Matevž Perme",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-28T15:01:17.808Z",
+      "date": "2026-12-28",
+      "week": 7,
+      "countryId": 66,
+      "playerId": 55440219,
+      "name": "Pavel Kranjec",
+      "type": "joined"
     }
   ]
 }

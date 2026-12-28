@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-27T12:18:51.755Z",
+  "updatedAt": "2026-12-28T15:01:17.808Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -3917,6 +3917,19 @@
         }
       ]
     },
+    "55440219": {
+      "name": "Pavel Kranjec",
+      "countryId": 66,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-28",
+          "toDate": null
+        }
+      ]
+    },
     "55440353": {
       "name": "Branko Bošnjak",
       "countryId": 66,
@@ -4533,6 +4546,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55462658": {
+      "name": "Matevž Perme",
+      "countryId": 66,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-28",
           "toDate": null
         }
       ]
@@ -6007,13 +6033,13 @@
     "55579245": {
       "name": "Nicolas Dubos",
       "countryId": 11,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 3,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-12-02",
-          "toDate": null
+          "toDate": "2026-12-28"
         }
       ]
     },
@@ -8921,12 +8947,25 @@
     "55711904": {
       "name": "Ernie Murray",
       "countryId": 44,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-11-22",
+          "toDate": "2026-12-28"
+        }
+      ]
+    },
+    "55711937": {
+      "name": "Trond Erik Solvang",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-28",
           "toDate": null
         }
       ]
@@ -9348,6 +9387,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55713371": {
+      "name": "Lloyd Deacy",
+      "countryId": 44,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-28",
           "toDate": null
         }
       ]
@@ -9834,6 +9886,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55715426": {
+      "name": "Ben Nissen",
+      "countryId": 26,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-28",
           "toDate": null
         }
       ]
