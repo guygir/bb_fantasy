@@ -1,8 +1,8 @@
 {
   "season": 74,
   "week": 7,
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T15:01:17.808Z",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T14:10:18.049Z",
   "countries": [
     {
       "countryId": 75,
@@ -510,10 +510,6 @@
       "pool": "Pool B",
       "players": [
         {
-          "playerId": 55991857,
-          "name": "Greg Richardson"
-        },
-        {
           "playerId": 55992141,
           "name": "David Clarke"
         },
@@ -897,12 +893,12 @@
           "name": "Gavin Pamic"
         },
         {
-          "playerId": 55330029,
-          "name": "Brady Malin"
+          "playerId": 55330136,
+          "name": "Harry Hooper"
         },
         {
-          "playerId": 55329741,
-          "name": "Carl McAdam"
+          "playerId": 55330029,
+          "name": "Brady Malin"
         },
         {
           "playerId": 55462293,
@@ -2063,6 +2059,10 @@
         {
           "playerId": 55715186,
           "name": "Roman Cernei"
+        },
+        {
+          "playerId": 55718861,
+          "name": "Genadiy Gudz'"
         },
         {
           "playerId": 55989181,

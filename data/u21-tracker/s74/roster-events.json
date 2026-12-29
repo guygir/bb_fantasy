@@ -4697,6 +4697,42 @@
       "playerId": 55440219,
       "name": "Pavel Kranjec",
       "type": "joined"
+    },
+    {
+      "ts": "2026-12-29T14:10:18.049Z",
+      "date": "2026-12-29",
+      "week": 7,
+      "countryId": 81,
+      "playerId": 55991857,
+      "name": "Greg Richardson",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-29T14:10:18.049Z",
+      "date": "2026-12-29",
+      "week": 7,
+      "countryId": 14,
+      "playerId": 55330136,
+      "name": "Harry Hooper",
+      "type": "joined"
+    },
+    {
+      "ts": "2026-12-29T14:10:18.049Z",
+      "date": "2026-12-29",
+      "week": 7,
+      "countryId": 14,
+      "playerId": 55329741,
+      "name": "Carl McAdam",
+      "type": "left"
+    },
+    {
+      "ts": "2026-12-29T14:10:18.049Z",
+      "date": "2026-12-29",
+      "week": 7,
+      "countryId": 86,
+      "playerId": 55718861,
+      "name": "Genadiy Gudz'",
+      "type": "joined"
     }
   ]
 }

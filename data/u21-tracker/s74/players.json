@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2026-12-28T15:01:17.808Z",
+  "updatedAt": "2026-12-29T14:10:18.049Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -1178,13 +1178,13 @@
     "55329741": {
       "name": "Carl McAdam",
       "countryId": 14,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2026-12-29"
         }
       ]
     },
@@ -1314,6 +1314,19 @@
           "fromWeek": 2,
           "toWeek": null,
           "fromDate": "2026-11-22",
+          "toDate": null
+        }
+      ]
+    },
+    "55330136": {
+      "name": "Harry Hooper",
+      "countryId": 14,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-29",
           "toDate": null
         }
       ]
@@ -10240,6 +10253,19 @@
         }
       ]
     },
+    "55718861": {
+      "name": "Genadiy Gudz'",
+      "countryId": 86,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2026-12-29",
+          "toDate": null
+        }
+      ]
+    },
     "55718869": {
       "name": "Sverrir Guðmundsson",
       "countryId": 78,
@@ -11172,13 +11198,13 @@
     "55991857": {
       "name": "Greg Richardson",
       "countryId": 81,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 7,
           "fromDate": "2026-11-26",
-          "toDate": null
+          "toDate": "2026-12-29"
         }
       ]
     },
