@@ -1,16 +1,24 @@
 {
   "season": 74,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "week": 7,
-  "updatedAt": "2026-12-29T14:10:18.049Z",
+  "updatedAt": "2026-12-30T13:20:09.998Z",
   "players": [
+    {
+      "playerId": 55566265,
+      "name": "Jannick Hesler",
+      "countryId": 8,
+      "countryName": "Deutschland",
+      "pool": "Pool E",
+      "dmi": 130832
+    },
     {
       "playerId": 55712461,
       "name": "Smbat Badrigyan",
       "countryId": 87,
       "countryName": "Hayastan",
       "pool": "Pool A",
-      "dmi": 122900
+      "dmi": 93650
     },
     {
       "playerId": 55713371,
@@ -18,15 +26,7 @@
       "countryId": 44,
       "countryName": "Ireland",
       "pool": "Pool A",
-      "dmi": 53730
-    },
-    {
-      "playerId": 55718914,
-      "name": "Unnþór Broddason",
-      "countryId": 78,
-      "countryName": "Ísland",
-      "pool": "Pool F",
-      "dmi": 15818
+      "dmi": 127810
     },
     {
       "playerId": 55419555,
@@ -34,7 +34,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 139537
+      "dmi": 127526
     },
     {
       "playerId": 55343678,
@@ -42,7 +42,7 @@
       "countryId": 18,
       "countryName": "Portugal",
       "pool": "Pool A",
-      "dmi": 35251
+      "dmi": 29410
     },
     {
       "playerId": 55436592,
@@ -50,7 +50,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 55317
+      "dmi": 69435
     },
     {
       "playerId": 55614990,
@@ -58,7 +58,7 @@
       "countryId": 19,
       "countryName": "Rossiya",
       "pool": "Pool A",
-      "dmi": 27458
+      "dmi": 10655
     },
     {
       "playerId": 55689184,
@@ -66,7 +66,7 @@
       "countryId": 66,
       "countryName": "Slovenija",
       "pool": "Pool F",
-      "dmi": 36272
+      "dmi": 50366
     },
     {
       "playerId": 55251092,
@@ -74,7 +74,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 133575
+      "dmi": 29132
     }
   ]
 }
