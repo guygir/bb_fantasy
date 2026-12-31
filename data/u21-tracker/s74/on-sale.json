@@ -1,24 +1,24 @@
 {
   "season": 74,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "week": 7,
-  "updatedAt": "2026-12-30T13:20:09.998Z",
+  "updatedAt": "2026-12-31T13:39:03.832Z",
   "players": [
+    {
+      "playerId": 55461699,
+      "name": "Jonathan MacFergus",
+      "countryId": 81,
+      "countryName": "Cymru",
+      "pool": "Pool B",
+      "dmi": 86581
+    },
     {
       "playerId": 55566265,
       "name": "Jannick Hesler",
       "countryId": 8,
       "countryName": "Deutschland",
       "pool": "Pool E",
-      "dmi": 130832
-    },
-    {
-      "playerId": 55712461,
-      "name": "Smbat Badrigyan",
-      "countryId": 87,
-      "countryName": "Hayastan",
-      "pool": "Pool A",
-      "dmi": 93650
+      "dmi": 9300
     },
     {
       "playerId": 55713371,
@@ -26,7 +26,7 @@
       "countryId": 44,
       "countryName": "Ireland",
       "pool": "Pool A",
-      "dmi": 127810
+      "dmi": 67634
     },
     {
       "playerId": 55419555,
@@ -34,7 +34,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 127526
+      "dmi": 2682
     },
     {
       "playerId": 55343678,
@@ -42,7 +42,7 @@
       "countryId": 18,
       "countryName": "Portugal",
       "pool": "Pool A",
-      "dmi": 29410
+      "dmi": 97867
     },
     {
       "playerId": 55436592,
@@ -50,7 +50,7 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 69435
+      "dmi": 37764
     },
     {
       "playerId": 55614990,
@@ -58,7 +58,7 @@
       "countryId": 19,
       "countryName": "Rossiya",
       "pool": "Pool A",
-      "dmi": 10655
+      "dmi": 117930
     },
     {
       "playerId": 55689184,
@@ -66,7 +66,7 @@
       "countryId": 66,
       "countryName": "Slovenija",
       "pool": "Pool F",
-      "dmi": 50366
+      "dmi": 120571
     },
     {
       "playerId": 55251092,
@@ -74,7 +74,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 29132
+      "dmi": 120907
     }
   ]
 }
