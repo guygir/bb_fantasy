@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "week": 7,
-  "updatedAt": "2026-12-31T13:39:03.832Z",
+  "updatedAt": "2027-01-01T14:08:05.897Z",
   "players": [
     {
       "playerId": 55461699,
@@ -10,7 +10,7 @@
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 86581
+      "dmi": 80403
     },
     {
       "playerId": 55566265,
@@ -18,7 +18,7 @@
       "countryId": 8,
       "countryName": "Deutschland",
       "pool": "Pool E",
-      "dmi": 9300
+      "dmi": 91659
     },
     {
       "playerId": 55713371,
@@ -26,7 +26,7 @@
       "countryId": 44,
       "countryName": "Ireland",
       "pool": "Pool A",
-      "dmi": 67634
+      "dmi": 92909
     },
     {
       "playerId": 55419555,
@@ -34,15 +34,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 2682
-    },
-    {
-      "playerId": 55343678,
-      "name": "Dino Idanha",
-      "countryId": 18,
-      "countryName": "Portugal",
-      "pool": "Pool A",
-      "dmi": 97867
+      "dmi": 122084
     },
     {
       "playerId": 55436592,
@@ -50,23 +42,23 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 37764
+      "dmi": 97627
     },
     {
-      "playerId": 55614990,
-      "name": "Naum Proskurin",
-      "countryId": 19,
-      "countryName": "Rossiya",
-      "pool": "Pool A",
-      "dmi": 117930
+      "playerId": 55462481,
+      "name": "Kieran MacNuir",
+      "countryId": 64,
+      "countryName": "Scotland",
+      "pool": "Pool E",
+      "dmi": 17549
     },
     {
-      "playerId": 55689184,
-      "name": "Brane Vinkšelj",
+      "playerId": 55688943,
+      "name": "Tezej Tomaš",
       "countryId": 66,
       "countryName": "Slovenija",
       "pool": "Pool F",
-      "dmi": 120571
+      "dmi": 78088
     },
     {
       "playerId": 55251092,
@@ -74,7 +66,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 120907
+      "dmi": 4475
     }
   ]
 }
