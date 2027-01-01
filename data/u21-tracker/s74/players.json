@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2027-01-01T14:08:05.897Z",
+  "updatedAt": "2027-01-01T18:31:07.093Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -7127,13 +7127,19 @@
     "55640584": {
       "name": "Vojtus' Zagortsau",
       "countryId": 33,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-27"
+        },
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2027-01-01",
+          "toDate": null
         }
       ]
     },
@@ -10718,6 +10724,19 @@
           "toWeek": 3,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-28"
+        }
+      ]
+    },
+    "55919196": {
+      "name": "Fiodor Botnarenco",
+      "countryId": 33,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 7,
+          "toWeek": null,
+          "fromDate": "2027-01-01",
+          "toDate": null
         }
       ]
     },

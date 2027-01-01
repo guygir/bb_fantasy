@@ -2,7 +2,7 @@
   "season": 74,
   "week": 7,
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T14:08:05.897Z",
+  "updatedAt": "2027-01-01T18:31:07.093Z",
   "countries": [
     {
       "countryId": 75,
@@ -3283,6 +3283,10 @@
           "name": "Klim Oshipko"
         },
         {
+          "playerId": 55919196,
+          "name": "Fiodor Botnarenco"
+        },
+        {
           "playerId": 55382389,
           "name": "Vladyslav Popko"
         },
@@ -3317,6 +3321,10 @@
         {
           "playerId": 55382264,
           "name": "Vsevolod Lukkonen"
+        },
+        {
+          "playerId": 55640584,
+          "name": "Vojtus' Zagortsau"
         },
         {
           "playerId": 55640784,
