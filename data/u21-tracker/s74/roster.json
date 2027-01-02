@@ -1,8 +1,8 @@
 {
   "season": 74,
-  "week": 7,
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T18:31:07.093Z",
+  "week": 8,
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T12:46:35.861Z",
   "countries": [
     {
       "countryId": 75,
@@ -1465,10 +1465,6 @@
           "name": "Dan Asraf"
         },
         {
-          "playerId": 55334424,
-          "name": "Naser Rais"
-        },
-        {
           "playerId": 55601883,
           "name": "Igor Pe'er"
         },
@@ -2451,6 +2447,10 @@
           "name": "Mihuț Popa"
         },
         {
+          "playerId": 55992568,
+          "name": "Damian Pitic"
+        },
+        {
           "playerId": 55686067,
           "name": "Silvian Nedelcu"
         },
@@ -2467,6 +2467,10 @@
           "name": "Neluțu Tudorache"
         },
         {
+          "playerId": 55686247,
+          "name": "Nelu Dobritoiu"
+        },
+        {
           "playerId": 55436617,
           "name": "Ionel Vasile"
         },
@@ -2479,8 +2483,16 @@
           "name": "Ioan Vicol"
         },
         {
+          "playerId": 55714549,
+          "name": "Narcis Grigore"
+        },
+        {
           "playerId": 55685820,
           "name": "Miticã Dobrescu"
+        },
+        {
+          "playerId": 56204478,
+          "name": "Barbu Badea"
         },
         {
           "playerId": 55685822,
@@ -2497,6 +2509,10 @@
         {
           "playerId": 55685999,
           "name": "Vlãduț Marian"
+        },
+        {
+          "playerId": 55686035,
+          "name": "Bucur Maftei"
         }
       ]
     },

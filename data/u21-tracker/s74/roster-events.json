@@ -4733,6 +4733,61 @@
       "playerId": 55718861,
       "name": "Genadiy Gudz'",
       "type": "joined"
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 15,
+      "playerId": 55334424,
+      "name": "Naser Rais",
+      "type": "left"
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 61,
+      "playerId": 55992568,
+      "name": "Damian Pitic",
+      "type": "joined"
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 61,
+      "playerId": 55686247,
+      "name": "Nelu Dobritoiu",
+      "type": "returned",
+      "weeksAway": 6
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 61,
+      "playerId": 55714549,
+      "name": "Narcis Grigore",
+      "type": "joined"
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 61,
+      "playerId": 56204478,
+      "name": "Barbu Badea",
+      "type": "joined"
+    },
+    {
+      "ts": "2027-01-02T12:46:35.861Z",
+      "date": "2027-01-02",
+      "week": 8,
+      "countryId": 61,
+      "playerId": 55686035,
+      "name": "Bucur Maftei",
+      "type": "joined"
     }
   ]
 }

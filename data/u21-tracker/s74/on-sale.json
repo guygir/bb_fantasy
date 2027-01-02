@@ -1,16 +1,24 @@
 {
   "season": 74,
-  "date": "2027-01-01",
-  "week": 7,
-  "updatedAt": "2027-01-01T14:08:05.897Z",
+  "date": "2027-01-02",
+  "week": 8,
+  "updatedAt": "2027-01-02T12:46:35.861Z",
   "players": [
+    {
+      "playerId": 55707500,
+      "name": "Pavle Boljević",
+      "countryId": 76,
+      "countryName": "Crna Gora",
+      "pool": "Pool F",
+      "dmi": 141643
+    },
     {
       "playerId": 55461699,
       "name": "Jonathan MacFergus",
       "countryId": 81,
       "countryName": "Cymru",
       "pool": "Pool B",
-      "dmi": 80403
+      "dmi": 66892
     },
     {
       "playerId": 55566265,
@@ -18,7 +26,7 @@
       "countryId": 8,
       "countryName": "Deutschland",
       "pool": "Pool E",
-      "dmi": 91659
+      "dmi": 121711
     },
     {
       "playerId": 55713371,
@@ -26,7 +34,7 @@
       "countryId": 44,
       "countryName": "Ireland",
       "pool": "Pool A",
-      "dmi": 92909
+      "dmi": 66243
     },
     {
       "playerId": 55419555,
@@ -34,7 +42,7 @@
       "countryId": 58,
       "countryName": "Polska",
       "pool": "Pool C",
-      "dmi": 122084
+      "dmi": 80413
     },
     {
       "playerId": 55436592,
@@ -42,7 +50,15 @@
       "countryId": 61,
       "countryName": "România",
       "pool": "Pool D",
-      "dmi": 97627
+      "dmi": 76590
+    },
+    {
+      "playerId": 55711449,
+      "name": "Andrew Skinner",
+      "countryId": 64,
+      "countryName": "Scotland",
+      "pool": "Pool E",
+      "dmi": 58961
     },
     {
       "playerId": 55462481,
@@ -50,7 +66,7 @@
       "countryId": 64,
       "countryName": "Scotland",
       "pool": "Pool E",
-      "dmi": 17549
+      "dmi": 27220
     },
     {
       "playerId": 55688943,
@@ -58,7 +74,7 @@
       "countryId": 66,
       "countryName": "Slovenija",
       "pool": "Pool F",
-      "dmi": 78088
+      "dmi": 107864
     },
     {
       "playerId": 55251092,
@@ -66,7 +82,7 @@
       "countryId": 6,
       "countryName": "Türkiye",
       "pool": "Pool B",
-      "dmi": 4475
+      "dmi": 48105
     }
   ]
 }

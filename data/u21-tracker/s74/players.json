@@ -1,6 +1,6 @@
 {
   "season": 74,
-  "updatedAt": "2027-01-01T18:31:07.093Z",
+  "updatedAt": "2027-01-02T12:46:35.861Z",
   "players": {
     "55250800": {
       "name": "Oguzhan Beder",
@@ -1490,13 +1490,13 @@
     "55334424": {
       "name": "Naser Rais",
       "countryId": 15,
-      "active": true,
+      "active": false,
       "stints": [
         {
           "fromWeek": 2,
-          "toWeek": null,
+          "toWeek": 8,
           "fromDate": "2026-11-22",
-          "toDate": null
+          "toDate": "2027-01-02"
         }
       ]
     },
@@ -7958,6 +7958,19 @@
         }
       ]
     },
+    "55686035": {
+      "name": "Bucur Maftei",
+      "countryId": 61,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 8,
+          "toWeek": null,
+          "fromDate": "2027-01-02",
+          "toDate": null
+        }
+      ]
+    },
     "55686067": {
       "name": "Silvian Nedelcu",
       "countryId": 61,
@@ -7980,13 +7993,19 @@
     "55686247": {
       "name": "Nelu Dobritoiu",
       "countryId": 61,
-      "active": false,
+      "active": true,
       "stints": [
         {
           "fromWeek": 2,
           "toWeek": 2,
           "fromDate": "2026-11-22",
           "toDate": "2026-11-24"
+        },
+        {
+          "fromWeek": 8,
+          "toWeek": null,
+          "fromDate": "2027-01-02",
+          "toDate": null
         }
       ]
     },
@@ -9695,6 +9714,19 @@
         }
       ]
     },
+    "55714549": {
+      "name": "Narcis Grigore",
+      "countryId": 61,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 8,
+          "toWeek": null,
+          "fromDate": "2027-01-02",
+          "toDate": null
+        }
+      ]
+    },
     "55714597": {
       "name": "Tobias Andreas Buchwieser",
       "countryId": 91,
@@ -11344,6 +11376,19 @@
         }
       ]
     },
+    "55992568": {
+      "name": "Damian Pitic",
+      "countryId": 61,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 8,
+          "toWeek": null,
+          "fromDate": "2027-01-02",
+          "toDate": null
+        }
+      ]
+    },
     "55992814": {
       "name": "Miticã Dobrin",
       "countryId": 61,
@@ -11742,6 +11787,19 @@
           "toWeek": 3,
           "fromDate": "2026-11-27",
           "toDate": "2026-11-29"
+        }
+      ]
+    },
+    "56204478": {
+      "name": "Barbu Badea",
+      "countryId": 61,
+      "active": true,
+      "stints": [
+        {
+          "fromWeek": 8,
+          "toWeek": null,
+          "fromDate": "2027-01-02",
+          "toDate": null
         }
       ]
     },
